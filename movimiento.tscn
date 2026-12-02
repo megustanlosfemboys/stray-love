@@ -79,7 +79,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"derecha",
-"speed": 7.0
+"speed": 8.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -102,13 +102,14 @@ animations = [{
 }],
 "loop": 1,
 "name": &"izquierda",
-"speed": 7.0
+"speed": 8.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_slyti"]
 size = Vector2(12, 7)
 
 [node name="player 1" type="Node2D" unique_id=2105350544]
+texture_filter = 1
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=236761407]
 script = ExtResource("1_e3k4s")
@@ -117,10 +118,12 @@ script = ExtResource("1_e3k4s")
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_slyti")
 animation = &"izquierda"
+frame = 1
+frame_progress = 0.5358964
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1347134916]
 position = Vector2(0, 14.5)
 shape = SubResource("RectangleShape2D_slyti")
 
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=213279731]
-enabled = false
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=389893350]
+zoom = Vector2(2, 2)
