@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dxrmfgv5xq2jn"]
+
+[node name="mundo" type="Node2D" unique_id=972911697]
+
+[node name="capa 1" type="TileMapLayer" parent="." unique_id=1635265119]

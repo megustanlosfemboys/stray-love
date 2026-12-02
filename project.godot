@@ -49,7 +49,9 @@ layout/style_directory={
 glossary/default_case_sensitive=true
 layout/style_list=["res://styles text box/style 1.tres"]
 layout/default_style="res://caps/style 1.tres"
-variables={}
+variables={
+"aciertos": 0.0
+}
 text/letter_speed=0.04
 text/initial_text_reveal_skippable=true
 text/text_reveal_skip_delay=0.1
