@@ -32,7 +32,7 @@ scene = ExtResource("5_xmkgg")
 script = ExtResource("2_wwk0x")
 scene = ExtResource("6_mo66y")
 overrides = {
-"typing_sounds_sounds_folder": "\"\"",
+"typing_sounds_sounds_folder": "\"res://voces\"",
 "typing_sounds_volume": "1.0"
 }
 

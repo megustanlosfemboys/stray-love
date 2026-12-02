@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://bfp28acixcab1"
-path="res://.godot/imported/1123.WAV-3ad8cf5b35f19712a907cdfa2a037567.sample"
+uid="uid://dor44uxah4856"
+path="res://.godot/imported/atsushi.WAV-1139035e94692d402cdf60c90747dafe.sample"
 
 [deps]
 
-source_file="res://voces/1123.WAV"
-dest_files=["res://.godot/imported/1123.WAV-3ad8cf5b35f19712a907cdfa2a037567.sample"]
+source_file="res://voces/atsushi.WAV"
+dest_files=["res://.godot/imported/atsushi.WAV-1139035e94692d402cdf60c90747dafe.sample"]
 
 [params]
 
