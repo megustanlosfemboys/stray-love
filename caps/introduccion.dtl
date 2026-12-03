@@ -16,5 +16,22 @@ update ranpo (idle) leftmost
 join atsushi rightmost [mirrored="true"]
 atsushi: ¡¿Cuánto tiempo llevas esperando?!
 ranpo (talk): No mucho.
-update ranpo (happy)
-<Empty Text Event>
+update ranpo (idle)
+atsushi: ¿Y no pensabas despertarme?
+ranpo (talk): Te escuché apagar el despertador.
+update ranpo (serious)
+atsushi: ¡Lo apagué dormida!
+narrador: Ranpo simplemente se encoge de hombros, sin darle demasiada importancia al asunto.
+ranpo (talk): Bueno, ya estás despierta. ¿Nos vamos?
+leave --All--
+[background arg="#000000ff" fade="0.0"]
+narrador: Ambas salen de la casa y comienzan a caminar hacia la escuela.
+[voice path="res://musica/efectos sonido/caminando.wav" volume="0.0"]
+[background arg="res://fondo/calle.png" fade="0.0"]
+join ranpo (idle) leftmost
+join atsushi rightmost
+narrador: Después de unos minutos, terminan resignándose a que llegarán tarde de todas formas.
+ranpo (talk): Ugh... En serio, tener que lidiar con el consejo estudiantil tan temprano es un fastidio total.
+ranpo: Todo el día papeleo, quejas, reuniones... ¡Es agotador!
+narrador: Atsushi la mira de reojo.
+update atsushi (side eye)
