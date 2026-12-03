@@ -82,7 +82,7 @@ audio/channel_defaults={
 "audio_bus": "Master",
 "fade_length": 0.1,
 "loop": true,
-"volume": -0.5
+"volume": -20.0
 },
 "new_channel_name": {
 "audio_bus": "",

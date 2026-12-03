@@ -33,7 +33,7 @@
 "image": "\"res://sprites/ranpo/ranpo happy.png\""
 },
 "mirror": false,
-"offset": Vector2(0, 0),
+"offset": Vector2(0, 30),
 "scale": 1,
 "scene": "",
 "sound_mood": "Mood 1"
@@ -44,7 +44,7 @@
 },
 "ignore_char_scale": false,
 "mirror": false,
-"offset": Vector2(0, 0),
+"offset": Vector2(0, 30),
 "scale": 1,
 "scene": "",
 "sound_mood": "Mood 1"
@@ -54,7 +54,7 @@
 "image": "\"res://sprites/ranpo/ranpo serious.png\""
 },
 "mirror": false,
-"offset": Vector2(0, 0),
+"offset": Vector2(0, 30),
 "scale": 1,
 "scene": "",
 "sound_mood": "Mood 1"
@@ -64,7 +64,7 @@
 "image": "\"res://sprites/ranpo/ranpo smile.png\""
 },
 "mirror": false,
-"offset": Vector2(0, 0),
+"offset": Vector2(0, 30),
 "scale": 1,
 "scene": "",
 "sound_mood": "Mood 1"
@@ -74,7 +74,7 @@
 "image": "\"res://sprites/ranpo/ranpo talk.png\""
 },
 "mirror": false,
-"offset": Vector2(0, 0),
+"offset": Vector2(0, 30),
 "scale": 1,
 "scene": "",
 "sound_mood": "Mood 1"

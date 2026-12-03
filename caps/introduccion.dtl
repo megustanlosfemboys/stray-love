@@ -1,3 +1,20 @@
-join ranpo center
-ranpo: ssssssssssssssss
-audio -
+[background arg="#000000ff" fade="0.0"]
+narrador: 9\:03 AM
+narrador: Atsushi se queda mirando el reloj durante unos instantes, intentando procesar lo que acaba de ver. Sus clases comenzaban a las 8\:00 A.M.
+atsushi: ...
+audio music "res://musica/silly.wav"
+atsushi: ¡¿QUÉ?!
+narrador: Comienza a buscar desesperadamente sus cosas mientras intenta cambiarse lo más rápido posible.
+atsushi: ¡¿Dónde está mi uniforme?! ¡¿Y mi mochila?!
+[voice path="res://musica/SOUND EFFECT Cloth rustle.wav" volume="-3.0"]
+narrador: Después de unos minutos de caos, finalmente consigue prepararse y baja rápidamente hasta la entrada de su hogar.
+[background arg="res://fondo/entrada de la casa.png" fade="0.0"]
+join ranpo (idle) leftmost
+narrador: Al llegar a la puerta, se encuentra con Ranpo, su hermana mayor, quien aparentemente llevaba un rato esperándola.
+ranpo (talk): Por fin apareces.
+update ranpo (idle)
+join atsushi rightmost [mirrored="true"]
+atsushi: ¡¿Cuánto tiempo llevas esperando?!
+ranpo (talk): No mucho.
+update ranpo (happy)
+<Empty Text Event>

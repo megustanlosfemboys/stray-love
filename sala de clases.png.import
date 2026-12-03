@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0wstlxy42aw5"
-path="res://.godot/imported/salon de clases.png-8dd368a37c8c9225e1e794e9d99b6103.ctex"
+uid="uid://ulkrfiyjyfsx"
+path="res://.godot/imported/sala de clases.png-8ffb182363effa3d9e1f4ba943ed3e4b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://fondo/salon de clases.png"
-dest_files=["res://.godot/imported/salon de clases.png-8dd368a37c8c9225e1e794e9d99b6103.ctex"]
+source_file="res://sala de clases.png"
+dest_files=["res://.godot/imported/sala de clases.png-8ffb182363effa3d9e1f4ba943ed3e4b.ctex"]
 
 [params]
 

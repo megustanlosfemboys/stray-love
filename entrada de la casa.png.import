@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://n7qftfp45gub"
-path="res://.godot/imported/consejo estudiantil.jpg-027566da36ad92e7ee0fd22f63de48e1.ctex"
+uid="uid://cas183y2qfksj"
+path="res://.godot/imported/entrada de la casa.png-f99837d3082353829020aea3b44e3f52.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://fondo/consejo estudiantil.jpg"
-dest_files=["res://.godot/imported/consejo estudiantil.jpg-027566da36ad92e7ee0fd22f63de48e1.ctex"]
+source_file="res://entrada de la casa.png"
+dest_files=["res://.godot/imported/entrada de la casa.png-f99837d3082353829020aea3b44e3f52.ctex"]
 
 [params]
 

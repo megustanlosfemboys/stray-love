@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvx1ts05gltxj"
-path="res://.godot/imported/azotea atardecer.png-9ccb52cc530101d90e4efe1b4f175d9f.ctex"
+uid="uid://dmct3n4her6s1"
+path="res://.godot/imported/azotea.png-10930c822b3d66a90090ca7821a384a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://fondo/azotea atardecer.png"
-dest_files=["res://.godot/imported/azotea atardecer.png-9ccb52cc530101d90e4efe1b4f175d9f.ctex"]
+source_file="res://azotea.png"
+dest_files=["res://.godot/imported/azotea.png-10930c822b3d66a90090ca7821a384a9.ctex"]
 
 [params]
 
