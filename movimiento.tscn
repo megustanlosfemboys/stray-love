@@ -106,7 +106,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_slyti"]
-size = Vector2(12, 7)
+size = Vector2(16, 7)
 
 [node name="player 1" type="Node2D" unique_id=2105350544]
 texture_filter = 1

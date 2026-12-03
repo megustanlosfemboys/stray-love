@@ -55,7 +55,7 @@ scene = ExtResource("10_p54e8")
 [resource]
 script = ExtResource("11_ralf8")
 name = "style 1"
-layer_list = Array[String](["10", "11", "12", "13", "14", "15", "16", "17"])
+layer_list = Array[String](["10", "11", "13", "12", "14", "15", "16", "17"])
 layer_info = {
 "": SubResource("Resource_c647d"),
 "10": SubResource("Resource_4edj2"),

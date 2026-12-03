@@ -44,11 +44,12 @@ directories/dtl_directory={
 "prueba texto ranpo": "res://caps/prueba texto ranpo.dtl"
 }
 layout/style_directory={
+"": "res://styles text box/style 1.tres",
 "style 1": "res://styles text box/style 1.tres"
 }
 glossary/default_case_sensitive=true
 layout/style_list=["res://styles text box/style 1.tres"]
-layout/default_style="res://caps/style 1.tres"
+layout/default_style="res://styles text box/style 1.tres"
 variables={
 "aciertos": 0.0
 }
@@ -78,6 +79,12 @@ audio/channel_defaults={
 "volume": 0.0
 },
 "music": {
+"audio_bus": "Master",
+"fade_length": 0.1,
+"loop": true,
+"volume": -0.5
+},
+"new_channel_name": {
 "audio_bus": "",
 "fade_length": 0.0,
 "loop": true,

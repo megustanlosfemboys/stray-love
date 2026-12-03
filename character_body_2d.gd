@@ -1,20 +1,24 @@
 extends CharacterBody2D
 
-const velocidad = 150
+const velocidad = 150.0
 @onready var animacion = $AnimatedSprite2D
 
 func _physics_process(delta):
+	velocity = Vector2.ZERO
+
 	if Input.is_action_pressed("IZQUIERDA"):
-		position.x -= velocidad * delta
+		velocity.x = -velocidad
 		animacion.play("izquierda")
 	elif Input.is_action_pressed("ABAJO"):
-		position.y += velocidad * delta
+		velocity.y = velocidad
 		animacion.play("abajo")
 	elif Input.is_action_pressed("ARRIBA"):
-		position.y -= velocidad * delta
+		velocity.y = -velocidad
 		animacion.play("arriba")
 	elif Input.is_action_pressed("DERECHA"):
-		position.x += velocidad * delta
+		velocity.x = velocidad
 		animacion.play("derecha")
 	else:
 		animacion.stop()
+
+	move_and_slide()
