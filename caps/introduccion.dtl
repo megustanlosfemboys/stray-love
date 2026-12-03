@@ -12,7 +12,7 @@ narrador: Después de unos minutos de caos, finalmente consigue prepararse y baj
 join ranpo (idle) leftmost
 narrador: Al llegar a la puerta, se encuentra con Ranpo, su hermana mayor, quien aparentemente llevaba un rato esperándola.
 ranpo (talk): Por fin apareces.
-update ranpo (idle)
+update ranpo (idle) leftmost
 join atsushi rightmost [mirrored="true"]
 atsushi: ¡¿Cuánto tiempo llevas esperando?!
 ranpo (talk): No mucho.
