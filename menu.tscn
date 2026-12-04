@@ -9,12 +9,16 @@
 [ext_resource type="Texture2D" uid="uid://cjjbuc4m555vx" path="res://menu/no seleccionado/configuracion.png" id="4_kk3ma"]
 [ext_resource type="Texture2D" uid="uid://lu46fh17i1ku" path="res://menu/no seleccionado/Salir.png" id="5_nrnbx"]
 [ext_resource type="Texture2D" uid="uid://b1ckqddtnjeub" path="res://menu/seleccionado/Salir sel.png" id="6_ecwwl"]
+[ext_resource type="Texture2D" uid="uid://5w407kj65v57" path="res://seleccionado/Cargar partida sel.png" id="7_h1wq0"]
 [ext_resource type="AudioStream" uid="uid://bdo0g7g2b2b4h" path="res://musica/efectos sonido/select ddlc.wav" id="8_nrnbx"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ytr4m"]
 texture = ExtResource("2_ecwwl")
 axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iqepy"]
+texture = ExtResource("7_h1wq0")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l48gv"]
 texture = ExtResource("6_ecwwl")
@@ -85,6 +89,7 @@ flat = true
 
 [node name="cargar partida" type="Button" parent="VBoxContainer" unique_id=908383163]
 layout_mode = 2
+theme_override_styles/hover = SubResource("StyleBoxTexture_iqepy")
 icon = ExtResource("3_ecwwl")
 flat = true
 

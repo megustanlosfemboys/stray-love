@@ -8,5 +8,36 @@ func _ready():
 		boton.mouse_entered.connect(_on_boton_hover)
 		boton.focus_entered.connect(_on_boton_hover)
 
+	$"VBoxContainer/Nueva partida".pressed.connect(_on_nueva_partida)
+	$"VBoxContainer/cargar partida".pressed.connect(_on_cargar_partida)
+	$VBoxContainer/configuracion.pressed.connect(_on_configuracion)
+	$VBoxContainer/salir.pressed.connect(_on_salir)
+
 func _on_boton_hover():
-	sonido_hover.play()
+	if sonido_hover:
+		sonido_hover.play()
+
+func _on_nueva_partida():
+	$Musica.stop()
+	hide()
+	Dialogic.start("introduccion")
+	Dialogic.timeline_ended.connect(_on_timeline_terminado, CONNECT_ONE_SHOT)
+
+func _on_timeline_terminado():
+	show()
+	$Musica.play()
+
+func _on_cargar_partida():
+	var slot = Dialogic.Save.get_latest_slot()
+	if slot.is_empty() or not Dialogic.Save.has_slot(slot):
+		print("No hay partida guardada")
+		return
+	$Musica.stop()
+	hide()
+	Dialogic.Save.load(slot)
+
+func _on_configuracion():
+	print("Configuración (pendiente)")
+
+func _on_salir():
+	get_tree().quit()
