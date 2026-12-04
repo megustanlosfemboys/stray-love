@@ -24,7 +24,12 @@ func _on_nueva_partida():
 	Dialogic.timeline_ended.connect(_on_timeline_terminado, CONNECT_ONE_SHOT)
 
 func _on_timeline_terminado():
+	Dialogic.clear(Dialogic.ClearFlags.FULL_CLEAR)
+	for nodo in get_tree().root.get_children():
+		if nodo.name.begins_with("DialogicLayout"):
+			nodo.queue_free()
 	show()
+	$Musica.volume_db = 0.0
 	$Musica.play()
 
 func _on_cargar_partida():
@@ -40,4 +45,7 @@ func _on_configuracion():
 	print("Configuración (pendiente)")
 
 func _on_salir():
+	var tween = create_tween()
+	tween.tween_property($Musica, "volume_db", -40.0, 0.5)
+	await tween.finished
 	get_tree().quit()

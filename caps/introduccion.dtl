@@ -9,10 +9,10 @@ atsushi: ¡¿Dónde está mi uniforme?! ¡¿Y mi mochila?!
 audio soundeffect "res://musica/efectos sonido/SOUND EFFECT Cloth rustle.wav"
 narrador: Después de unos minutos de caos, finalmente consigue prepararse y baja rápidamente hasta la entrada de su hogar.
 [background arg="res://fondo/entrada de la casa.png" fade="0.0"]
-join ranpo (idle) rightmost
+join ranpo (idle) rightmost [mirrored="true"]
 narrador: Al llegar a la puerta, se encuentra con Ranpo, su hermana mayor, quien aparentemente llevaba un rato esperándola.
 ranpo (talk): Por fin apareces.
-update ranpo (idle) leftmost
+update ranpo (idle) [mirrored="true"]
 join atsushi leftmost [mirrored="true"]
 atsushi: ¡¿Cuánto tiempo llevas esperando?!
 ranpo (talk): No mucho.
@@ -30,7 +30,7 @@ narrador: Ambas salen de la casa y comienzan a caminar hacia la escuela.
 audio soundeffect "res://musica/efectos sonido/caminando.wav"
 [background arg="res://fondo/calle.png" fade="0.0"]
 audio music "res://musica/relajada.wav" [volume="-20.0"]
-join ranpo (idle) rightmost
+join ranpo (idle) rightmost [mirrored="true"]
 join atsushi leftmost
 # atsushi siempre va a left o leftmost, nunca right o rightmost
 narrador: Después de unos minutos, terminan resignándose a que llegarán tarde de todas formas.
@@ -40,4 +40,5 @@ ranpo (talk): Todo el día papeleo, quejas, reuniones... ¡Es agotador!
 update ranpo (serious)
 narrador: Atsushi la mira de reojo.
 update atsushi (side eye)
-atsushi: <Empty Text Event>
+narrador: Por la forma en que Ranpo habla, parecería que carga con el peso del mundo sobre sus hombros.
+<Empty Text Event>
