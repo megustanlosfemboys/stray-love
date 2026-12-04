@@ -62,7 +62,16 @@ narrador: Atsushi guarda silencio unos segundos. No está precisamente convencid
 	atsushi: Ranpo, ni tú te crees ese drama. Ni siquiera te ves estresada.
 	ranpo (idle): ...
 	ranpo (talk): Qué hermana tan desconsiderada tengo.
+	update ranpo (serious)
 narrador: Ranpo se detiene repentinamente y la mira con una expresión bastante particular.
 ranpo (talk): Ya veo...
 ranpo: Parece que tienes muchas opiniones sobre mi trabajo.
 ranpo (happy): Bueno, ya que eres tan lista y crítica...
+narrador: Saca varios documentos de su bolso y se los entrega a Atsushi.
+atsushi: ¿Qué es esto?
+ranpo (happy): Tareas del consejo estudiantil.
+atsushi: ¿Por qué me las estás dando?
+ranpo (talk): Para que te pongas en mis zapatos.
+ranpo (smile): Así puedes dejar de hablar sin saber lo que significa tener tantas responsabilidades.
+atsushi: ¡Pero yo nunca dije que quisiera hacer tu trabajo!
+update
