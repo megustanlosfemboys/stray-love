@@ -2,70 +2,131 @@ narrador: Dazai encontró la puerta entreabierta. Desde el interior se escuchaba
 join dazai rightmost
 dazai (suprised): ¿Hay alguien aquí?
 join poe leftmost
-poe (Poe Idle):  ¡Ah? ¿Quién es?
-dazai (smile): Buenas tardes, Poe.
-poe (Poe Insecure):  ¿D-Dazai? ¿Qué haces aquí?
-dazai (idle): ¿No puedo visitar el club de literatura?
-poe (Poe Smile):  N-no es eso... simplemente no esperaba verte.
+poe (Poe Idle): ¡Ah? ¿Quién es?
+dazai (Dazai Smile): Buenas tardes, Poe.
+poe (Poe Insecure): ¿D-Dazai? ¿Qué haces aquí?
+dazai (Dazai Idle): ¿No puedo visitar el club de literatura?
+poe (Poe Smile): N-no es eso... simplemente no esperaba verte.
 narrador: Dazai observó el escritorio. Había varios documentos, libros y carpetas amontonados. Poe parecía bastante ocupada intentando organizar todo.
-dazai (suprised): Parece que tienes mucho trabajo.
+dazai (Dazai Surprised): Parece que tienes mucho trabajo.
 poe (Poe Insecure): Sí... Hay algunas cosas que debo terminar antes de que termine el día.
-dazai (smile):  Qué coincidencia. Justo estaba buscando algo que hacer.
+dazai (Dazai Smile): Qué coincidencia. Justo estaba buscando algo que hacer.
 poe (Poe Idle): ¿D-de verdad?
-dazai (forced smile): Por supuesto. ¿Necesitas ayuda?
+dazai (Dazai Forced Smile): Por supuesto. ¿Necesitas ayuda?
 poe (Poe Smile): Bueno... si no te importa, hay un par de cosas que todavía no he podido terminar.
-dazai (smile): Adelante. Te escucho.
+dazai (Dazai Smile): Adelante. Te escucho.
 poe (Poe Talk): Primero, estoy buscando un documento importante del club. Lo tenía sobre este escritorio, pero ahora no consigo encontrarlo.
-dazai (suprised): ¿Y cómo esperas encontrarlo con todo este desorden?
+dazai (Dazai Surprised): ¿Y cómo esperas encontrarlo con todo este desorden?
 poe (Poe Insecure): Lo sé... normalmente intento mantener todo organizado.
-dazai (smile): No te preocupes. Déjamelo a mí.
+dazai (Dazai Smile): No te preocupes. Déjamelo a mí.
 poe (Poe Shiny Eyes): ¿De verdad lo buscarás?
-dazai (forced smile): Ya que estoy aquí, sería descortés marcharme sin hacer nada.
+dazai (Dazai Forced Smile): Ya que estoy aquí, sería descortés marcharme sin hacer nada.
 leave poe
 leave dazai
 [wait time="1.0"]
 join dazai rightmost
 narrador: Dazai comenzó a revisar los papeles que estaban sobre el escritorio. Había hojas de actividades, anotaciones y algunos documentos antiguos.
 narrador: Después de unos minutos, encontró una carpeta debajo de varios libros.
-dazai (smile):  ¿Buscabas esto?
+dazai (Dazai Smile): ¿Buscabas esto?
 join poe leftmost
-poe (Poe Talk Happy):  ¡Sí! ¡Es exactamente ese!
+poe (Poe Talk Happy): ¡Sí! ¡Es exactamente ese!
 dazai: Parece que estaba en un lugar bastante evidente.
-poe (Poe Smile 2):  Muchas gracias... No sabía dónde más buscar.
-dazai (forced smile): No tienes que agradecerme. Todavía me debes el segundo favor.
-poe (Poe Idle):  ¿E-el segundo
-dazai (suprised): Dijiste que había un par de cosas pendientes, ¿no?
+poe (Poe Smile 2): Muchas gracias... No sabía dónde más buscar.
+dazai (Dazai Forced Smile): No tienes que agradecerme. Todavía me debes el segundo favor.
+poe (Poe Idle): ¿E-el segundo?
+dazai (Dazai Surprised): Dijiste que había un par de cosas pendientes, ¿no?
 update dazai (idle)
 poe (Poe Smile 2): ¡Ah! Sí, tienes razón.
 poe (Poe Smile): ¿Podrías ayudarme a ordenar estos libros? Quería clasificarlos por color, pero tuve que ocuparme de otras tareas.
-dazai (suprised): ¿Por color? Qué método tan particular.
+dazai (Dazai Surprised): ¿Por color? Qué método tan particular.
 poe (Poe Smile 2): Es más sencillo para mí encontrar los libros de esa manera.
-dazai (idle):  Entiendo. ¿En qué orden debo colocarlos?
-poe (Poe Talk):  Primero los rojos, después los morados y finalmente los azules.
-dazai (annoyed): Rojo, morado y azul. No parece demasiado complicado.
+dazai (Dazai Idle): Entiendo. ¿En qué orden debo colocarlos?
+poe (Poe Talk): Primero los rojos, después los morados y finalmente los azules.
+dazai (Dazai Annoyed): Rojo, morado y azul. No parece demasiado complicado.
 poe (Poe Smile 2): Gracias por ayudarme.
-dazai (smile): No hay problema.
+dazai (Dazai Smile): No hay problema.
 leave --All--
 narrador: ¿En qué orden debería organizarlos?
 - [ROJO → MORADO → AZUL]
 	join dazai rightmost
-	dazai (idle):  Listo. Creo que he terminado.
+	dazai (Dazai Idle): Listo. Creo que he terminado.
 	join poe leftmost
 	poe (Poe Talk Happy): ¡Está perfecto! Los ordenaste exactamente como te había indicado.
-	dazai (smile):  Parece que tengo talento para esto.
-	poe (Poe Smile 2):  Muchas gracias. Me has ayudado muchísimo.
-	dazai (forced smile): No fue nada.
+	dazai (Dazai Smile): Parece que tengo talento para esto.
+	poe (Poe Smile 2): Muchas gracias. Me has ayudado muchísimo.
+	dazai (Dazai Forced Smile): No fue nada.
 - [MORADO → AZUL → ROJO]
 	join dazai rightmost
-	dazai (smile): Listo. ¿Así está bien?
+	dazai (Dazai Smile): Listo. ¿Así está bien?
 	join poe (Poe Idle) leftmost
 	poe (Poe Idle): Ah... creo que algunos libros quedaron en un orden diferente.
-	dazai (suprised): ¿En serio? Qué descuido el mío.
+	dazai (Dazai Surprised): ¿En serio? Qué descuido el mío.
 	poe (Poe Smile): No te preocupes. Puedo ayudarte a corregirlos.
-	dazai (smile): Qué amable. Entonces dejaré que te encargues de los últimos detalles.
+	dazai (Dazai Smile): Qué amable. Entonces dejaré que te encargues de los últimos detalles.
 	poe (Poe Insecure): Está bien...
 - [AZUL → ROJO → MORADO]
 	join dazai rightmost
-	dazai (smile): Listo. ¿Así está bien?
+	dazai (Dazai Smile): Listo. ¿Así está bien?
 	join poe leftmost
 	poe (Poe Idle): Ah... creo que algunos libros quedaron en un orden diferente.
+	dazai (Dazai Surprised): ¿En serio? Qué descuido el mío.
+	poe (Poe Smile): No te preocupes. Puedo ayudarte a corregirlos.
+	dazai (Dazai Smile): Qué amable. Entonces dejaré que te encargues de los últimos detalles.
+	poe (Poe Insecure): Está bien...
+leave --All--
+join poe (Poe Insecure) leftmost
+narrador: Poe volvió a revisar los documentos que tenía sobre el escritorio. Parecía recordar algo que todavía no había podido resolver.
+join dazai rightmost
+dazai (Dazai Surprised): ¿Sucede algo?
+poe (Poe Insecure): Hay algo más que me preocupa... Las postulaciones para los clubes. Necesito confirmar cuándo termina el plazo para inscribir nuevos integrantes.
+dazai (Dazai Idle): ¿No aparece esa información en alguna parte?
+poe (Poe Talk): Poe\: Debería estar en el tablón de anuncios de la entrada principal. Pero no he tenido tiempo de ir a comprobarlo.
+dazai (Dazai Smile): Puedo ir a revisarlo por ti.
+poe (Poe Talk Happy): ¿Harías eso?
+dazai (Dazai Forced Smile): Claro. No tardaré demasiado.
+update dazai (smile)
+poe (Poe Smile 2): Muchas gracias. Necesito saberlo cuanto antes.
+leave --All--
+join dazai rightmost
+dazai (Dazai Surprised): Aquí está...
+update dazai (Dazai Idle)
+narrador: Se acercó para leerlo con más atención. La fecha era [b]5 de Mayo[/b]
+narrador: Dazai observó el anuncio durante unos segundos antes de regresar al club.
+leave dazai
+[wait time="1.0"]
+join dazai rightmost
+join poe leftmost
+set {Respuesta_67} = 0
+poe (Poe Smile): Oh, ya volviste.
+label No mas 67
+- 5 de mayo
+	dazai (Dazai Smile): Poe, ya encontré la información. Las postulaciones terminan el 5 de mayo.
+	poe (Poe Talk Happy): ¿El 5 de mayo? ¡Ah! Muchas gracias por comprobarlo.
+	dazai (Dazai Forced Smile): No tienes que agradecerme. Después de todo, era bastante sencillo.
+	poe (Poe Smile 2): De todas formas, me has ayudado mucho hoy.
+	dazai (Dazai Smile): Me alegra saberlo.
+- 7 de mayo
+	dazai (Dazai Smile):  Poe, encontré la información. Las postulaciones terminan el 7 de mayo.
+	poe (Poe Idle): ¿El 7 de mayo? Ya veo...
+	dazai (Dazai Idle): ¿Hay algún problema?
+	poe (Poe Smile): No, simplemente pensaba que el plazo terminaba un poco antes.
+	dazai (Dazai Annoyed): Entonces tendrás que organizarte con esa fecha en mente.
+	poe (Poe Smile 2):  Sí... supongo que tienes razón. Gracias por comprobarlo.
+- 15 de mayo
+	dazai (Dazai Smile):  Poe, encontré la información. Las postulaciones terminan el 15 de mayo.
+	poe (Poe Idle): ¿El 15 de mayo? ¿Estás seguro?
+	dazai (Dazai Idle): Eso es lo que indica el anuncio.
+	poe (Poe Insecure):  Entiendo... Entonces todavía tengo algo de tiempo para organizarme.
+	dazai (Dazai Smile): Parece que sí.
+	poe (Poe Smile 2):  Muchas gracias por haberte tomado la molestia de revisarlo.
+- 67 de mayo | [if {Respuesta_67} == 0.0] [else="hide"]
+	dazai (Dazai Playful): Las postulaciones terminan el 67 de mayo.
+	poe (Poe Idle): ......
+	update dazai (Dazai Smile)
+	poe:  …………………………
+	poe: ………………………………………………….
+	poe (Poe Insecure): *suspira*
+	poe (Poe Idle): ……inténtalo de nuevo
+	set {Respuesta_67} = 1.0
+	jump No mas 67
+leave --All--
