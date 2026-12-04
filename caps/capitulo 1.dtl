@@ -90,11 +90,8 @@ dazai (idle): Veamos...
 dazai (smile): Si voy a meterme en un asunto ajeno, al menos debería llevar algo.
 dazai (annoyed): Recuerdo que a Ranpo le gustaba el chocolate, pero hay tantas opciones…
 - Chocolate de Menta
-	set {aciertos} -= 1.0
 - Chocolate de Avellanas
-	set {aciertos} -= 2.0
 - Chocolate de dulce de leche
-	set {aciertos} += 1.0
 dazai (idle): Esto servira.
 leave dazai
 join dazai center
@@ -117,7 +114,7 @@ dazai (idle): No estabas.
 ranpo (smile): Qué observadora.
 dazai (forced smile): Veo que estás muy ocupada.
 ranpo (talk): Lo estoy.
-dazai (annoyed): ¿Leyendo manga y comiendo?
+dazai (forced smile): ¿Leyendo manga y comiendo?
 ranpo (happy): Exactamente. No todos tenemos que estar sufriendo en los pasillos.
 dazai (annoyed): Qué envidia.
 ranpo (idle): ¿No tenías algo que hacer?

@@ -1,0 +1,71 @@
+narrador: Dazai encontró la puerta entreabierta. Desde el interior se escuchaba el sonido de unas hojas moviéndose.
+join dazai rightmost
+dazai (suprised): ¿Hay alguien aquí?
+join poe leftmost
+poe (Poe Idle):  ¡Ah? ¿Quién es?
+dazai (smile): Buenas tardes, Poe.
+poe (Poe Insecure):  ¿D-Dazai? ¿Qué haces aquí?
+dazai (idle): ¿No puedo visitar el club de literatura?
+poe (Poe Smile):  N-no es eso... simplemente no esperaba verte.
+narrador: Dazai observó el escritorio. Había varios documentos, libros y carpetas amontonados. Poe parecía bastante ocupada intentando organizar todo.
+dazai (suprised): Parece que tienes mucho trabajo.
+poe (Poe Insecure): Sí... Hay algunas cosas que debo terminar antes de que termine el día.
+dazai (smile):  Qué coincidencia. Justo estaba buscando algo que hacer.
+poe (Poe Idle): ¿D-de verdad?
+dazai (forced smile): Por supuesto. ¿Necesitas ayuda?
+poe (Poe Smile): Bueno... si no te importa, hay un par de cosas que todavía no he podido terminar.
+dazai (smile): Adelante. Te escucho.
+poe (Poe Talk): Primero, estoy buscando un documento importante del club. Lo tenía sobre este escritorio, pero ahora no consigo encontrarlo.
+dazai (suprised): ¿Y cómo esperas encontrarlo con todo este desorden?
+poe (Poe Insecure): Lo sé... normalmente intento mantener todo organizado.
+dazai (smile): No te preocupes. Déjamelo a mí.
+poe (Poe Shiny Eyes): ¿De verdad lo buscarás?
+dazai (forced smile): Ya que estoy aquí, sería descortés marcharme sin hacer nada.
+leave poe
+leave dazai
+[wait time="1.0"]
+join dazai rightmost
+narrador: Dazai comenzó a revisar los papeles que estaban sobre el escritorio. Había hojas de actividades, anotaciones y algunos documentos antiguos.
+narrador: Después de unos minutos, encontró una carpeta debajo de varios libros.
+dazai (smile):  ¿Buscabas esto?
+join poe leftmost
+poe (Poe Talk Happy):  ¡Sí! ¡Es exactamente ese!
+dazai: Parece que estaba en un lugar bastante evidente.
+poe (Poe Smile 2):  Muchas gracias... No sabía dónde más buscar.
+dazai (forced smile): No tienes que agradecerme. Todavía me debes el segundo favor.
+poe (Poe Idle):  ¿E-el segundo
+dazai (suprised): Dijiste que había un par de cosas pendientes, ¿no?
+update dazai (idle)
+poe (Poe Smile 2): ¡Ah! Sí, tienes razón.
+poe (Poe Smile): ¿Podrías ayudarme a ordenar estos libros? Quería clasificarlos por color, pero tuve que ocuparme de otras tareas.
+dazai (suprised): ¿Por color? Qué método tan particular.
+poe (Poe Smile 2): Es más sencillo para mí encontrar los libros de esa manera.
+dazai (idle):  Entiendo. ¿En qué orden debo colocarlos?
+poe (Poe Talk):  Primero los rojos, después los morados y finalmente los azules.
+dazai (annoyed): Rojo, morado y azul. No parece demasiado complicado.
+poe (Poe Smile 2): Gracias por ayudarme.
+dazai (smile): No hay problema.
+leave --All--
+narrador: ¿En qué orden debería organizarlos?
+- [ROJO → MORADO → AZUL]
+	join dazai rightmost
+	dazai (idle):  Listo. Creo que he terminado.
+	join poe leftmost
+	poe (Poe Talk Happy): ¡Está perfecto! Los ordenaste exactamente como te había indicado.
+	dazai (smile):  Parece que tengo talento para esto.
+	poe (Poe Smile 2):  Muchas gracias. Me has ayudado muchísimo.
+	dazai (forced smile): No fue nada.
+- [MORADO → AZUL → ROJO]
+	join dazai rightmost
+	dazai (smile): Listo. ¿Así está bien?
+	join poe (Poe Idle) leftmost
+	poe (Poe Idle): Ah... creo que algunos libros quedaron en un orden diferente.
+	dazai (suprised): ¿En serio? Qué descuido el mío.
+	poe (Poe Smile): No te preocupes. Puedo ayudarte a corregirlos.
+	dazai (smile): Qué amable. Entonces dejaré que te encargues de los últimos detalles.
+	poe (Poe Insecure): Está bien...
+- [AZUL → ROJO → MORADO]
+	join dazai rightmost
+	dazai (smile): Listo. ¿Así está bien?
+	join poe leftmost
+	poe (Poe Idle): Ah... creo que algunos libros quedaron en un orden diferente.
