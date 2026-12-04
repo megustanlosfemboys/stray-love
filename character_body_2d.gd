@@ -3,7 +3,16 @@ extends CharacterBody2D
 const velocidad = 150.0
 @onready var animacion = $AnimatedSprite2D
 
-func _physics_process(delta):
+func _ready():
+	add_to_group("jugador")
+
+func _physics_process(_delta):
+	if Dialogic.current_timeline != null:
+		velocity = Vector2.ZERO
+		animacion.stop()
+		move_and_slide()
+		return
+
 	velocity = Vector2.ZERO
 
 	if Input.is_action_pressed("IZQUIERDA"):

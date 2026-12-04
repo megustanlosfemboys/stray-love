@@ -25,9 +25,12 @@ func _on_nueva_partida():
 
 func _on_timeline_terminado():
 	Dialogic.clear(Dialogic.ClearFlags.FULL_CLEAR)
+	Dialogic.clear(Dialogic.ClearFlags.FULL_CLEAR)
 	for nodo in get_tree().root.get_children():
 		if nodo.name.begins_with("DialogicLayout"):
 			nodo.queue_free()
+	get_tree().change_scene_to_file("res://mundo atsu.tscn")
+
 	show()
 	$Musica.volume_db = 0.0
 	$Musica.play()
