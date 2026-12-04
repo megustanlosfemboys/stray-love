@@ -1,0 +1,4 @@
+if {aciertos} > 3.0:
+	jump 
+if {aciertos} < 3.0:
+	jump

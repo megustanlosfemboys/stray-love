@@ -90,8 +90,11 @@ dazai (idle): Veamos...
 dazai (smile): Si voy a meterme en un asunto ajeno, al menos debería llevar algo.
 dazai (annoyed): Recuerdo que a Ranpo le gustaba el chocolate, pero hay tantas opciones…
 - Chocolate de Menta
+	set {aciertos} -= 1.0
 - Chocolate de Avellanas
+	set {aciertos} -= 2.0
 - Chocolate de dulce de leche
+	set {aciertos} += 1.0
 dazai (idle): Esto servira.
 leave dazai
 join dazai center

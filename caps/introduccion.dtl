@@ -113,14 +113,24 @@ tanizaki: No te preocupes. Intentaré explicarte lo que tenemos que hacer.
 atsushi (smile): Gracias, Tanizaki.
 leave --All--
 [background arg="#000000ff" fade="0.0"]
-narrador:  Después de unas horas…
+narrador: Después de unas horas…
 [background arg="res://fondo/sala del consejo estudiantil.png" fade="0.0"]
-tanizaki: <Empty Text Event>
-atsushi: <Empty Text Event>
-tanizaki: <Empty Text Event>
-atsushi: <Empty Text Event>
-atsushi: <Empty Text Event>
-tanizaki: <Empty Text Event>
-atsushi: <Empty Text Event>
-tanizaki: <Empty Text Event>
-tanizaki: <Empty Text Event>
+tanizaki: Uff, por fin
+atsushi (side eye): …Ranpo verdaderamente no hace nada, ¿porque no la han echado del consejo estudiantil a este punto?
+tanizaki: ...
+atsushi (worried): …bueno, en fin.
+atsushi (idle): ¿Ya me puedo ir?
+tanizaki: ¡Oh! Espera, te tengo que pedir algo más
+atsushi (side eye): ...
+tanizaki: Es algo simple, no te preocupes
+tanizaki: Hay que presentarle los clubes a una alumna nueva, llegó hace unos dias
+tanizaki: Se llama Dazai
+atsushi (worried): Uhm… ¿Y cómo voy a saber quién es?
+tanizaki: La reconocerás, le prometimos un recorrido despues de clases y ya no debería haber nadie más aparte de nosotros aquí
+atsushi (side eye): ¿Y no acordaron un punto de encuentro o algo…?
+tanizaki: No lo se...
+tanizaki: Solo me pidieron que te dijera eso
+atsushi (thinking): [i]suspira resignada[/i]
+atsushi (happy): Bien, iré a buscarla entonces
+# ahora se supone q el personaje va a buscar a Dazai.
+# afuera de la cafeteria
