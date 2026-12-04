@@ -4,3 +4,68 @@ dazai: Ni siquiera te he pedido nada.
 ango: Y aun así, ya me arrepiento de escucharte.
 dazai: Qué cruel. Sólo necesito información.
 ango: Eso es incluso peor. ¿De quién?
+dazai: Ranpo. ¿La conoces?
+narrador: Ango deja de escribir por un instante.
+ango: ...
+ango: ¿Ranpo? ¿Qué hizo ahora?
+dazai: ¿Por qué asumes que hizo algo?
+ango: Porque estás preguntando por ella.
+dazai: ...
+narrador: Ango suspira y deja el lápiz a un lado.
+ango: Si quieres saber algo de Ranpo, habla con Atsushi.
+dazai: ¿Atsushi? 
+ango: Sí. Se conocen bastante bien.
+dazai: ¿Y por qué no me lo dices tú?
+ango: Porque no es asunto mío. Y porque, si sigues preguntándome, voy a darte trabajo extra.
+dazai: Qué sistema tan corrupto.
+ango: Fuera.
+join atsushi center
+narrador: Atsushi está sentado bajo un cerezo. Se demora unos segundos en notar a Dazai.
+dazai: Atsushi.
+atsushi: ¿Ah? ¡Dazai! ¿Qué haces aquí?
+join dazai center
+dazai: Buscándote.
+atsushi: ¿A mí? ¿Pasa algo?
+dazai: Quería preguntarte algo sobre Ranpo.
+dazai: Parece bastante decaída últimamente.
+update atsushi (worried)
+atsushi: Ah...
+dazai: ¿Ese «ah» significa que sabes algo?
+atsushi: Bueno... es un poco complicado.
+dazai: Me encantan las cosas complicadas. Generalmente tienen una solución bastante sencilla.
+atsushi: No creo que esta la tenga.
+dazai: Qué decepcionante.
+atsushi: Pues... te acuerdas de Poe y Ranpo?
+atsushi: Siguen sin hablarse.
+dazai: ¿y?
+atsushi: Fue hace unos días. Si conocieras a Ranpo sabrías que es un problema más grande de lo que parece.
+dazai: Vaya.
+atsushi: Creo que no querían que los demás se metieran.
+dazai: ¿Y qué pasó?
+atsushi: No lo sé todo. Sólo sé que discutieron bastante. Ranpo estaba molesta y Poe... bueno, Poe dejó de venir al club durante un par de días.
+dazai: ¿Siguen sin hablarse?
+atsushi: Creo que sí.
+dazai: ¿Y tú no has hecho nada?
+atsushi: ¿Qué se supone que debía hacer?
+atsushi: No puedo obligarlas a arreglar las cosas.
+dazai: No dije que las obligaras.
+atsushi: Es que... Ranpo no suele ponerse así. Siempre dice que puede resolver cualquier cosa, pero ahora ni siquiera quiere que le pregunte cómo está.
+dazai: ¿Y Poe?
+atsushi: Poe se lo está tomando peor. Creo que siente que todo fue culpa suya.
+dazai: Interesante.
+atsushi: ¿Interesante?
+dazai: Nada. Pensaba.
+atsushi: Dazai, no estarás planeando algo, ¿verdad?
+dazai: ¿Yo? Jamás.
+atsushi: Eso no me tranquiliza en absoluto.
+- ¿Y si intento hablar con ellas?
+	atsushi: ¿Tú? ¿Hablar con ellas?
+	dazai: ¿Tan difícil de creer es?
+	atsushi: No, es sólo que... no te veo haciendo eso.
+	dazai: Qué imagen tan desagradable tienes de mí.
+- Supongo que no es asunto mío.
+	atsushi: Bueno... supongo que tienes razón.
+	dazai: Pero ahora que lo sé, me da curiosidad.
+	atsushi: Eso tampoco me tranquiliza.
+- ¿Crees que se solucionará?
+	atsushi: No lo sé. Espero que sí.
