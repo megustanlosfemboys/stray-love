@@ -10,14 +10,14 @@
 "style": "",
 "suffix": ""
 },
-&"default_portrait": "idle",
+&"default_portrait": "Dazai Annoyed",
 &"description": "",
 &"display_name": "Dazai",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
-"annoyed": {
+"Dazai Annoyed": {
 "export_overrides": {
 "image": "\"res://sprites/dazai/Dazai annoyed.png\""
 },
@@ -26,7 +26,7 @@
 "scale": 1,
 "scene": ""
 },
-"forced smile": {
+"Dazai Forced Smile": {
 "export_overrides": {
 "image": "\"res://sprites/dazai/Dazai forced smile.png\""
 },
@@ -35,7 +35,7 @@
 "scale": 1,
 "scene": ""
 },
-"idle": {
+"Dazai Idle": {
 "export_overrides": {
 "image": "\"res://sprites/dazai/Dazai idle.png\""
 },
@@ -44,7 +44,7 @@
 "scale": 1,
 "scene": ""
 },
-"playful": {
+"Dazai Playful": {
 "export_overrides": {
 "image": "\"res://sprites/dazai/Dazai playful.png\""
 },
@@ -53,7 +53,7 @@
 "scale": 1,
 "scene": ""
 },
-"smile": {
+"Dazai Smile": {
 "export_overrides": {
 "image": "\"res://sprites/dazai/Dazai smile.png\""
 },
@@ -62,7 +62,7 @@
 "scale": 1,
 "scene": ""
 },
-"suprised": {
+"Dazai Surprised": {
 "export_overrides": {
 "image": "\"res://sprites/dazai/Dazai surprised.png\""
 },
