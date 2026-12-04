@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://j3qtsvm36ug6"
-path="res://.godot/imported/configuracion sel.png-6c6eac0275f8cf266a80175d9a6636de.ctex"
+uid="uid://y3d2cwvuuqdi"
+path="res://.godot/imported/afuera de la sala.png-b2919f746af4ab3965a0bf9d3b8b44c6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://mapa/seleccionado/configuracion sel.png"
-dest_files=["res://.godot/imported/configuracion sel.png-6c6eac0275f8cf266a80175d9a6636de.ctex"]
+source_file="res://fondo/afuera de la sala.png"
+dest_files=["res://.godot/imported/afuera de la sala.png-b2919f746af4ab3965a0bf9d3b8b44c6.ctex"]
 
 [params]
 
