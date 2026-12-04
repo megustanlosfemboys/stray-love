@@ -41,4 +41,28 @@ update ranpo (serious)
 narrador: Atsushi la mira de reojo.
 update atsushi (side eye)
 narrador: Por la forma en que Ranpo habla, parecería que carga con el peso del mundo sobre sus hombros.
-<Empty Text Event>
+narrador: Aunque, considerando su personalidad, resulta difícil tomarse completamente en serio sus quejas.
+atsushi: ¿De verdad estás tan cansada?
+ranpo (talk): ¡Por supuesto! No tienes idea de lo complicado que es mantener todo en orden.
+update ranpo (serious)
+narrador: Atsushi guarda silencio unos segundos. No está precisamente convencida de lo que acaba de escuchar.
+- Como si te importara...
+	atsushi: Lo dices como si te importara mucho... si casi siempre andas en las nubes con lo académico.
+	ranpo (talk): ¡Oye! Una cosa no tiene nada que ver con la otra.
+	update ranpo (idle)
+	atsushi: ¿Ah, no?
+	ranpo (talk): ¡Claro que no! Mis responsabilidades son mucho más importantes.
+- Pobrecita...
+	atsushi: Sí, pobrecita. Qué terrible tener que fingir que trabajas todo el día.
+	ranpo (talk): ¡¿Fingir?! ¡¿Acabas de decir que finjo?!
+	update ranpo (serious)
+	atsushi: No dije nada.
+	ranpo: ¡Lo acabas de decir!
+- Ni tú te lo crees
+	atsushi: Ranpo, ni tú te crees ese drama. Ni siquiera te ves estresada.
+	ranpo (idle): ...
+	ranpo (talk): Qué hermana tan desconsiderada tengo.
+narrador: Ranpo se detiene repentinamente y la mira con una expresión bastante particular.
+ranpo (talk): Ya veo...
+ranpo: Parece que tienes muchas opiniones sobre mi trabajo.
+ranpo (happy): Bueno, ya que eres tan lista y crítica...
