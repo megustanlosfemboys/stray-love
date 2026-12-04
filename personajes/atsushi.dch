@@ -28,9 +28,18 @@
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
 &"portraits": {
+"0.0": {
+"export_overrides": {
+"image": "\"res://sprites/atsushi/atsushi 0_0.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
 "happy": {
 "export_overrides": {
-"image": ""
+"image": "\"res://sprites/atsushi/atsushi happy.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -39,7 +48,16 @@
 },
 "idle": {
 "export_overrides": {
-"image": ""
+"image": "\"res://sprites/atsushi/atsushi idle.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"shy": {
+"export_overrides": {
+"image": "\"res://sprites/atsushi/atsushi shy.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -48,7 +66,16 @@
 },
 "side eye": {
 "export_overrides": {
-"image": ""
+"image": "\"res://sprites/atsushi/atsushi side eye.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"smile": {
+"export_overrides": {
+"image": "\"res://sprites/atsushi/atsushi smile.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
@@ -57,7 +84,25 @@
 },
 "talking": {
 "export_overrides": {
-"image": ""
+"image": "\"res://sprites/atsushi/atsushi talking.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"thinking": {
+"export_overrides": {
+"image": "\"res://sprites/atsushi/atsushi thinking.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"worried": {
+"export_overrides": {
+"image": "\"res://sprites/atsushi/atsushi worried.png\""
 },
 "mirror": false,
 "offset": Vector2(0, 0),
