@@ -1,0 +1,20 @@
+[background arg="#000000ff" fade="0.0"]
+narrador: Habían pasado dos semanas desde aquel encuentro en el club de literatura. Desde entonces, las cosas entre Ranpo y Poe parecían haber cambiado bastante.
+narrador: Ya no existía aquella tensión incómoda que antes se sentía cada vez que estaban juntas
+narrador: De hecho, últimamente era bastante común verlas compartiendo tiempo después de clases..
+[background arg="res://fondo/afuera de la sala.png" fade="0.0"]
+narrador: Dazai había decidido acercarse a Poe para averiguar cómo iban las cosas.
+join dazai (smile) rightmost
+dazai:  Vaya, Poe. Hace tiempo que no hablamos. ¿Cómo te ha ido últimamente?
+join poe (Poe Shiny Eyes) leftmost
+poe (Poe Smile):  ¡Dazai! Estoy bastante bien, gracias por preguntar
+dazai (smile): Me alegra escucharlo. Por cierto, ¿cómo están las cosas con Ranpo?
+poe: ¿Con Ranpo? ¡Oh! Estamos muy bien. Mejor que nunca, de hecho.
+dazai: ¿Ah, sí? Parece que la reconciliación funcionó mejor de lo que esperaba.
+poe: Supongo que sí... Hemos estado pasando mucho tiempo juntas últimamente.
+dazai:  Me imagino. ¿Y eso es todo?
+poe:  Bueno... también empezamos a salir.
+dazai (suprised): ¿Salir? ¿Como en una cita?
+poe (Poe Smile 2): ¡S-sí! Es decir... ¡volvimos a estar juntas!
+dazai (playful): Vaya, vaya. No esperaba que las cosas avanzaran tan rápido.
+poe (Poe Shiny Eyes):  ¡No lo digas de esa manera! Pero... estoy feliz. De verdad.

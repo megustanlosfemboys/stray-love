@@ -39,8 +39,8 @@ directories/dtl_directory={
 "capitulo 1": "res://caps/capitulo 1.dtl",
 "capitulo 2": "res://caps/capitulo 2.dtl",
 "capitulo 3": "res://caps/capitulo 3.dtl",
+"epilogo final bueno": "res://caps/epilogo final bueno.dtl",
 "introduccion": "res://caps/introduccion.dtl",
-"prologo final bueno": "res://caps/prologo final bueno.dtl",
 "prueba texto ranpo": "res://caps/prueba texto ranpo.dtl"
 }
 layout/style_directory={
