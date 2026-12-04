@@ -1,3 +1,7 @@
+[background arg="res://fondo/pasillo.png" fade="0.0"]
+audio "res://fondo/caminando.wav" [volume="-0.1"]
+audio -
+[wait time="2.5"]
 dazai: Ango.
 ango: No.
 dazai: Ni siquiera te he pedido nada.
@@ -19,63 +23,66 @@ dazai: ¿Y por qué no me lo dices tú?
 ango: Porque no es asunto mío. Y porque, si sigues preguntándome, voy a darte trabajo extra.
 dazai: Qué sistema tan corrupto.
 ango: Fuera.
-join atsushi (idle) leftmost
-narrador: Atsushi está sentado bajo un cerezo. Se demora unos segundos en notar a Dazai.
+[wait time="2.0"]
+[background arg="res://fondo/jardin.png" fade="1.5"]
+narrador: Atsushi está sentada bajo un cerezo. Se demora unos segundos en notar a Dazai.
+join atsushi (happy) leftmost
+[wait time="1.1" hide_text="false" skippable="true"]
 join dazai rightmost
 dazai (Dazai Idle): Atsushi.
 atsushi (talking): ¿Ah? ¡Dazai! ¿Qué haces aquí?
 dazai (Dazai Smile): Buscándote.
 atsushi (idle): ¿A mí? ¿Pasa algo?
-dazai: Quería preguntarte algo sobre Ranpo.
+dazai (Dazai Forced Smile): Quería preguntarte algo sobre Ranpo.
 dazai (Dazai Idle): Parece bastante decaída últimamente.
 atsushi (thinking): Ah...
-dazai: ¿Ese «ah» significa que sabes algo?
+dazai (Dazai Smile): ¿Ese «ah» significa que sabes algo?
 atsushi (worried): Bueno... es un poco complicado.
 dazai (Dazai Playful): Me encantan las cosas complicadas. Generalmente tienen una solución bastante sencilla.
 atsushi (thinking): No creo que esta la tenga.
 dazai (Dazai Idle): Qué decepcionante.
 atsushi (worried): Pues... te acuerdas de Poe y Ranpo?
-atsushi: Siguen sin hablarse.
+atsushi (thinking): Siguen sin hablarse.
 dazai (Dazai Annoyed): ¿y?
-atsushi: Fue hace unos días. Si conocieras a Ranpo sabrías que es un problema más grande de lo que parece.
+atsushi (thinking): Fue hace unos días. Si conocieras a Ranpo sabrías que es un problema más grande de lo que parece.
 dazai (Dazai Idle): Vaya.
-atsushi: Creo que no querían que los demás se metieran.
-dazai: ¿Y qué pasó?
+atsushi (side eye): Creo que no querían que los demás se metieran.
+dazai (Dazai Idle): ¿Y qué pasó?
 atsushi (thinking): No lo sé todo. Sólo sé que discutieron bastante. Ranpo estaba molesta y Poe... bueno, Poe dejó de venir al club durante un par de días.
 dazai (Dazai Surprised): ¿Siguen sin hablarse?
 atsushi (worried): Creo que sí.
-dazai: ¿Y tú no has hecho nada?
-atsushi (idle): ¿Qué se supone que debía hacer?
-atsushi (thinking): No puedo obligarlas a arreglar las cosas.
+dazai (Dazai Idle): ¿Y tú no has hecho nada?
+atsushi (thinking): ¿Qué se supone que debía hacer?
+atsushi: No puedo obligarlas a arreglar las cosas.
 dazai (Dazai Idle): No dije que las obligaras.
 atsushi (worried): Es que... Ranpo no suele ponerse así. Siempre dice que puede resolver cualquier cosa, pero ahora ni siquiera quiere que le pregunte cómo está.
-dazai: ¿Y Poe?
+dazai (Dazai Smile): ¿Y Poe?
 atsushi (thinking): Poe se lo está tomando peor. Creo que siente que todo fue culpa suya.
-dazai (Dazai Smile): Interesante.
-atsushi (idle): ¿Interesante?
-dazai (Dazai Idle): Nada. Pensaba.
+dazai (Dazai Playful): Interesante.
+atsushi (0.0): ¿Interesante?
+dazai (Dazai Forced Smile): Nada. Pensaba.
 atsushi (worried): Dazai, no estarás planeando algo, ¿verdad?
 dazai (Dazai Playful): ¿Yo? Jamás.
-atsushi (idle): Eso no me tranquiliza en absoluto.
+atsushi (side eye): Eso no me tranquiliza en absoluto.
 - ¿Y si intento hablar con ellas?
 	atsushi (side eye): ¿Tú? ¿Hablar con ellas?
-	dazai (Dazai Idle): ¿Tan difícil de creer es?
+	dazai (Dazai Playful): ¿Tan difícil de creer es?
 	atsushi (thinking): No, es sólo que... no te veo haciendo eso.
 	dazai (Dazai Annoyed): Qué imagen tan desagradable tienes de mí.
 - Supongo que no es asunto mío.
-	atsushi (idle): Bueno... supongo que tienes razón.
+	atsushi (thinking): Bueno... supongo que tienes razón.
 	dazai (Dazai Playful): Pero ahora que lo sé, me da curiosidad.
-	atsushi (worried): Eso tampoco me tranquiliza.
+	atsushi (0.0): Eso tampoco me tranquiliza.
 - ¿Crees que se solucionará?
 	atsushi (thinking): No lo sé. Espero que sí.
 	dazai (Dazai Idle): ¿Por qué?
 	atsushi (worried): Porque se querían mucho. De verdad.
 atsushi (idle): ...
 atsushi (thinking): Poe hablaba de Ranpo todo el tiempo. Incluso cuando no tenía nada que ver con la conversación.
-dazai (Dazai Idle): ¿Y Ranpo?
+dazai (Dazai Surprised): ¿Y Ranpo?
 atsushi (idle): Ranpo siempre estaba pendiente de ella. Nunca lo admitiría en voz alta pero era muy fácil darse cuenta.
-dazai: Entonces qué desperdicio.
-atsushi (idle): ¿Eh?
+dazai (Dazai Annoyed): Entonces qué desperdicio.
+atsushi (side eye): ¿Eh?
 dazai (Dazai Smile): Nada, nada.
 - ¿Sabes qué podría animarla?
 - Es una pena terrible… ¿Crees que se animaría con un regalo?
