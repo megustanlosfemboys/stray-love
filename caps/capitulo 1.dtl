@@ -134,5 +134,51 @@ ranpo (serious): Tch.
 dazai (forced smile): ¿Lo quieres o no?
 ranpo: Dámelo.
 narrador: Dazai le entrega el chocolate. Ranpo observa el envoltorio.
+if {aciertos} == -2.0:
+	ranpo (serious): ...
+	dazai (Dazai Surprised): ¿Pasa algo?
+	ranpo (serious): ¿De avellanas?
+	dazai (Dazai Idle): Eso parece.
+	ranpo (talk): ¿Poe me mandó esto?
+	dazai: Ajá.
+	ranpo (serious): Soy alérgica a las nueces.
+	dazai (Dazai Surprised): ...
+	dazai (Dazai Idle): Ah.
+	ranpo (serious): ¿Se le olvidó?
+	dazai (Dazai Annoyed): No tengo idea. Yo sólo lo estoy entregando.
+	ranpo: Qué considerada.
+	dazai (Dazai Idle): ¿Quieres que se lo devuelva?
+	ranpo (idle): No hace falta.
+	narrador: Ranpo deja el chocolate sobre la mesa, sin abrirlo.
+	[wait time="1.0"]
+	ranpo (talk): Dile que gracias.
+	dazai: No parece que estés muy agradecida.
+	ranpo (serious): ¿Y qué quieres que haga? ¿Aplaudir?
+	dazai (Dazai Annoyed): Podría ser entretenido.
+	ranpo (idle): Lárgate.
+	dazai (Dazai Idle): ...
+	narrador:  Parece que el detalle no fue recibido de la mejor manera.
+if {aciertos} == -1.0:
+	ranpo (idle): ¿Menta?
+	dazai (Dazai Idle): Sí.
+	ranpo: ...
+	dazai: ¿No te gusta?
+	ranpo (serious): No.
+	dazai (Dazai Annoyed): Vaya.
+	ranpo (idle): ...¿Poe eligió esto?
+	dazai: Supongo.
+	dazai (Dazai Idle): Quizá se confundió.
+	ranpo (serious): Bien.
+	ranpo (idle): No importa.
+	narrador: Ranpo deja el chocolate junto a su manga.
+	ranpo: Dile que gracias, supongo.
+	dazai (Dazai Smile): Se lo diré.
+	ranpo (talk): Aunque no tenías que venir hasta aquí por esto.
+	dazai: No fue demasiado esfuerzo.
+	ranpo (idle): Como quieras.
+	narrador: Ranpo vuelve a leer, aunque parece haber perdido un poco el interés.
 if {aciertos} == 1.0:
+	ranpo (talk): ¡Oh!
+	dazai (Dazai Surprised): Parece que sí.
+	ranpo (happy): ¡Me encanta este!
 	<Empty Text Event>
