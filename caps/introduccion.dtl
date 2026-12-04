@@ -2,36 +2,42 @@
 narrador: 9\:03 AM
 narrador: Atsushi se queda mirando el reloj durante unos instantes, intentando procesar lo que acaba de ver. Sus clases comenzaban a las 8\:00 A.M.
 atsushi: ...
-audio music "res://musica/silly.wav"
+audio music "res://musica/silly.wav" [volume="-20.0"]
 atsushi: ¡¿QUÉ?!
 narrador: Comienza a buscar desesperadamente sus cosas mientras intenta cambiarse lo más rápido posible.
 atsushi: ¡¿Dónde está mi uniforme?! ¡¿Y mi mochila?!
-[voice path="res://musica/SOUND EFFECT Cloth rustle.wav" volume="-3.0"]
+audio soundeffect "res://musica/efectos sonido/SOUND EFFECT Cloth rustle.wav"
 narrador: Después de unos minutos de caos, finalmente consigue prepararse y baja rápidamente hasta la entrada de su hogar.
 [background arg="res://fondo/entrada de la casa.png" fade="0.0"]
-join ranpo (idle) leftmost
+join ranpo (idle) rightmost
 narrador: Al llegar a la puerta, se encuentra con Ranpo, su hermana mayor, quien aparentemente llevaba un rato esperándola.
 ranpo (talk): Por fin apareces.
 update ranpo (idle) leftmost
-join atsushi rightmost [mirrored="true"]
+join atsushi leftmost [mirrored="true"]
 atsushi: ¡¿Cuánto tiempo llevas esperando?!
 ranpo (talk): No mucho.
 update ranpo (idle)
 atsushi: ¿Y no pensabas despertarme?
 ranpo (talk): Te escuché apagar el despertador.
-update ranpo (serious)
+update ranpo (serious) [fade="Fade Cross" fade_length="0.0"]
 atsushi: ¡Lo apagué dormida!
 narrador: Ranpo simplemente se encoge de hombros, sin darle demasiada importancia al asunto.
 ranpo (talk): Bueno, ya estás despierta. ¿Nos vamos?
-leave --All--
+leave ranpo
+leave atsushi
 [background arg="#000000ff" fade="0.0"]
 narrador: Ambas salen de la casa y comienzan a caminar hacia la escuela.
-[voice path="res://musica/efectos sonido/caminando.wav" volume="0.0"]
+audio soundeffect "res://musica/efectos sonido/caminando.wav"
 [background arg="res://fondo/calle.png" fade="0.0"]
-join ranpo (idle) leftmost
-join atsushi rightmost
+audio music "res://musica/relajada.wav" [volume="-20.0"]
+join ranpo (idle) rightmost
+join atsushi leftmost
+# atsushi siempre va a left o leftmost, nunca right o rightmost
 narrador: Después de unos minutos, terminan resignándose a que llegarán tarde de todas formas.
 ranpo (talk): Ugh... En serio, tener que lidiar con el consejo estudiantil tan temprano es un fastidio total.
-ranpo: Todo el día papeleo, quejas, reuniones... ¡Es agotador!
+update ranpo (idle)
+ranpo (talk): Todo el día papeleo, quejas, reuniones... ¡Es agotador!
+update ranpo (serious)
 narrador: Atsushi la mira de reojo.
 update atsushi (side eye)
+atsushi: <Empty Text Event>
