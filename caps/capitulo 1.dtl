@@ -22,76 +22,79 @@ ango: Fuera.
 join atsushi (idle) leftmost
 narrador: Atsushi está sentado bajo un cerezo. Se demora unos segundos en notar a Dazai.
 join dazai rightmost
-dazai (idle): Atsushi.
+dazai (Dazai Idle): Atsushi.
 atsushi (talking): ¿Ah? ¡Dazai! ¿Qué haces aquí?
-dazai (smile): Buscándote.
+dazai (Dazai Smile): Buscándote.
 atsushi (idle): ¿A mí? ¿Pasa algo?
 dazai: Quería preguntarte algo sobre Ranpo.
-dazai (idle): Parece bastante decaída últimamente.
+dazai (Dazai Idle): Parece bastante decaída últimamente.
 atsushi (thinking): Ah...
 dazai: ¿Ese «ah» significa que sabes algo?
 atsushi (worried): Bueno... es un poco complicado.
-dazai (playful): Me encantan las cosas complicadas. Generalmente tienen una solución bastante sencilla.
+dazai (Dazai Playful): Me encantan las cosas complicadas. Generalmente tienen una solución bastante sencilla.
 atsushi (thinking): No creo que esta la tenga.
-dazai (idle): Qué decepcionante.
+dazai (Dazai Idle): Qué decepcionante.
 atsushi (worried): Pues... te acuerdas de Poe y Ranpo?
 atsushi: Siguen sin hablarse.
-dazai (annoyed): ¿y?
+dazai (Dazai Annoyed): ¿y?
 atsushi: Fue hace unos días. Si conocieras a Ranpo sabrías que es un problema más grande de lo que parece.
-dazai (idle): Vaya.
+dazai (Dazai Idle): Vaya.
 atsushi: Creo que no querían que los demás se metieran.
 dazai: ¿Y qué pasó?
 atsushi (thinking): No lo sé todo. Sólo sé que discutieron bastante. Ranpo estaba molesta y Poe... bueno, Poe dejó de venir al club durante un par de días.
-dazai (suprised): ¿Siguen sin hablarse?
+dazai (Dazai Surprised): ¿Siguen sin hablarse?
 atsushi (worried): Creo que sí.
-dazai (suprised): ¿Y tú no has hecho nada?
+dazai: ¿Y tú no has hecho nada?
 atsushi (idle): ¿Qué se supone que debía hacer?
 atsushi (thinking): No puedo obligarlas a arreglar las cosas.
-dazai (idle): No dije que las obligaras.
+dazai (Dazai Idle): No dije que las obligaras.
 atsushi (worried): Es que... Ranpo no suele ponerse así. Siempre dice que puede resolver cualquier cosa, pero ahora ni siquiera quiere que le pregunte cómo está.
 dazai: ¿Y Poe?
 atsushi (thinking): Poe se lo está tomando peor. Creo que siente que todo fue culpa suya.
-dazai (smile): Interesante.
+dazai (Dazai Smile): Interesante.
 atsushi (idle): ¿Interesante?
-dazai (idle): Nada. Pensaba.
+dazai (Dazai Idle): Nada. Pensaba.
 atsushi (worried): Dazai, no estarás planeando algo, ¿verdad?
-dazai (playful): ¿Yo? Jamás.
+dazai (Dazai Playful): ¿Yo? Jamás.
 atsushi (idle): Eso no me tranquiliza en absoluto.
 - ¿Y si intento hablar con ellas?
 	atsushi (side eye): ¿Tú? ¿Hablar con ellas?
-	dazai (idle): ¿Tan difícil de creer es?
+	dazai (Dazai Idle): ¿Tan difícil de creer es?
 	atsushi (thinking): No, es sólo que... no te veo haciendo eso.
-	dazai (idle): Qué imagen tan desagradable tienes de mí.
+	dazai (Dazai Annoyed): Qué imagen tan desagradable tienes de mí.
 - Supongo que no es asunto mío.
 	atsushi (idle): Bueno... supongo que tienes razón.
-	dazai (smile): Pero ahora que lo sé, me da curiosidad.
+	dazai (Dazai Playful): Pero ahora que lo sé, me da curiosidad.
 	atsushi (worried): Eso tampoco me tranquiliza.
 - ¿Crees que se solucionará?
 	atsushi (thinking): No lo sé. Espero que sí.
-	dazai (idle): ¿Por qué?
+	dazai (Dazai Idle): ¿Por qué?
 	atsushi (worried): Porque se querían mucho. De verdad.
 atsushi (idle): ...
 atsushi (thinking): Poe hablaba de Ranpo todo el tiempo. Incluso cuando no tenía nada que ver con la conversación.
-dazai (idle): ¿Y Ranpo?
+dazai (Dazai Idle): ¿Y Ranpo?
 atsushi (idle): Ranpo siempre estaba pendiente de ella. Nunca lo admitiría en voz alta pero era muy fácil darse cuenta.
 dazai: Entonces qué desperdicio.
 atsushi (idle): ¿Eh?
-dazai (smile): Nada, nada.
+dazai (Dazai Smile): Nada, nada.
 - ¿Sabes qué podría animarla?
 - Es una pena terrible… ¿Crees que se animaría con un regalo?
 atsushi (talking): Uhm… Se que a Ranpo le gusta el [b]«chocolate de dulce de leche»[/b], Poe siempre se lo regalaba
-dazai (smile): Entiendo.
-dazai (forced smile): Adios.
+dazai (Dazai Smile): Entiendo.
+dazai (Dazai Forced Smile): Adios.
 leave dazai
 atsushi (idle): Uh... te veo luego entonces.
 leave atsushi
 join dazai center
-dazai (idle): Veamos...
-dazai (smile): Si voy a meterme en un asunto ajeno, al menos debería llevar algo.
-dazai (annoyed): Recuerdo que a Ranpo le gustaba el chocolate, pero hay tantas opciones…
+dazai (Dazai Idle): Veamos...
+dazai (Dazai Smile): Si voy a meterme en un asunto ajeno, al menos debería llevar algo.
+dazai (Dazai Annoyed): Recuerdo que a Ranpo le gustaba el chocolate, pero hay tantas opciones…
 - Chocolate de Menta
+	set {aciertos} = -1.0
 - Chocolate de Avellanas
+	set {aciertos} = -2.0
 - Chocolate de dulce de leche
+	set {aciertos} = 1.0
 dazai (idle): Esto servira.
 leave dazai
 join dazai center
@@ -131,3 +134,5 @@ ranpo (serious): Tch.
 dazai (forced smile): ¿Lo quieres o no?
 ranpo: Dámelo.
 narrador: Dazai le entrega el chocolate. Ranpo observa el envoltorio.
+if {aciertos} == 1.0:
+	<Empty Text Event>
