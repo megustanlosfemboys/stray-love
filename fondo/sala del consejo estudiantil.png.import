@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cs0rwb4gddg7s"
-path="res://.godot/imported/nueva partida.png-4ece25b1e665472bb4edb3773067db26.ctex"
+uid="uid://bjohfvqj5aftk"
+path="res://.godot/imported/sala del consejo estudiantil.png-24ff8c54e480a757a08a6c89784a72bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://no seleccionado/nueva partida.png"
-dest_files=["res://.godot/imported/nueva partida.png-4ece25b1e665472bb4edb3773067db26.ctex"]
+source_file="res://fondo/sala del consejo estudiantil.png"
+dest_files=["res://.godot/imported/sala del consejo estudiantil.png-24ff8c54e480a757a08a6c89784a72bf.ctex"]
 
 [params]
 

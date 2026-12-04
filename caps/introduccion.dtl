@@ -79,3 +79,48 @@ update atsushi (side eye)
 ranpo (smile): No importa. Estoy segura de que podrás hacerlo.
 leave ranpo [animation="Slide To Left"]
 narrador: Antes de que pueda reclamar nuevamente, Ranpo acelera el paso y se mezcla entre la multitud de estudiantes que se dirigen hacia la entrada de la escuela.
+atsushi (talking): ¡Oye, Ranpo...!
+update atsushi (idle)
+narrador: ...
+narrador: Ranpo se ha ido
+atsushi (worried): Genial. Justo lo que me faltaba hoy.
+[wait_input]
+[background arg="#000000ff" fade="0.4"]
+narrador: Finalmente, Atsushi llega a su sala
+[background arg="res://fondo/afuera de la sala.png" fade="0.0"]
+narrador: Pero justo antes de entrar, puede sentir como la tiran del brazo
+atsushi (worried): ¿Tanizaki...? ¿Qué pasa?
+tanizaki: Me dijeron que tú te habías ofrecido a ayudar con el consejo estudiantil.
+atsushi (side eye): ...
+atsushi (talking): ¿Yo...?
+update atsushi (idle)
+narrador: Tanizaki asiente, esperando una respuesta.
+- No lo recuerdo
+	atsushi (thinking): ¿Yo? No recuerdo haberme ofrecido a nada...
+	tanizaki: ¿En serio? Eso fue lo que me dijeron.
+	atsushi (side eye): Bueno... quizás hubo un pequeño malentendido.
+- Tienes razón
+	atsushi (smile): Oh, sí. Tienes razón, Tanizaki. Ya lo recordé.
+	tanizaki: ¡Ah! Entonces está todo bien.
+- Fue cosa de Ranpo
+	atsushi (side eye): Espera... Esto tiene que haber sido cosa de Ranpo.
+	tanizaki: ¿Ranpo?
+	atsushi (thinking): Estoy segura de que tuvo algo que ver.
+	tanizaki: Bueno, al menos ahora entiendo por qué parecías tan confundida.
+tanizaki: De todas formas, me alegra que puedas ayudar. Hay bastantes cosas pendientes.
+atsushi: Supongo que no tengo muchas opciones.
+tanizaki: No te preocupes. Intentaré explicarte lo que tenemos que hacer.
+atsushi (smile): Gracias, Tanizaki.
+leave --All--
+[background arg="#000000ff" fade="0.0"]
+narrador:  Después de unas horas…
+[background arg="res://fondo/sala del consejo estudiantil.png" fade="0.0"]
+tanizaki: <Empty Text Event>
+atsushi: <Empty Text Event>
+tanizaki: <Empty Text Event>
+atsushi: <Empty Text Event>
+atsushi: <Empty Text Event>
+tanizaki: <Empty Text Event>
+atsushi: <Empty Text Event>
+tanizaki: <Empty Text Event>
+tanizaki: <Empty Text Event>
