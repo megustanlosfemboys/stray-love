@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://c4r4q8ydbcm6x" path="res://mapa/jardín cartel.png" id="9_ejdvw"]
 [ext_resource type="PackedScene" uid="uid://cp6dbcuubrnuc" path="res://movimiento.tscn" id="10_jkr7t"]
 [ext_resource type="AudioStream" uid="uid://cvlodvbwqlij1" path="res://musica/para-el-mapa.wav" id="11_1va4m"]
+[ext_resource type="Script" uid="uid://d0w06hh5fjgbv" path="res://cafeteria.gd" id="12_i1c4a"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1b833"]
 
@@ -11209,6 +11210,7 @@ autoplay = true
 
 [node name="cafeteria" type="Area2D" parent="." unique_id=1147933426]
 position = Vector2(47, 34)
+script = ExtResource("12_i1c4a")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="cafeteria" unique_id=2116121014]
 position = Vector2(430, 444)
