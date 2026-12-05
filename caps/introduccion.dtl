@@ -89,38 +89,42 @@ atsushi (worried): Genial. Justo lo que me faltaba hoy.
 narrador: Finalmente, Atsushi llega a su sala
 [background arg="res://fondo/afuera de la sala.png" fade="0.0"]
 narrador: Pero justo antes de entrar, puede sentir como la tiran del brazo
+join tanizaki (Idle) rightmost [mirrored="true"]
 atsushi (worried): ¿Tanizaki...? ¿Qué pasa?
-tanizaki: Me dijeron que tú te habías ofrecido a ayudar con el consejo estudiantil.
+tanizaki (Talk): Me dijeron que tú te habías ofrecido a ayudar con el consejo estudiantil.
+update tanizaki (Unsure)
 atsushi (side eye): ...
 atsushi (talking): ¿Yo...?
 update atsushi (idle)
 narrador: Tanizaki asiente, esperando una respuesta.
 - No lo recuerdo
 	atsushi (thinking): ¿Yo? No recuerdo haberme ofrecido a nada...
-	tanizaki: ¿En serio? Eso fue lo que me dijeron.
+	tanizaki (Talk): ¿En serio? Eso fue lo que me dijeron.
+	update tanizaki (Unsure)
 	atsushi (side eye): Bueno... quizás hubo un pequeño malentendido.
 - Tienes razón
 	atsushi (smile): Oh, sí. Tienes razón, Tanizaki. Ya lo recordé.
-	tanizaki: ¡Ah! Entonces está todo bien.
+	tanizaki (Smile): ¡Ah! Entonces está todo bien.
 - Fue cosa de Ranpo
 	atsushi (side eye): Espera... Esto tiene que haber sido cosa de Ranpo.
-	tanizaki: ¿Ranpo?
+	tanizaki (Unsure): ¿Ranpo?
 	atsushi (thinking): Estoy segura de que tuvo algo que ver.
-	tanizaki: Bueno, al menos ahora entiendo por qué parecías tan confundida.
-tanizaki: De todas formas, me alegra que puedas ayudar. Hay bastantes cosas pendientes.
-atsushi: Supongo que no tengo muchas opciones.
-tanizaki: No te preocupes. Intentaré explicarte lo que tenemos que hacer.
+	tanizaki (Smile): Bueno, al menos ahora entiendo por qué parecías tan confundida.
+tanizaki (Smile 2): De todas formas, me alegra que puedas ayudar. Hay bastantes cosas pendientes.
+atsushi (talking): Supongo que no tengo muchas opciones.
+update atsushi (thinking)
+tanizaki (Smile): No te preocupes. Intentaré explicarte lo que tenemos que hacer.
 atsushi (smile): Gracias, Tanizaki.
 leave --All--
 [background arg="#000000ff" fade="0.0"]
 narrador: Después de unas horas…
 [background arg="res://fondo/sala del consejo estudiantil.png" fade="0.0"]
-join tanizaki (Idle) rightmost
+join tanizaki (Idle) rightmost [mirrored="true"]
 tanizaki (Talk): Uff, por fin
-join atsushi leftmost
+join atsushi (side eye) leftmost
 atsushi (side eye): …Ranpo verdaderamente no hace nada, ¿porque no la han echado del consejo estudiantil a este punto?
-tanizaki: ...
-atsushi (worried): …bueno, en fin.
+tanizaki (Unsure): ...
+atsushi (0.0): …bueno, en fin.
 atsushi (idle): ¿Ya me puedo ir?
 tanizaki: ¡Oh! Espera, te tengo que pedir algo más
 atsushi (side eye): ...
@@ -191,12 +195,28 @@ poe (Poe Insecure): Tuvimos una pequeña discusión que terminó escalando hasta
 	dazai (Dazai Smile): Deberías tratar de hablar con ella
 	poe (Poe Talk): Sí, pero está muy enojada…
 	poe (Poe Insecure): No creo poder hacerlo
-atsushi (worried):  En verdad deberías hablarlo con ella, no es sano que sigan evitándose así.
+atsushi (worried): En verdad deberías hablarlo con ella, no es sano que sigan evitándose así.
 poe (Poe Talk): Lo se, no tienes que repetirlo.
 update poe (Poe Insecure)
 atsushi (smile): Bueno… nosotras ya nos vamos, es tarde.
-atsushi (happy):  Tú también deberías, a menos que quieras quedarte a dormir aquí.
+atsushi (happy): Tú también deberías, a menos que quieras quedarte a dormir aquí.
 poe (Poe Shiny Eyes): Tienes razón…
 atsushi (talking): Cuídate. Suerte con Ranpo
 dazai (Dazai Forced Smile): Adiós
-[background arg="res://fondo/pasillo.png" fade="0.0"]
+leave poe
+narrador: Ambas salen de la sala y se dirigen a la salida
+[background arg="res://fondo/puerta principal.png" fade="0.0"]
+atsushi (worried): En verdad me preocupan las dos.
+atsushi (thinking): Pero es cosa de ellas, deben saber arreglarlo.
+dazai (Dazai Smile): Tienes razón.
+narrador: Atsushi mira la hora. Ya son casi las 8 pm
+atsushi (smile):  Ya voy tarde para mi casa, adiosito
+leave atsushi [animation="Slide To Left"]
+dazai (Dazai Idle): Adiós…
+dazai (Dazai Idle): [i]Parece que el problema entre Poe y Ranpo no se va a solucionar sólo…\
+[/i]
+dazai (Dazai Smile): [i]No creo que se enojen si me entrometo un poco… \
+[/i]
+[background arg="#000000ff" fade="0.0"]
+narrador: Fin de la introducción
+jump capitulo 1/

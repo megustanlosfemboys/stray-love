@@ -36,13 +36,13 @@ directories/dch_directory={
 "unit_test_character": "res://Tests/Resources/unit_test_character.dch"
 }
 directories/dtl_directory={
-"Final neutral": "res://Final neutral.dtl",
+"Final neutral": "res://caps/Final neutral.dtl",
 "capitulo 1": "res://caps/capitulo 1.dtl",
 "capitulo 2": "res://caps/capitulo 2.dtl",
 "capitulo 3": "res://caps/capitulo 3.dtl",
 "epilogo final bueno": "res://caps/epilogo final bueno.dtl",
-"introduccion": "res://caps/introduccion.dtl",
-"prueba texto ranpo": "res://caps/prueba texto ranpo.dtl"
+"epilogo final malo": "res://epilogo final malo.dtl",
+"introduccion": "res://caps/introduccion.dtl"
 }
 layout/style_directory={
 "": "res://styles text box/style 1.tres",
