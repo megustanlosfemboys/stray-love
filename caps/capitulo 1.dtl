@@ -1,6 +1,6 @@
 [background arg="res://fondo/pasillo.png" fade="0.0"]
-audio "res://fondo/caminando.wav" [volume="-0.1"]
-audio -
+audio music "res://musica/relajada.wav"
+audio soundeffect "res://fondo/caminando.wav" [volume="0.0"]
 [wait time="2.5"]
 dazai: Ango.
 ango: No.
@@ -27,7 +27,7 @@ ango: Fuera.
 [background arg="res://fondo/jardin.png" fade="1.5"]
 narrador: Atsushi está sentada bajo un cerezo. Se demora unos segundos en notar a Dazai.
 join atsushi (happy) leftmost
-[wait time="1.1" hide_text="false" skippable="true"]
+[wait time="1.3" hide_text="false" skippable="true"]
 join dazai rightmost
 dazai (Dazai Idle): Atsushi.
 atsushi (talking): ¿Ah? ¡Dazai! ¿Qué haces aquí?
@@ -92,25 +92,31 @@ dazai (Dazai Forced Smile): Adios.
 leave dazai
 atsushi (idle): Uh... te veo luego entonces.
 leave atsushi
+[wait time="2.0"]
+[background arg="res://fondo/afuera de la sala.png" fade="1.5"]
 join dazai center
 dazai (Dazai Idle): Veamos...
 dazai (Dazai Smile): Si voy a meterme en un asunto ajeno, al menos debería llevar algo.
 dazai (Dazai Annoyed): Recuerdo que a Ranpo le gustaba el chocolate, pero hay tantas opciones…
 - Chocolate de Menta
-	set {aciertos} = -1.0
+	set {chocolate} = -1.0
 - Chocolate de Avellanas
-	set {aciertos} = -2.0
+	set {chocolate} = -2.0
 - Chocolate de dulce de leche
-	set {aciertos} = 1.0
-dazai (idle): Esto servira.
+	set {chocolate} = 1.0
+dazai (Dazai Smile): Esto servira.
 leave dazai
+[wait time="2.0"]
+[background arg="res://fondo/sala del consejo estudiantil.png" fade="1.5"]
 join dazai center
 narrador: Dazai abre la puerta y mira hacia el interior. No hay nadie.
 dazai (suprised): ¿Ranpo?
-dazai (idle): Qué raro. Juraría que Atsushi dijo que estaría por aquí.
+dazai (Dazai Surprised): Qué raro. Juraría que Atsushi dijo que estaría por aquí.
 narrador: Dazai mira alrededor antes de cerrar la puerta.
 dazai (annoyed): [i]Bueno, tampoco esperaba encontrarla trabajando.[/i]
 leave dazai
+[background arg="res://fondo/sala de videojuegos.png" fade="2.0"]
+[wait time="2.0"]
 narrador: La puerta está entreabierta. Dentro, Ranpo está sentada frente a una mesa, leyendo un manga mientras come tranquilamente.
 join dazai rightmost
 dazai (suprised): Ahí estás.
@@ -119,17 +125,17 @@ ranpo (serious): ¿Hm?
 dazai (smile): Te estaba buscando.
 ranpo (idle): ¿A mí? ¿Para qué?
 dazai (idle): Fui a buscarte al consejo estudiantil.
-ranpo: ...¿Y?
+ranpo (talk): ...¿Y?
 dazai (idle): No estabas.
 ranpo (smile): Qué observadora.
 dazai (forced smile): Veo que estás muy ocupada.
-ranpo (talk): Lo estoy.
+ranpo (smile): Lo estoy.
 dazai (forced smile): ¿Leyendo manga y comiendo?
 ranpo (happy): Exactamente. No todos tenemos que estar sufriendo en los pasillos.
 dazai (annoyed): Qué envidia.
 ranpo (idle): ¿No tenías algo que hacer?
 dazai (suprised): Ah, cierto
-update dazai (idle)
+update dazai (Dazai Forced Smile)
 narrador: Dazai saca un chocolate de su bolsillo.
 dazai (idle): Poe te manda esto.
 ranpo (serious): ...
@@ -139,9 +145,9 @@ ranpo (talk): ¿Y por qué no vino ella?
 dazai (idle): No lo sé. Supongo que quería evitar una conversación incómoda.
 ranpo (serious): Tch.
 dazai (forced smile): ¿Lo quieres o no?
-ranpo: Dámelo.
+ranpo (serious): Dámelo.
 narrador: Dazai le entrega el chocolate. Ranpo observa el envoltorio.
-if {aciertos} == -2.0:
+if {chocolate} == -2.0:
 	ranpo (serious): ...
 	dazai (Dazai Surprised): ¿Pasa algo?
 	ranpo (serious): ¿De avellanas?
@@ -164,8 +170,8 @@ if {aciertos} == -2.0:
 	dazai (Dazai Annoyed): Podría ser entretenido.
 	ranpo (idle): Lárgate.
 	dazai (Dazai Idle): ...
-	narrador:  Parece que el detalle no fue recibido de la mejor manera.
-if {aciertos} == -1.0:
+	narrador: Parece que el detalle no fue recibido de la mejor manera.
+if {chocolate} == -1.0:
 	ranpo (idle): ¿Menta?
 	dazai (Dazai Idle): Sí.
 	ranpo: ...
@@ -184,8 +190,58 @@ if {aciertos} == -1.0:
 	dazai: No fue demasiado esfuerzo.
 	ranpo (idle): Como quieras.
 	narrador: Ranpo vuelve a leer, aunque parece haber perdido un poco el interés.
-if {aciertos} == 1.0:
+if {chocolate} == 1.0:
 	ranpo (talk): ¡Oh!
+	ranpo (smile): ¡Es de dulce de leche!
 	dazai (Dazai Surprised): Parece que sí.
 	ranpo (happy): ¡Me encanta este!
-	<Empty Text Event>
+	dazai (Dazai Playful): Qué bien.
+	ranpo (talk): ¿Poe lo eligió?
+	dazai (Dazai Idle): Eso parece.
+	ranpo (serious): Vaya...
+	[wait time="1.2"]
+	narrador: Ranpo observa el envoltorio durante unos segundos.
+	ranpo (happy): ...
+	[wait time="1.2"]
+	ranpo (idle): Todavía se acuerda.
+	dazai (Dazai Smile): ¿De qué?
+	ranpo (happy): Nada.
+	dazai (Dazai Idle): Está bien.
+	ranpo (talk): Bueno, dile que gracias.
+	dazai: Se lo diré.
+	ranpo (smile): Y... dile que estaba rico. Aunque todavía no me lo he comido.
+	dazai (Dazai Annoyed): Qué exigente con los informes.
+	ranpo (serious): ¡Es importante!
+	ranpo (idle): ...
+	audio soundeffect "res://musica/efectos sonido/SOUND EFFECT Cloth rustle.wav" [volume="-0.30000000000000004"]
+	narrador: Ranpo guarda cuidadosamente el chocolate junto a sus cosas.
+	update ranpo (happy) leftmost
+	[wait time="1.7" hide_text="false"]
+ranpo (idle): Oye, Dazai.
+dazai (Dazai Surprised): ¿Sí?
+ranpo (talk): ¿Cómo está Poe?
+dazai (Dazai Annoyed): ¿Por qué no le preguntas tú?
+ranpo (serious): Te hice una pregunta.
+dazai (Dazai Idle): Está bien, supongo.
+ranpo (talk): Ya veo.
+ranpo (serious): ...
+narrador: Ranpo vuelve a concentrarse en su manga.
+dazai (Dazai Forced Smile): Supongo que ya me voy.
+[wait time="1.5" hide_text="false"]
+ranpo (idle): Dazai.
+dazai (Dazai Annoyed): ¿Otra vez?
+ranpo (talk): Gracias por traerlo.
+dazai (Dazai Surprised): No tienes que agradecerme. El mérito es de Poe.
+ranpo (serious): Ya lo sé.
+narrador: Ranpo se queda mirando el chocolate durante unos instantes antes de volver a su manga.
+leave dazai [animation="Slide To Left" length="1.0"]
+ranpo (idle): ...
+[wait time="1.5" hide_text="false"]
+update ranpo (happy) leftmost
+[wait time="1.5"]
+leave ranpo
+[background arg="res://fondo/pasillo.png" fade="1.3" wait="true"]
+join dazai center
+dazai: ...
+dazai (Dazai Playful): [i]Parece que todavía le importa lo que Poe piensa de ella.[/i]
+dazai (Dazai Annoyed): [i]Aunque ninguna de las dos parece tener intención de dar el primer paso.[/i]

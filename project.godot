@@ -52,7 +52,8 @@ layout/style_list=["res://styles text box/style 1.tres"]
 layout/default_style="res://styles text box/style 1.tres"
 variables={
 "Respuesta_67": "0.0",
-"aciertos": 0.0
+"aciertos": 0.0,
+"chocolate": "0.0"
 }
 text/letter_speed=0.055
 text/initial_text_reveal_skippable=true
