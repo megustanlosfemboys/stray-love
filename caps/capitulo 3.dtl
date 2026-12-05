@@ -38,6 +38,6 @@ poe: Sí... Hasta luego, Dazai.
 if {aciertos} > 0.0:
 	jump epilogo final bueno/
 elif {aciertos} > -2.0:
-	jump 
+	jump Final neutral/
 else:
-	jump
+	jump epilogo final malo/
