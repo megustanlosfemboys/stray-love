@@ -38,9 +38,8 @@ poe: Está bien. Iré.
 dazai: Excelente. Entonces nos vemos a las cinco.
 poe: Sí... Hasta luego, Dazai.
 if {aciertos} > 0.0:
-	if {aciertos} < 0.0:
-		jump 
-if :
-	jump 
-if {aciertos} > 0.0:
 	jump epilogo final bueno/
+elif {aciertos} > -2.0:
+	jump 
+else:
+	jump
