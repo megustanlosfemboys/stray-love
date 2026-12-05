@@ -28,7 +28,7 @@ dazai: Buenas tardes, Poe.
 poe: ¡Ah! Dazai... No te había escuchado entrar.
 dazai: ¿Tienes un momento?
 poe: Sí, claro. ¿Sucede algo?
-dazai:  Quería pedirte que nos encontráramos después de clases.
+dazai: Quería pedirte que nos encontráramos después de clases.
 poe: ¿Nosotros?
 dazai: Bueno, tú y yo. A las cinco, en la azotea.
 poe: ¿La azotea? ¿Para qué?
@@ -37,3 +37,10 @@ poe: ...
 poe: Está bien. Iré.
 dazai: Excelente. Entonces nos vemos a las cinco.
 poe: Sí... Hasta luego, Dazai.
+if {aciertos} > 0.0:
+	if {aciertos} < 0.0:
+		jump 
+if :
+	jump 
+if {aciertos} > 0.0:
+	jump epilogo final bueno/

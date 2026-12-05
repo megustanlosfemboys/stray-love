@@ -7,6 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://chbwqii4ifl2a" path="res://mapa/cafe.png" id="5_v4gou"]
 [ext_resource type="PackedScene" uid="uid://x388c1x7l74c" path="res://movimiento atsu.tscn" id="6_nqnkg"]
 [ext_resource type="AudioStream" uid="uid://cvlodvbwqlij1" path="res://musica/para-el-mapa.wav" id="7_alr27"]
+[ext_resource type="Texture2D" uid="uid://do4yw7oxde2al" path="res://movimiento/dazai/dazai front.png" id="7_igjev"]
+[ext_resource type="Script" uid="uid://cbixhy8wcdopl" path="res://zona_dazai.gd" id="8_2aic0"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1b833"]
 
@@ -11144,13 +11146,20 @@ tile_set = SubResource("TileSet_wyugj")
 
 [node name="player 2" parent="." unique_id=2105350544 instance=ExtResource("6_nqnkg")]
 
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1070253483]
+texture_filter = 1
+position = Vector2(303.99997, 424)
+scale = Vector2(0.9189815, 0.87999994)
+texture = ExtResource("7_igjev")
+
 [node name="MusicaMapa" type="AudioStreamPlayer2D" parent="." unique_id=1039994989]
 stream = ExtResource("7_alr27")
 volume_db = -10.0
 autoplay = true
 
-[node name="Area2D" type="Area2D" parent="." unique_id=747477165]
+[node name="ZonaDazai" type="Area2D" parent="." unique_id=747477165]
+script = ExtResource("8_2aic0")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=124053722]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaDazai" unique_id=124053722]
 position = Vector2(304.5, 446.5)
 shape = SubResource("RectangleShape2D_slyti")
