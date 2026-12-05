@@ -3,7 +3,7 @@ audio music "res://musica/my-confession-ddlc-_sabes-cual-es_.wav"
 join dazai (Dazai Idle) center
 dazai: ...
 audio soundeffect "res://musica/efectos sonido/caminando.wav"
-[wait time="3.0"]
+[wait time="4.0"]
 dazai (Dazai Idle): Llegaste.
 join ranpo leftmost [animation="Fade In" length="1.0" wait="true"]
 ranpo (serious): ..¿Qué se supone que hacemos aquí?
@@ -25,11 +25,11 @@ dazai (Dazai Playful): Exactamente.
 poe (Poe Insecure): ¿Por qué?
 dazai (Dazai Annoyed): Porque parece que ninguno de los dos ha encontrado la manera de resolver sus problemas.
 ranpo (serious): No necesito que te metas en mis asuntos.
-dazai (Dazai Idle):  Entonces pueden fingir que no estoy aquí y hablar entre ustedes.
+dazai (Dazai Idle): Entonces pueden fingir que no estoy aquí y hablar entre ustedes.
 leave dazai [animation="Fade Out" length="15.0"]
 narrador: Dazai se apartó unos pasos, dejando que ambos comenzaran la conversación.
 dazai (Dazai Forced Smile): ...
-ranpo (talk):  Bueno... supongo que deberíamos hablar.
+ranpo (talk): Bueno... supongo que deberíamos hablar.
 poe (Poe Insecure): Sí.
 ranpo (serious): No sé muy bien por dónde empezar.
 poe (Poe Talk): Podemos empezar por lo que pasó.
@@ -45,7 +45,7 @@ ranpo (serious): Y yo siento que siempre tengo que adivinar lo que estás pensan
 poe (Poe Idle): No es justo que digas eso.
 ranpo (idle): Tampoco es justo que esperes que entienda todo sin que me lo expliques.
 poe (Poe Insecure): ...
-ranpo (talk):  ...Perdón. No quiero que volvamos a discutir.
+ranpo (talk): ...Perdón. No quiero que volvamos a discutir.
 poe (Poe Talk): Yo tampoco.
 ranpo (serious): Supongo que las dos tuvimos parte de la culpa.
 poe (Poe Idle): Sí. Yo también debí hablar contigo antes de que todo empeorara.
@@ -60,7 +60,7 @@ poe (Poe Idle): ...
 [wait time="1.5"]
 ranpo (idle): Entonces... ¿estamos bien?
 poe (Poe Talk): Creo que sí.
-ranpo (serious):  ¿Crees?
+ranpo (serious): ¿Crees?
 poe (Poe Insecure): No estoy seguro de que las cosas puedan volver a ser como antes.
 ranpo (talk): Yo tampoco, ya veo..
 join dazai center [animation="Fade In" length="3.0"]
@@ -68,10 +68,10 @@ narrador: Dazai observó la conversación desde un costado. Habían conseguido d
 dazai (Dazai Smile): Bueno, supongo que eso es un avance.
 ranpo (serious): No te emociones demasiado.
 dazai (Dazai Surprised): Qué poca gratitud.
-poe (Poe Smile):  De todas formas, gracias por reunirnos.
-dazai (Dazai Playful):  No fue nada.
-ranpo (idle):  ¿Ya podemos irnos?
-dazai (Dazai Forced Smile):  Por supuesto.
+poe (Poe Smile): De todas formas, gracias por reunirnos.
+dazai (Dazai Playful): No fue nada.
+ranpo (idle): ¿Ya podemos irnos?
+dazai (Dazai Forced Smile): Por supuesto.
 leave --All-- [length="1.0"]
 leave ranpo
 leave poe

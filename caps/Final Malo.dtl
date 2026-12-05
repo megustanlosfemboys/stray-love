@@ -1,0 +1,38 @@
+audio music "res://musica/nostalgico-triste.wav"
+[background arg="res://fondo/azotea.png" fade="0.0"]
+join dazai (Dazai Idle) center
+dazai: ...
+audio soundeffect "res://musica/efectos sonido/caminando.wav"
+[wait time="4.0"]
+dazai (Dazai Smile): Llegaste.
+join ranpo leftmost
+ranpo (serious): ¿Qué quieres ahora?
+dazai (Dazai Idle): Me alegra saber que viniste.
+ranpo (talk): No estoy aquí por gusto. Dijiste que era importante.
+dazai (Dazai Playful): Ya lo verás.
+[wait time="1.5"]
+join poe (Poe Idle) rightmost [mirrored="true"]
+poe (Poe Insecure): ...
+poe (Poe Insecure): ...No sabía que estarías aquí.
+ranpo (idle): Yo tampoco sabía que vendrías.
+dazai (Dazai Forced Smile): Bueno, parece que ya estamos todos.
+ranpo (serious): ¿Tú organizaste esto?
+dazai (Dazai Annoyed): Así es. Pensé que sería una buena oportunidad para que hablaran.
+ranpo (talk): No necesito que organices mi vida.
+poe (Poe Talk): Ranpo..
+dazai (Dazai Forced Smile): Los dejaré solos. Creo que tienen bastante de qué hablar.
+leave dazai [animation="Slide To Left" length="0.7"]
+[wait time="1.5"]
+ranpo (idle): ...
+[wait time="2.0" hide_text="false"]
+poe (Poe Idle): ...
+[wait time="2.0" hide_text="false"]
+ranpo (smile): Supongo que ya que estamos aquí, deberíamos terminar con esto.
+poe (Poe Insecure): ¿Terminar con qué?
+ranpo (serious): Con esta situación. Estoy cansada de fingir que no pasó nada
+poe (Poe Talk): Yo tampoco quiero seguir fingiendo.
+ranpo (talk): Entonces dime. ¿Qué es lo que quieres escuchar?
+poe (Poe Idle): No se trata de escuchar algo en particular. Solo quería que reconocieras lo que hiciste.
+ranpo (serious): ¿Otra vez con lo mismo?
+poe (Poe Insecure): ¿Ves? Siempre haces eso. Apenas intento hablar de algo que me lastimó, lo conviertes en un problema mío.
+ranpo (smile): ¡Porque parece que nunca es suficiente para ti!

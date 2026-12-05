@@ -36,10 +36,11 @@ directories/dch_directory={
 "unit_test_character": "res://Tests/Resources/unit_test_character.dch"
 }
 directories/dtl_directory={
-"Final neutral": "res://caps/Final neutral.dtl",
+"Final Malo": "res://caps/Final Malo.dtl",
 "capitulo 1": "res://caps/capitulo 1.dtl",
 "capitulo 2": "res://caps/capitulo 2.dtl",
 "capitulo 3": "res://caps/capitulo 3.dtl",
+"caps/Final neutral": "res://caps/Final neutral.dtl",
 "epilogo final bueno": "res://caps/epilogo final bueno.dtl",
 "epilogo final malo": "res://epilogo final malo.dtl",
 "introduccion": "res://caps/introduccion.dtl"
