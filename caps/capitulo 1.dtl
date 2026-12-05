@@ -1,7 +1,6 @@
-[background arg="res://fondo/pasillo.png" fade="0.0"]
+[background arg="res://fondo/sala de profes.png" fade="0.0"]
 audio music "res://musica/relajada.wav"
 audio soundeffect "res://fondo/caminando.wav" [volume="0.0"]
-[wait time="2.5"]
 dazai: Ango.
 ango: No.
 dazai: Ni siquiera te he pedido nada.
@@ -23,6 +22,10 @@ dazai: ¿Y por qué no me lo dices tú?
 ango: Porque no es asunto mío. Y porque, si sigues preguntándome, voy a darte trabajo extra.
 dazai: Qué sistema tan corrupto.
 ango: Fuera.
+leave ango
+[background arg="res://fondo/pasillo.png" fade="0.0"]
+dazai (Dazai Playful): Me parece haber visto a Atsushi en el jardín...
+[signal arg="ir_a_mundo"]
 [end_timeline]
 label buscar_a_atsu
 [background arg="res://fondo/jardin.png" fade="1.5"]
@@ -93,7 +96,9 @@ dazai (Dazai Forced Smile): Adios.
 leave dazai
 atsushi (idle): Uh... te veo luego entonces.
 leave atsushi
-[wait time="2.0"]
+narrador: Dazai fue a comprar el regalo a la cafetería...
+[end_timeline]
+label ir_a_la_cafeteria
 [background arg="res://fondo/afuera de la sala.png" fade="1.5"]
 join dazai center
 dazai (Dazai Idle): Veamos...
@@ -107,7 +112,8 @@ dazai (Dazai Annoyed): Recuerdo que a Ranpo le gustaba el chocolate, pero hay ta
 	set {chocolate} = 1.0
 dazai (Dazai Smile): Esto servira.
 leave dazai
-[wait time="2.0"]
+[end_timeline]
+label ir_a_donde_ranpo
 [background arg="res://fondo/sala del consejo estudiantil.png" fade="1.5"]
 join dazai center
 narrador: Dazai abre la puerta y mira hacia el interior. No hay nadie.

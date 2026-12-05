@@ -141,7 +141,7 @@ atsushi (happy): Bien, iré a buscarla entonces
 # ahora se supone q el personaje va a buscar a Dazai.
 # afuera de la cafeteria
 [end_timeline]
-label encuentra_a_dazai
+label encontrar_a_dazai
 join dazai (Dazai Idle) rightmost
 join atsushi (idle) leftmost
 atsushi (talking): Ah, ¡Hola! me llamo Atsushi, es un gusto
