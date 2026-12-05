@@ -1,41 +1,39 @@
 narrador: Durante el recreo, Dazai se acercó primero a Ranpo.
 join dazai rightmost
 join ranpo leftmost
-dazai: Ranpo, necesito hablar contigo.
-ranpo: ¿Ahora qué quieres?
-dazai: Qué manera tan desagradable de recibir a alguien.
-ranpo: No tengo tiempo para tus tonterías.
-dazai: No te preocupes, seré breve. Quiero que nos encontremos después de clases.
-ranpo: ¿Para qué?
-dazai: Hay algo que creo que deberías resolver.
-ranpo: Si tiene que ver con Poe, no me interesa.
-dazai: No he mencionado su nombre.
-ranpo: No necesitas hacerlo. Sé perfectamente por dónde vas.
-dazai: Entonces supongo que no tendrás problemas en venir.
-ranpo: No prometo nada.
-dazai: A las cinco de la tarde, en la azotea. No llegues tarde.
-ranpo: Ya veremos.
+dazai (Dazai Idle): Ranpo, necesito hablar contigo.
+ranpo (talk): ¿Ahora qué quieres?
+dazai (Dazai Annoyed): Qué manera tan desagradable de recibir a alguien.
+ranpo (idle): No tengo tiempo para tus tonterías.
+dazai (Dazai Idle): No te preocupes, seré breve. Quiero que nos encontremos después de clases.
+ranpo (idle): ¿Para qué?
+dazai (Dazai Smile): Hay algo que creo que deberías resolver.
+ranpo (serious): Si tiene que ver con Poe, no me interesa.
+dazai (Dazai Playful): No he mencionado su nombre.
+ranpo (serious): No necesitas hacerlo. Sé perfectamente por dónde vas.
+dazai (Dazai Forced Smile): Entonces supongo que no tendrás problemas en venir.
+ranpo (serious): No prometo nada.
+dazai (Dazai Smile): A las cinco de la tarde, en la azotea. No llegues tarde.
+ranpo (idle): Ya veremos.
 leave dazai [animation="Slide To Left"]
-ranpo: ...
+ranpo (idle): ...
 leave ranpo
 narrador: Más tarde, Dazai se dirigió al club de literatura para hablar con Poe.
-join poe leftmost
 join dazai rightmost
-join  center
-join  center
-narrador: Poe estaba sentado en su escritorio, leyendo uno de sus libros.
-dazai: Buenas tardes, Poe.
-poe: ¡Ah! Dazai... No te había escuchado entrar.
-dazai: ¿Tienes un momento?
-poe: Sí, claro. ¿Sucede algo?
+join poe leftmost
+narrador: Poe estaba sentada en su escritorio, leyendo uno de sus libros.
+dazai (Dazai Forced Smile): Buenas tardes, Poe.
+poe (Poe Idle): ¡Ah! Dazai... No te había escuchado entrar.
+dazai (Dazai Smile): ¿Tienes un momento?
+poe (Poe Smile): Sí, claro. ¿Sucede algo?
 dazai: Quería pedirte que nos encontráramos después de clases.
-poe: ¿Nosotros?
-dazai: Bueno, tú y yo. A las cinco, en la azotea.
-poe: ¿La azotea? ¿Para qué?
-dazai: No tienes que preocuparte. Sólo ven
-poe: ...
-poe: Está bien. Iré.
-dazai: Excelente. Entonces nos vemos a las cinco.
+poe (Poe Insecure): ¿Nosotros?
+dazai (Dazai Idle): Bueno, tú y yo. A las cinco, en la azotea.
+poe (Poe Idle): ¿La azotea? ¿Para qué?
+dazai (Dazai Forced Smile): No tienes que preocuparte. Sólo ven
+poe (Poe Idle): ...
+poe (Poe Insecure): Está bien. Iré.
+dazai (Dazai Playful): Excelente. Entonces nos vemos a las cinco.
 poe: Sí... Hasta luego, Dazai.
 if {aciertos} > 0.0:
 	jump epilogo final bueno/

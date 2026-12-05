@@ -32,7 +32,7 @@
 "export_overrides": {
 "image": "\"res://sprites/tanizaki/Tanizaki idle.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
@@ -41,7 +41,7 @@
 "export_overrides": {
 "image": "\"res://sprites/tanizaki/Tanizaki smile.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
@@ -50,7 +50,7 @@
 "export_overrides": {
 "image": "\"res://sprites/tanizaki/Tanizaki smile 2.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
@@ -59,7 +59,7 @@
 "export_overrides": {
 "image": "\"res://sprites/tanizaki/Tanizaki surprised.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
@@ -68,7 +68,7 @@
 "export_overrides": {
 "image": "\"res://sprites/tanizaki/Tanizaki talk.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
@@ -77,7 +77,7 @@
 "export_overrides": {
 "image": "\"res://sprites/tanizaki/Tanizaki unsure.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""

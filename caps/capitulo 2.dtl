@@ -86,7 +86,8 @@ poe (Poe Talk Happy): ¿Harías eso?
 dazai (Dazai Forced Smile): Claro. No tardaré demasiado.
 update dazai (smile)
 poe (Poe Smile 2): Muchas gracias. Necesito saberlo cuanto antes.
-leave --All--
+leave dazai
+leave poe
 join dazai rightmost
 dazai (Dazai Surprised): Aquí está...
 update dazai (Dazai Idle)
@@ -106,24 +107,24 @@ label No mas 67
 	poe (Poe Smile 2): De todas formas, me has ayudado mucho hoy.
 	dazai (Dazai Smile): Me alegra saberlo.
 - 7 de mayo
-	dazai (Dazai Smile):  Poe, encontré la información. Las postulaciones terminan el 7 de mayo.
+	dazai (Dazai Smile): Poe, encontré la información. Las postulaciones terminan el 7 de mayo.
 	poe (Poe Idle): ¿El 7 de mayo? Ya veo...
 	dazai (Dazai Idle): ¿Hay algún problema?
 	poe (Poe Smile): No, simplemente pensaba que el plazo terminaba un poco antes.
 	dazai (Dazai Annoyed): Entonces tendrás que organizarte con esa fecha en mente.
-	poe (Poe Smile 2):  Sí... supongo que tienes razón. Gracias por comprobarlo.
+	poe (Poe Smile 2): Sí... supongo que tienes razón. Gracias por comprobarlo.
 - 15 de mayo
-	dazai (Dazai Smile):  Poe, encontré la información. Las postulaciones terminan el 15 de mayo.
+	dazai (Dazai Smile): Poe, encontré la información. Las postulaciones terminan el 15 de mayo.
 	poe (Poe Idle): ¿El 15 de mayo? ¿Estás segura?
 	dazai (Dazai Idle): Eso es lo que indica el anuncio.
-	poe (Poe Insecure):  Entiendo... Entonces todavía tengo algo de tiempo para organizarme.
+	poe (Poe Insecure): Entiendo... Entonces todavía tengo algo de tiempo para organizarme.
 	dazai (Dazai Smile): Parece que sí.
-	poe (Poe Smile 2):  Muchas gracias por haberte tomado la molestia de revisarlo.
+	poe (Poe Smile 2): Muchas gracias por haberte tomado la molestia de revisarlo.
 - 67 de mayo | [if {Respuesta_67} == 0.0] [else="hide"]
 	dazai (Dazai Playful): Las postulaciones terminan el 67 de mayo.
 	poe (Poe Idle): ......
 	update dazai (Dazai Smile)
-	poe:  …………………………
+	poe: …………………………
 	poe: ………………………………………………….
 	poe (Poe Insecure): *suspira*
 	poe (Poe Idle): ……inténtalo de nuevo
@@ -136,7 +137,7 @@ join poe leftmost
 dazai (Dazai Smile): Bueno, creo que ya he cumplido con todas tus peticiones.
 poe (Poe Smile): Sí... Me has ayudado bastante hoy.
 dazai (Dazai Forced Smile): No ha sido nada. Aunque espero que no te acostumbres demasiado a recibir ayuda.
-poe (Poe Idle):  ¡N-no! No quería decir eso...
+poe (Poe Idle): ¡N-no! No quería decir eso...
 dazai (Dazai Playful): Tranquila, estaba bromeando.
 update poe (Poe Insecure)
 narrador: Poe bajó un poco la mirada y acomodó sus manos sobre el escritorio.
@@ -148,36 +149,36 @@ poe (Poe Idle): ¿Tienes alguna intención de unirte al club de literatura?
 dazai (Dazai Surprised): ¿Yo? ¿Por qué lo preguntas?
 poe (Poe Insecure): Bueno... últimamente hemos tenido dificultades para conseguir nuevos integrantes. Pensé que quizás podrías estar interesada.
 dazai (Dazai Annoyed): Vaya, qué invitación tan inesperada.
-poe (Poe Idle):  No tienes que responder ahora. No quiero presionarte.
+poe (Poe Idle): No tienes que responder ahora. No quiero presionarte.
 dazai (Dazai Idle): ¿Y qué pasaría si aceptara?
 poe (Poe Talk Happy): ¡¿De verdad lo considerarías?!
 dazai (Dazai Annoyed): No dije que fuera a aceptar. Solo preguntaba.
 poe (Poe Insecure): Ah... sí, claro. Lo siento.
 dazai (Dazai Idle): No tienes que disculparte por todo, Poe.
-poe (Poe Insecure):  Es una costumbre...
+poe (Poe Insecure): Es una costumbre...
 dazai (Dazai Annoyed): ...
 dazai (Dazai Idle): Dime, ¿por qué te importa tanto que alguien se una al club?
 poe (Poe Idle): Porque... no quiero que desaparezca.
 dazai (Dazai Surprised): Ya veo.
 poe: El club significa mucho para mí. He dedicado bastante tiempo a mantenerlo funcionando.
 dazai (Dazai Idle): Entonces supongo que tienes motivos para preocuparte.
-poe (Poe Insecure):  Sí...
+poe (Poe Insecure): Sí...
 dazai: ...
 - Ser empática
-	dazai (Dazai Smile):  No tienes que preocuparte tanto, Poe. Estoy segura de que puedes mantener el club funcionando.
+	dazai (Dazai Smile): No tienes que preocuparte tanto, Poe. Estoy segura de que puedes mantener el club funcionando.
 	poe (Poe Smile): ¿D-de verdad lo crees?
 	dazai (Dazai Forced Smile): Claro. Se nota que te importa mucho este lugar.
 	poe (Poe Talk Happy): Gracias... No estoy acostumbrado a que alguien me diga esas cosas.
 	dazai (Dazai Smile): Entonces quizás deberías hablar más con los demás.
-	poe (Poe Smile 2):  Lo intentaré.
+	poe (Poe Smile 2): Lo intentaré.
 	dazai (Dazai Playful): Me alegra escucharlo.
 	update poe (Poe Smile)
 	narrador: Poe pareció relajarse un poco. Por primera vez desde que Dazai había llegado, su expresión dejó de reflejar tanta preocupación.
 - Ser cruel
-	dazai (Dazai Annoyed):  Si necesitas que alguien se una para que el club no desaparezca, quizás deberías esforzarte un poco más en conseguir integrantes.
+	dazai (Dazai Annoyed): Si necesitas que alguien se una para que el club no desaparezca, quizás deberías esforzarte un poco más en conseguir integrantes.
 	poe (Poe Idle): ...
 	dazai (Dazai Idle): No puedes esperar que todos quieran entrar solamente porque tú lo deseas.
-	poe (Poe Insecure):  S-supongo que tienes razón...
+	poe (Poe Insecure): S-supongo que tienes razón...
 	dazai: Si quieres que las cosas cambien, tendrás que dejar de quedarte esperando.
 	poe: Entiendo. Gracias por tu opinión.
 	dazai (Dazai Forced Smile): De nada.
@@ -188,13 +189,13 @@ dazai: ...
 	poe (Poe Insecure): Es difícil no hacerlo cuando el futuro del club depende de sus integrantes.
 	dazai: Entonces tendrás que acostumbrarte a tomar decisiones por tu cuenta.
 	poe: Supongo que sí.
-	dazai (Dazai Annoyed):  Bueno, no tengo mucho más que decir.
+	dazai (Dazai Annoyed): Bueno, no tengo mucho más que decir.
 	poe (Poe Smile): De todas formas, gracias por ayudarme hoy.
 	dazai (Dazai Smile): No hay problema.
 update dazai (Dazai Surprised)
 narrador: Dazai miró la hora. Ya había pasado bastante tiempo desde que había entrado al club.
 dazai (Dazai Idle): Creo que debería irme. Todavía tengo algunas cosas pendientes.
 poe (Poe Smile): ¡Ah! Claro. No quiero retenerte más.
-dazai (Dazai Smile):  Nos vemos, Poe.
-poe (Poe Smile 2):  H-hasta luego, Dazai. Y gracias por todo lo de hoy.
+dazai (Dazai Smile): Nos vemos, Poe.
+poe (Poe Smile 2): H-hasta luego, Dazai. Y gracias por todo lo de hoy.
 leave --All--
