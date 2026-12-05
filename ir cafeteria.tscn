@@ -11213,5 +11213,5 @@ position = Vector2(47, 34)
 script = ExtResource("12_i1c4a")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="cafeteria" unique_id=2116121014]
-position = Vector2(430, 444)
+position = Vector2(382, 406)
 shape = SubResource("RectangleShape2D_wyugj")

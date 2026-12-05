@@ -26,4 +26,4 @@ func _on_timeline_terminado():
 		if nodo.name.begins_with("DialogicLayout"):
 			nodo.queue_free()
 	if destino != "":
-		get_tree().change_scene_to_file(destino)
+		get_tree().change_scene_to_file.call_deferred(destino)
