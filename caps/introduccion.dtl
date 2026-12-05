@@ -217,6 +217,7 @@ dazai (Dazai Idle): [i]Parece que el problema entre Poe y Ranpo no se va a soluc
 [/i]
 dazai (Dazai Smile): [i]No creo que se enojen si me entrometo un poco… \
 [/i]
+leave dazai
 [background arg="#000000ff" fade="0.0"]
 narrador: Fin de la introducción
 jump capitulo 1/
