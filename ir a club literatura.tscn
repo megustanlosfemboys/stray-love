@@ -11182,8 +11182,8 @@ sources/6 = SubResource("TileSetAtlasSource_0crsg")
 sources/7 = SubResource("TileSetAtlasSource_5g5eo")
 sources/8 = SubResource("TileSetAtlasSource_lwdvv")
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4mrk"]
-size = Vector2(52, 56)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_slyti"]
+size = Vector2(38, 20)
 
 [node name="Node2D" type="Node2D" unique_id=729966733]
 
@@ -11208,14 +11208,12 @@ stream = ExtResource("11_cw7ff")
 volume_db = -10.0
 autoplay = true
 
-[node name="club literatura" type="Area2D" parent="." unique_id=1147933426]
-position = Vector2(-52, -191)
+[node name="club literatura" type="Area2D" parent="." unique_id=1027676251]
 script = ExtResource("12_ldbre")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="club literatura" unique_id=2116121014]
-position = Vector2(107, -130)
-rotation = 1.5707964
-shape = SubResource("RectangleShape2D_g4mrk")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="club literatura" unique_id=1591317115]
+position = Vector2(52, -333)
+shape = SubResource("RectangleShape2D_slyti")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1939955271]
 texture_filter = 1

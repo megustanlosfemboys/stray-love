@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://bohi775bs7sgv"]
 
+[ext_resource type="Script" uid="uid://l0vrqb2xv01e" path="res://a_la_sala_de_consejo.gd" id="1_6u7oj"]
 [ext_resource type="Texture2D" uid="uid://boqxt2yxeb1wv" path="res://mapa/ok.png" id="1_8a1i0"]
 [ext_resource type="Texture2D" uid="uid://dxi74isjbeyj2" path="res://mapa/cosas y paredes colisionables.png" id="2_7h0ov"]
 [ext_resource type="Texture2D" uid="uid://bnyn0reqisk7s" path="res://mapa/mapa completo (1).png" id="3_6u7oj"]
@@ -11186,6 +11187,7 @@ sources/8 = SubResource("TileSetAtlasSource_lwdvv")
 size = Vector2(52, 56)
 
 [node name="Node2D" type="Node2D" unique_id=729966733]
+script = ExtResource("1_6u7oj")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=729933043]
 offset_left = -376.0

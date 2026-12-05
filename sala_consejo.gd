@@ -1,7 +1,7 @@
 extends Area2D
 
 @export var timeline := "capitulo 1"
-@export var etiqueta := "ir_a_donde_ranpo"
+@export var etiqueta := "ver fecha"
 var usado := false
 var destino := ""
 
