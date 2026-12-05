@@ -6,4 +6,8 @@ audio soundeffect "res://musica/efectos sonido/caminando.wav"
 [wait time="2.5"]
 dazai (Dazai Idle): Llegaste.
 join ranpo leftmost [animation="Fade In" length="1.0" wait="true"]
-ranpo: ¿Qué se supone que hacemos aquí?
+ranpo (serious): ..¿Qué se supone que hacemos aquí?
+ranpo (talk): Dijiste que tenías algo importante que hablar conmigo.
+dazai (Dazai Forced Smile): En realidad, no soy yo quien necesita hablar contigo.
+ranpo (serious): ¿Qué...?
+<Empty Text Event>
