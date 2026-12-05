@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://bnyn0reqisk7s" path="res://mapa/mapa completo (1).png" id="3_5ckkb"]
 [ext_resource type="Texture2D" uid="uid://bgf54g2dpx250" path="res://mapa/puertas y escalera (aunque realmente solo entras por un par ns).png" id="4_2hh7m"]
 [ext_resource type="Texture2D" uid="uid://chbwqii4ifl2a" path="res://mapa/cafe.png" id="5_5ckkb"]
+[ext_resource type="AudioStream" uid="uid://cvlodvbwqlij1" path="res://musica/para-el-mapa.wav" id="7_2hh7m"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1b833"]
 
@@ -11139,3 +11140,8 @@ tile_map_data = PackedByteArray("AAD6/+X/AgANABQAAAD6/+b/AgANABUAAAD6/+f/AgANABY
 tile_set = SubResource("TileSet_wyugj")
 
 [node name="player 1" parent="." unique_id=2105350544 instance=ExtResource("2_fw4w5")]
+
+[node name="musicamapa" type="AudioStreamPlayer2D" parent="." unique_id=1145529393]
+stream = ExtResource("7_2hh7m")
+volume_db = -10.0
+autoplay = true
