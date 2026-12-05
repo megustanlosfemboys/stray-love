@@ -36,6 +36,7 @@ directories/dch_directory={
 "unit_test_character": "res://Tests/Resources/unit_test_character.dch"
 }
 directories/dtl_directory={
+"Final neutral": "res://Final neutral.dtl",
 "capitulo 1": "res://caps/capitulo 1.dtl",
 "capitulo 2": "res://caps/capitulo 2.dtl",
 "capitulo 3": "res://caps/capitulo 3.dtl",

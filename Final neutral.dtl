@@ -1,0 +1,9 @@
+audio music "res://musica/my-confession-ddlc-_sabes-cual-es_.wav"
+[background arg="res://fondo/azotea.png" fade="0.0"]
+join dazai (Dazai Idle) center
+dazai: ...
+audio soundeffect "res://musica/efectos sonido/caminando.wav"
+[wait time="2.5"]
+dazai (Dazai Idle): Llegaste.
+join ranpo leftmost [animation="Fade In" length="1.0" wait="true"]
+ranpo: ¿Qué se supone que hacemos aquí?
