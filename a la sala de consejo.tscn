@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://c4r4q8ydbcm6x" path="res://mapa/jardín cartel.png" id="9_yaykm"]
 [ext_resource type="PackedScene" uid="uid://cp6dbcuubrnuc" path="res://movimiento.tscn" id="10_u3cpc"]
 [ext_resource type="AudioStream" uid="uid://cvlodvbwqlij1" path="res://musica/para-el-mapa.wav" id="11_eeo38"]
+[ext_resource type="Script" uid="uid://w3bwfckmesbh" path="res://sala_consejo.gd" id="12_7h0ov"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1b833"]
 
@@ -11187,10 +11188,10 @@ size = Vector2(52, 56)
 [node name="Node2D" type="Node2D" unique_id=729966733]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=729933043]
-offset_left = -313.0
-offset_top = -821.0
-offset_right = 1349.0
-offset_bottom = 780.0
+offset_left = -376.0
+offset_top = -775.0
+offset_right = 1286.0
+offset_bottom = 826.0
 color = Color(0.047058824, 0.03529412, 0, 1)
 
 [node name="capa 1" type="TileMapLayer" parent="." unique_id=445314187]
@@ -11207,10 +11208,11 @@ stream = ExtResource("11_eeo38")
 volume_db = -10.0
 autoplay = true
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1147933426]
+[node name="sala consejo" type="Area2D" parent="." unique_id=1147933426]
 position = Vector2(-52, -191)
+script = ExtResource("12_7h0ov")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2116121014]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="sala consejo" unique_id=2116121014]
 position = Vector2(12, 0)
 shape = SubResource("RectangleShape2D_g4mrk")
 
@@ -11222,6 +11224,7 @@ texture = ExtResource("8_6f07b")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=2094633704]
 texture_filter = 1
-position = Vector2(-2.4999943, -191.5)
-scale = Vector2(1.5509435, 1.3849373)
+position = Vector2(3.6602726, 508.04276)
+rotation = 1.5917403
+scale = Vector2(2.495773, 2.0154955)
 texture = ExtResource("8_6f07b")

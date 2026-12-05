@@ -1,3 +1,7 @@
+dazai: Ahora, tengo que encontrar a Poe...
+[signal arg="ir_a_club"]
+[end_timeline]
+label club literatura
 narrador: Dazai encontró la puerta entreabierta. Desde el interior se escuchaba el sonido de unas hojas moviéndose.
 join dazai rightmost
 dazai (suprised): ¿Hay alguien aquí?

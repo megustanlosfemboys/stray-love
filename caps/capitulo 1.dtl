@@ -1,34 +1,30 @@
 [background arg="res://fondo/sala de profes.png" fade="0.0"]
 audio music "res://musica/relajada.wav"
-audio soundeffect "res://fondo/caminando.wav" [fade="-10.0" volume="0.0" bus="Master" loop="false"]
-[wait time="2.5"]
-join dazai right [animation="Fade In Up" length="1.5" wait="true"]
-dazai (Dazai Idle): Ango.
+audio soundeffect "res://fondo/caminando.wav" [volume="0.0"]
+dazai: Ango.
 ango: No.
-dazai (Dazai Playful): Ni siquiera te he pedido nada.
+dazai: Ni siquiera te he pedido nada.
 ango: Y aun así, ya me arrepiento de escucharte.
-dazai (Dazai Smile): Qué cruel. Sólo necesito información.
+dazai: Qué cruel. Sólo necesito información.
 ango: Eso es incluso peor. ¿De quién?
-dazai (Dazai Surprised): Ranpo. ¿La conoces?
+dazai: Ranpo. ¿La conoces?
 narrador: Ango deja de escribir por un instante.
 ango: ...
 ango: ¿Ranpo? ¿Qué hizo ahora?
-dazai (Dazai Idle): ¿Por qué asumes que hizo algo?
+dazai: ¿Por qué asumes que hizo algo?
 ango: Porque estás preguntando por ella.
-dazai (Dazai Annoyed): ...
+dazai: ...
 narrador: Ango suspira y deja el lápiz a un lado.
 ango: Si quieres saber algo de Ranpo, habla con Atsushi.
-dazai (Dazai Surprised): ¿Atsushi?
+dazai: ¿Atsushi?
 ango: Sí. Se conocen bastante bien.
-dazai (Dazai Annoyed): ¿Y por qué no me lo dices tú?
+dazai: ¿Y por qué no me lo dices tú?
 ango: Porque no es asunto mío. Y porque, si sigues preguntándome, voy a darte trabajo extra.
-dazai (Dazai Forced Smile): Qué sistema tan corrupto.
+dazai: Qué sistema tan corrupto.
 ango: Fuera.
-leave dazai [animation="Fade Out Down" length="1.5" wait="true"]
-[background arg="res://fondo/pasillo.png" fade="0.0"]
-join dazai center [animation="Fade In Up" length="1.0" wait="true"]
-dazai (Dazai Playful): Me parece haber visto a Atsushi en el jardín...
 leave dazai
+[background arg="res://fondo/pasillo.png" fade="0.0"]
+dazai (Dazai Playful): Me parece haber visto a Atsushi en el jardín...
 [signal arg="ir_a_mundo"]
 [end_timeline]
 label buscar_a_atsu
@@ -101,6 +97,7 @@ leave dazai
 atsushi (idle): Uh... te veo luego entonces.
 leave atsushi
 narrador: Dazai fue a comprar el regalo a la cafetería...
+[signal arg="ir_a_cafeteria"]
 [end_timeline]
 label ir_a_la_cafeteria
 [background arg="res://fondo/afuera de la sala.png" fade="1.5"]
@@ -258,3 +255,7 @@ join dazai center
 dazai (Dazai Idle): ...
 dazai (Dazai Playful): [i]Parece que todavía le importa lo que Poe piensa de ella.[/i]
 dazai (Dazai Annoyed): [i]Aunque ninguna de las dos parece tener intención de dar el primer paso.[/i]
+leave dazai
+[background arg="#000000ff" fade="0.0"]
+narrador: Fin capítulo 1
+jump capitulo 2/
