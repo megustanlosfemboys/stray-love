@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://350pt8ce50dn"]
 
 [ext_resource type="Texture2D" uid="uid://boqxt2yxeb1wv" path="res://mapa/ok.png" id="1_nqnkg"]
+[ext_resource type="Script" uid="uid://kdks6oi0yt6u" path="res://mundo_atsu.gd" id="1_v4gou"]
 [ext_resource type="Texture2D" uid="uid://dxi74isjbeyj2" path="res://mapa/cosas y paredes colisionables.png" id="2_alr27"]
 [ext_resource type="Texture2D" uid="uid://bnyn0reqisk7s" path="res://mapa/mapa completo (1).png" id="3_2aic0"]
 [ext_resource type="Texture2D" uid="uid://bgf54g2dpx250" path="res://mapa/puertas y escalera (aunque realmente solo entras por un par ns).png" id="4_igjev"]
@@ -11131,6 +11132,7 @@ sources/4 = SubResource("TileSetAtlasSource_2hh7m")
 size = Vector2(53, 25)
 
 [node name="Node2D" type="Node2D" unique_id=729966733]
+script = ExtResource("1_v4gou")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=729933043]
 offset_left = -313.0

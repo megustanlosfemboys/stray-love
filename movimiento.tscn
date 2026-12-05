@@ -117,9 +117,7 @@ script = ExtResource("1_e3k4s")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=2080684779]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_slyti")
-animation = &"izquierda"
-frame = 1
-frame_progress = 0.5358964
+animation = &"arriba"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1347134916]
 position = Vector2(0, 14.5)

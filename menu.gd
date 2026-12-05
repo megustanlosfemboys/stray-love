@@ -3,6 +3,8 @@ extends Control
 @onready var sonido_hover = $SonidoHover
 @onready var botones = $VBoxContainer.get_children()
 
+var destino := "res://mundo atsu.tscn"
+
 func _ready():
 	for boton in botones:
 		boton.mouse_entered.connect(_on_boton_hover)
@@ -20,20 +22,21 @@ func _on_boton_hover():
 func _on_nueva_partida():
 	$Musica.stop()
 	hide()
+	Dialogic.signal_event.connect(_on_dialogic_signal)
 	Dialogic.start("introduccion")
 	Dialogic.timeline_ended.connect(_on_timeline_terminado, CONNECT_ONE_SHOT)
 
+func _on_dialogic_signal(argumento):
+	if argumento == "ir_a_mundo":
+		destino = "res://mundo.tscn"
+
 func _on_timeline_terminado():
-	Dialogic.clear(Dialogic.ClearFlags.FULL_CLEAR)
+	Dialogic.signal_event.disconnect(_on_dialogic_signal)
 	Dialogic.clear(Dialogic.ClearFlags.FULL_CLEAR)
 	for nodo in get_tree().root.get_children():
 		if nodo.name.begins_with("DialogicLayout"):
 			nodo.queue_free()
-	get_tree().change_scene_to_file("res://mundo atsu.tscn")
-
-	show()
-	$Musica.volume_db = 0.0
-	$Musica.play()
+	get_tree().change_scene_to_file(destino)
 
 func _on_cargar_partida():
 	var slot = Dialogic.Save.get_latest_slot()
