@@ -37,4 +37,32 @@ narrador: ¿De qué quieres hablar con Ranpo?
 	dazai (Dazai Playful):  Me enteré de que tú y Poe empezarpn a salir. ¿Es verdad?
 	ranpo (talk): ¿¡Q-QUÉ!? ¡¿Quién te dijo eso?!
 	dazai (Dazai Forced Smile): ¿Eso significa que es cierto?
-	ranpo (serious):  ¡No! ¡No estoy confirmando nada!
+	ranpo (serious):  ¡No! ¡No estoy confirmando nada!	ranpo (serious):  ¡No! ¡No estoy confirmando nada!	ranpo (serious):  ¡No! ¡No estoy confirmando nada!	ranpo (serious):  ¡No! ¡No estoy confirmando nada!
+	dazai (Dazai Playful): Qué curioso. No te he visto tan nerviosa últimamente.
+	ranpo (serious): ¡Cállate! ¡No tienes por qué meterte en mi vida privada!
+	dazai (Dazai Annoyed): Está bien, está bien. No tienes que ponerte así.
+	ranpo (talk):  ¡Y deja de sonreír de esa manera!
+	dazai (Dazai Forced Smile):  Solo me alegra verte feliz, Ranpo.
+	ranpo (idle): ...
+	ranpo (serious): Tch. Como sea. Tengo cosas que hacer.
+	narrador: [Ranpo se aleja rápidamente, con las mejillas todavía sonrojadas.]
+	leave ranpo
+- Preguntarle cómo están las cosas con Poe.
+	dazai (Dazai Smile): ¿Y cómo están las cosas entre tú y Poe?
+	ranpo (idle):  ¿Con Poe? Bastante bien, diría yo.
+	dazai (Dazai Forced Smile): Me alegra. Parece que han vuelto a llevarse muy bien.
+	ranpo (happy): Claro que sí. Después de todo, solucionamos nuestros problemas.
+	dazai (Dazai Smile): ¿Y ya no hay discusiones entre ustedes?
+	ranpo (idle): Bueno... alguna que otra, pero nada importante.
+	dazai (Dazai Playful): Me alegra que las cosas estén mejor.
+	ranpo (smile): Sí. Supongo que ambas necesitábamos hablar con sinceridad.
+	dazai (Dazai Smile): Parece que has aprendido algo.
+	ranpo (serious):  ¡Oye! ¡No empieces!
+	dazai (Dazai Forced Smile): Jajaja. No he dicho nada.
+	ranpo (idle): Hmph. De todas formas, tengo que irme. Nos vemos después, Dazai.
+	dazai (Dazai Smile):  ¡Hasta luego, Ranpo!
+	leave ranpo
+narrador: Dazai observó cómo Ranpo se alejaba por el pasillo. Antes de perderla de vista, notó que Poe la esperaba cerca de la salida del edificio.
+narrador: Ranpo se acercó a ella y, después de intercambiar unas palabras, ambas comenzaron a caminar juntas. Poe tomó suavemente la mano de Ranpo, quien, aunque parecía intentar ocultarlo, no pudo evitar sonreír.
+dazai (Dazai Smile):  Parece que, después de todo, tuvieron un final feliz.
+narrador: [b]FIN.[/b]

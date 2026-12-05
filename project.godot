@@ -40,6 +40,7 @@ directories/dtl_directory={
 "capitulo 2": "res://caps/capitulo 2.dtl",
 "capitulo 3": "res://caps/capitulo 3.dtl",
 "epilogo final bueno": "res://caps/epilogo final bueno.dtl",
+"epilogo final malo": "res://epilogo final malo.dtl",
 "introduccion": "res://caps/introduccion.dtl",
 "prueba texto ranpo": "res://caps/prueba texto ranpo.dtl"
 }
