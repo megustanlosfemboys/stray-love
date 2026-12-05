@@ -8,4 +8,4 @@ func _ready():
 func _on_body_entered(body):
 	if body.is_in_group("jugador") and not usado and Dialogic.current_timeline == null:
 		usado = true
-		Dialogic.start("capitulo 1", "ver fecha")
+		Dialogic.start("capitulo 2", "ver fecha")

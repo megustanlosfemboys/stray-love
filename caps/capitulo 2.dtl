@@ -212,4 +212,6 @@ dazai (Dazai Idle): Creo que debería irme. Todavía tengo algunas cosas pendien
 poe (Poe Smile): ¡Ah! Claro. No quiero retenerte más.
 dazai (Dazai Smile): Nos vemos, Poe.
 poe (Poe Smile 2): H-hasta luego, Dazai. Y gracias por todo lo de hoy.
-leave --All--
+leave poe
+leave dazai
+jump capitulo 3/

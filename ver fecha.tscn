@@ -11202,7 +11202,7 @@ tile_map_data = PackedByteArray("AAD6/+X/AgANABQAAAD6/+b/AgANABUAAAD6/+f/AgANABY
 tile_set = SubResource("TileSet_wyugj")
 
 [node name="player 1" parent="." unique_id=2105350544 instance=ExtResource("10_s1c60")]
-position = Vector2(432, 437)
+position = Vector2(54, -340)
 
 [node name="musicamapa" type="AudioStreamPlayer2D" parent="." unique_id=1145529393]
 position = Vector2(-49, -188)
@@ -11215,19 +11215,26 @@ position = Vector2(-52, -191)
 script = ExtResource("13_r5nxj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ver fecha" unique_id=2116121014]
-position = Vector2(103, -154)
+position = Vector2(606, 780)
 shape = SubResource("RectangleShape2D_g4mrk")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1939955271]
 texture_filter = 1
-position = Vector2(56.900017, -267.4)
-rotation = 1.5707964
+position = Vector2(17.999992, -109.999985)
+rotation = 4.712389
 scale = Vector2(1.3932076, 1.8820087)
 texture = ExtResource("8_rp7p8")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=2094633704]
 texture_filter = 1
 position = Vector2(3.6602726, 508.04276)
-rotation = 1.5917403
+rotation = 3.1415927
 scale = Vector2(2.495773, 2.0154955)
+texture = ExtResource("8_rp7p8")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1715206695]
+texture_filter = 1
+position = Vector2(503.909, 592)
+rotation = 3.1415927
+scale = Vector2(2.104007, 1.8372864)
 texture = ExtResource("8_rp7p8")
