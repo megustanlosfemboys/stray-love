@@ -84,10 +84,11 @@ update atsushi (idle)
 narrador: ...
 narrador: Ranpo se ha ido
 atsushi (worried): Genial. Justo lo que me faltaba hoy.
-[wait_input]
+leave atsushi
 [background arg="#000000ff" fade="0.4"]
 narrador: Finalmente, Atsushi llega a su sala
 [background arg="res://fondo/afuera de la sala.png" fade="0.0"]
+join atsushi (shy) leftmost
 narrador: Pero justo antes de entrar, puede sentir como la tiran del brazo
 join tanizaki (Idle) rightmost [mirrored="true"]
 atsushi (worried): ¿Tanizaki...? ¿Qué pasa?
@@ -115,7 +116,8 @@ atsushi (talking): Supongo que no tengo muchas opciones.
 update atsushi (thinking)
 tanizaki (Smile): No te preocupes. Intentaré explicarte lo que tenemos que hacer.
 atsushi (smile): Gracias, Tanizaki.
-leave --All--
+leave atsushi
+leave tanizaki
 [background arg="#000000ff" fade="0.0"]
 narrador: Después de unas horas…
 [background arg="res://fondo/sala del consejo estudiantil.png" fade="0.0"]
@@ -210,7 +212,7 @@ atsushi (worried): En verdad me preocupan las dos.
 atsushi (thinking): Pero es cosa de ellas, deben saber arreglarlo.
 dazai (Dazai Smile): Tienes razón.
 narrador: Atsushi mira la hora. Ya son casi las 8 pm
-atsushi (smile):  Ya voy tarde para mi casa, adiosito
+atsushi (smile): Ya voy tarde para mi casa, adiosito
 leave atsushi [animation="Slide To Left"]
 dazai (Dazai Idle): Adiós…
 dazai (Dazai Idle): [i]Parece que el problema entre Poe y Ranpo no se va a solucionar sólo…\

@@ -23,7 +23,8 @@ dazai: ¿Y por qué no me lo dices tú?
 ango: Porque no es asunto mío. Y porque, si sigues preguntándome, voy a darte trabajo extra.
 dazai: Qué sistema tan corrupto.
 ango: Fuera.
-[wait time="2.0"]
+[end_timeline]
+label buscar_a_atsu
 [background arg="res://fondo/jardin.png" fade="1.5"]
 narrador: Atsushi está sentada bajo un cerezo. Se demora unos segundos en notar a Dazai.
 join atsushi (happy) leftmost
