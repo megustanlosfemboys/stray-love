@@ -22,7 +22,7 @@ dazai: ¿Y por qué no me lo dices tú?
 ango: Porque no es asunto mío. Y porque, si sigues preguntándome, voy a darte trabajo extra.
 dazai: Qué sistema tan corrupto.
 ango: Fuera.
-leave ango
+leave dazai
 [background arg="res://fondo/pasillo.png" fade="0.0"]
 dazai (Dazai Playful): Me parece haber visto a Atsushi en el jardín...
 [signal arg="ir_a_mundo"]
