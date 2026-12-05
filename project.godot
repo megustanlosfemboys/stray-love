@@ -37,10 +37,10 @@ directories/dch_directory={
 }
 directories/dtl_directory={
 "Final Malo": "res://caps/Final Malo.dtl",
-"Final neutral": "res://caps/Final neutral.dtl",
 "capitulo 1": "res://caps/capitulo 1.dtl",
 "capitulo 2": "res://caps/capitulo 2.dtl",
 "capitulo 3": "res://caps/capitulo 3.dtl",
+"caps/Final neutral": "res://caps/Final neutral.dtl",
 "epilogo final bueno": "res://caps/epilogo final bueno.dtl",
 "epilogo final malo": "res://epilogo final malo.dtl",
 "introduccion": "res://caps/introduccion.dtl"
