@@ -88,7 +88,7 @@ atsushi (worried): Genial. Justo lo que me faltaba hoy.
 narrador: Finalmente, Atsushi llega a su sala
 [background arg="res://fondo/afuera de la sala.png" fade="0.0"]
 narrador: Pero justo antes de entrar, puede sentir como la tiran del brazo
-join tanizaki (Idle) rightmost
+join tanizaki rightmost
 atsushi (worried): ¿Tanizaki...? ¿Qué pasa?
 tanizaki (Talk): Me dijeron que tú te habías ofrecido a ayudar con el consejo estudiantil.
 update tanizaki (Unsure) [mirrored="false"]

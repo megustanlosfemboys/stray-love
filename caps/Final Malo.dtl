@@ -21,6 +21,7 @@ dazai (Dazai Annoyed): Así es. Pensé que sería una buena oportunidad para que
 ranpo (talk): No necesito que organices mi vida.
 poe (Poe Talk): Ranpo..
 dazai (Dazai Forced Smile): Los dejaré solos. Creo que tienen bastante de qué hablar.
+update poe (Poe Idle)
 leave dazai [animation="Slide To Left" length="0.7"]
 [wait time="1.5"]
 ranpo (idle): ...
@@ -35,4 +36,50 @@ ranpo (talk): Entonces dime. ¿Qué es lo que quieres escuchar?
 poe (Poe Idle): No se trata de escuchar algo en particular. Solo quería que reconocieras lo que hiciste.
 ranpo (serious): ¿Otra vez con lo mismo?
 poe (Poe Insecure): ¿Ves? Siempre haces eso. Apenas intento hablar de algo que me lastimó, lo conviertes en un problema mío.
-ranpo (smile): ¡Porque parece que nunca es suficiente para ti!
+ranpo (talk): ¡Porque parece que nunca es suficiente para ti!
+poe (Poe Talk): ¿Cómo puedes decir eso después de todo lo que hice por ti?
+ranpo (serious): ¡Precisamente por eso! Siempre tienes que recordarme lo que hiciste, como si estuviera obligada a sentirme agradecida por cada cosa.
+poe (Poe Insecure): ¡Porque parece que ni siquiera recuerdas todo lo que te di!
+ranpo (talk): ¿Y tú recuerdas todo lo que hice por ti? ¿Recuerdas quién te ayudó cuando nadie más quería acercarse al club? ¿Quién estuvo contigo cuando no tenías a nadie?
+update poe [animation="Bounce"]
+poe (Poe Idle): ¡No estoy negando eso!
+ranpo (serious): Entonces deja de actuar como si yo fuera la única culpable.
+poe (Poe Insecure): No estoy diciendo que seas la única culpable. Estoy diciendo que nunca eres capaz de reconocer tus errores sin convertirlo en una discusión.
+ranpo (talk):  ¿Y tú? ¿Acaso alguna vez intentaste ver las cosas desde mi perspectiva?
+poe (Poe Idle): ¡Lo intenté durante mucho tiempo!
+ranpo (idle): Pues no parece.
+poe (Poe Insecure): ¿Sabes qué es lo peor? Que siempre terminas haciéndome sentir como si todo lo que hago no fuese suficiente para tí.
+update ranpo [animation="Bounce"]
+ranpo (serious): Y tú siempre consigues hacerme sentir como una persona horrible por no cumplir con tus expectativas.
+poe (Poe Talk): Nunca te pedí que fueras perfecta.
+ranpo (talk): ¡Pero es como si esperabas que lo fuera!
+update ranpo (idle)
+poe (Poe Idle): ...
+[wait time="2.5" hide_text="false"]
+poe (Poe Insecure): ¿Sabes? A veces pienso que nunca debimos haber salido en primer lugar.
+ranpo (idle): ...
+[wait time="2.0" hide_text="false"]
+ranpo (talk): ¿Eso es lo que piensas?
+poe (Poe Talk): ...Porque parecía que estar conmigo era un suplicio para ti.
+ranpo (serious): Si tanto te molestaba estar conmigo, podrías haberlo dicho antes.
+poe (Poe Idle): Lo intenté. Muchas veces, pero nunca me escuchaste.
+ranpo (smile): Entonces supongo que no tenemos nada más que hablar.
+poe (Poe Insecure): Tal vez no.
+ranpo (serious): Bien.
+poe (Poe Idle): Bien.
+[wait time="3.0"]
+leave ranpo [animation="Fade Out" length="2.0"]
+poe (Poe Insecure): Ranpo...
+narrador: Ranpo se detuvo, pero no se dio vuelta.
+poe (Poe Talk): Espero que encuentres lo que estás buscando.
+join ranpo leftmost [animation="Fade In" length="2.0" mirrored="true"]
+ranpo: Y yo espero que algún día dejes de culparme por todo.
+leave ranpo [animation="Fade Out" length="2.0"]
+audio soundeffect "res://musica/efectos sonido/caminando.wav" [fade="-4.8" sync=""]
+poe (Poe Idle): ...
+[wait time="3.0"]
+leave poe [animation="Fade Out" length="1.5"]
+[wait time="1.0" hide_text="false"]
+[background arg="#000000ff" fade="1.0" wait="true"]
+[wait time="1.0"]
+narrador: [b]FINAL MALO — LO QUE NO SE PUDO REPARAR[/b]

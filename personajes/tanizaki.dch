@@ -5,83 +5,28 @@
 &"color": Color(1, 1, 1, 1),
 &"custom_info": {
 "prefix": "",
-"sound_mood_default": "Mood 1",
+"sound_mood_default": "tanizakivoz",
 "sound_moods": {
-"Mood 1": {
+"tanizakivoz": {
 "mode": 0,
-"name": "Mood 1",
-"pitch_base": 1.0,
+"name": "tanizakivoz",
+"pitch_base": 1.1,
 "pitch_variance": 0.0,
-"skip_characters": 0.0,
-"sound_path": "",
+"skip_characters": 1.0,
+"sound_path": "res://voces/Tanizaki.WAV",
 "volume_base": 0.0,
-"volume_variance": 0.0
+"volume_variance": -0.7000000000000001
 }
 },
-"style": "dialogos",
+"style": "style 1",
 "suffix": ""
 },
-&"default_portrait": "Idle",
+&"default_portrait": "",
 &"description": "",
 &"display_name": "Tanizaki",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
-&"portraits": {
-"Idle": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki idle.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Smile": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki smile.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Smile 2": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki smile 2.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Surprised": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki surprised.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Talk": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki talk.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Unsure": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki unsure.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-}
-},
+&"portraits": {},
 &"scale": 1.0
 }
