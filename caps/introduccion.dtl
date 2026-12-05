@@ -119,12 +119,12 @@ leave --All--
 [background arg="#000000ff" fade="0.0"]
 narrador: Después de unas horas…
 [background arg="res://fondo/sala del consejo estudiantil.png" fade="0.0"]
-join tanizaki (Idle) rightmost
+join tanizaki (Idle) rightmost [mirrored="true"]
 tanizaki (Talk): Uff, por fin
-join atsushi leftmost
+join atsushi (side eye) leftmost
 atsushi (side eye): …Ranpo verdaderamente no hace nada, ¿porque no la han echado del consejo estudiantil a este punto?
-tanizaki: ...
-atsushi (worried): …bueno, en fin.
+tanizaki (Unsure): ...
+atsushi (0.0): …bueno, en fin.
 atsushi (idle): ¿Ya me puedo ir?
 tanizaki: ¡Oh! Espera, te tengo que pedir algo más
 atsushi (side eye): ...
@@ -203,4 +203,20 @@ atsushi (happy): Tú también deberías, a menos que quieras quedarte a dormir a
 poe (Poe Shiny Eyes): Tienes razón…
 atsushi (talking): Cuídate. Suerte con Ranpo
 dazai (Dazai Forced Smile): Adiós
-[background arg="res://fondo/pasillo.png" fade="0.0"]
+leave poe
+narrador: Ambas salen de la sala y se dirigen a la salida
+[background arg="res://fondo/puerta principal.png" fade="0.0"]
+atsushi (worried): En verdad me preocupan las dos.
+atsushi (thinking): Pero es cosa de ellas, deben saber arreglarlo.
+dazai (Dazai Smile): Tienes razón.
+narrador: Atsushi mira la hora. Ya son casi las 8 pm
+atsushi (smile):  Ya voy tarde para mi casa, adiosito
+leave atsushi [animation="Slide To Left"]
+dazai (Dazai Idle): Adiós…
+dazai (Dazai Idle): [i]Parece que el problema entre Poe y Ranpo no se va a solucionar sólo…\
+[/i]
+dazai (Dazai Smile): [i]No creo que se enojen si me entrometo un poco… \
+[/i]
+[background arg="#000000ff" fade="0.0"]
+narrador: Fin de la introducción
+jump capitulo 1/
