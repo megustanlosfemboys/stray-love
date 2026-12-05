@@ -11207,9 +11207,9 @@ stream = ExtResource("11_1va4m")
 volume_db = -10.0
 autoplay = true
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1147933426]
+[node name="cafeteria" type="Area2D" parent="." unique_id=1147933426]
 position = Vector2(47, 34)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2116121014]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="cafeteria" unique_id=2116121014]
 position = Vector2(430, 444)
 shape = SubResource("RectangleShape2D_wyugj")

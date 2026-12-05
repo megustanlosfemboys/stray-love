@@ -97,6 +97,7 @@ leave dazai
 atsushi (idle): Uh... te veo luego entonces.
 leave atsushi
 narrador: Dazai fue a comprar el regalo a la cafetería...
+[signal arg="ir_a_cafeteria"]
 [end_timeline]
 label ir_a_la_cafeteria
 [background arg="res://fondo/afuera de la sala.png" fade="1.5"]
