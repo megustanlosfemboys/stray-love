@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://1sshvlelmhxl"
+path="res://.godot/imported/libros cayendo.wav-121b26090c7ff5d986f824eba95f3f09.sample"
+
+[deps]
+
+source_file="res://musica/efectos sonido/libros cayendo.wav"
+dest_files=["res://.godot/imported/libros cayendo.wav-121b26090c7ff5d986f824eba95f3f09.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

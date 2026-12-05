@@ -92,16 +92,21 @@ dazai (Dazai Forced Smile): Adios.
 leave dazai
 atsushi (idle): Uh... te veo luego entonces.
 leave atsushi
+[end_timeline]
+label tienda
 join dazai center
 dazai (Dazai Idle): Veamos...
 dazai (Dazai Smile): Si voy a meterme en un asunto ajeno, al menos debería llevar algo.
 dazai (Dazai Annoyed): Recuerdo que a Ranpo le gustaba el chocolate, pero hay tantas opciones…
 - Chocolate de Menta
-	set {aciertos} = -1.0
+	set {aciertos} -= 1.0
+	set {chocolate} = 0.0
 - Chocolate de Avellanas
-	set {aciertos} = -2.0
+	set {aciertos} -= 2.0
+	set {chocolate} = -1.0
 - Chocolate de dulce de leche
-	set {aciertos} = 1.0
+	set {aciertos} += 1.0
+	set {chocolate} = 1.0
 dazai (idle): Esto servira.
 leave dazai
 join dazai center
@@ -141,7 +146,7 @@ ranpo (serious): Tch.
 dazai (forced smile): ¿Lo quieres o no?
 ranpo: Dámelo.
 narrador: Dazai le entrega el chocolate. Ranpo observa el envoltorio.
-if {aciertos} == -2.0:
+if {chocolate} == -1.0:
 	ranpo (serious): ...
 	dazai (Dazai Surprised): ¿Pasa algo?
 	ranpo (serious): ¿De avellanas?
@@ -164,8 +169,8 @@ if {aciertos} == -2.0:
 	dazai (Dazai Annoyed): Podría ser entretenido.
 	ranpo (idle): Lárgate.
 	dazai (Dazai Idle): ...
-	narrador:  Parece que el detalle no fue recibido de la mejor manera.
-if {aciertos} == -1.0:
+	narrador: Parece que el detalle no fue recibido de la mejor manera.
+if {chocolate} == 0.0:
 	ranpo (idle): ¿Menta?
 	dazai (Dazai Idle): Sí.
 	ranpo: ...
@@ -184,7 +189,7 @@ if {aciertos} == -1.0:
 	dazai: No fue demasiado esfuerzo.
 	ranpo (idle): Como quieras.
 	narrador: Ranpo vuelve a leer, aunque parece haber perdido un poco el interés.
-if {aciertos} == 1.0:
+if {chocolate} == 1.0:
 	ranpo (talk): ¡Oh!
 	dazai (Dazai Surprised): Parece que sí.
 	ranpo (happy): ¡Me encanta este!

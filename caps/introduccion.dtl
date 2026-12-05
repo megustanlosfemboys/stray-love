@@ -115,7 +115,9 @@ leave --All--
 [background arg="#000000ff" fade="0.0"]
 narrador: Después de unas horas…
 [background arg="res://fondo/sala del consejo estudiantil.png" fade="0.0"]
-tanizaki: Uff, por fin
+join tanizaki (Idle) rightmost
+tanizaki (Talk): Uff, por fin
+join atsushi leftmost
 atsushi (side eye): …Ranpo verdaderamente no hace nada, ¿porque no la han echado del consejo estudiantil a este punto?
 tanizaki: ...
 atsushi (worried): …bueno, en fin.
@@ -136,3 +138,65 @@ atsushi (happy): Bien, iré a buscarla entonces
 # afuera de la cafeteria
 [end_timeline]
 label encuentra_a_dazai
+join dazai (Dazai Idle) rightmost
+join atsushi (idle) leftmost
+atsushi (talking): Ah, ¡Hola! me llamo Atsushi, es un gusto
+update atsushi (happy)
+dazai (Dazai Smile): Ah… Hola, un gusto. Soy Dazai
+atsushi (shy): Bueno… Ven, déjame mostrarte los clubs.
+audio -
+[background arg="#000000ff" fade="0.5"]
+[background arg="res://fondo/afuera de la sala.png" fade="0.0"]
+audio music "res://musica/tranquila-pensativa.wav" [volume="-20.0"]
+atsushi (talking): …y este es el club de literatura
+atsushi (thinking): La líder es Poe, es bastante agradable, pero suele ser muy tímida, así que su club es el menos concurrido.
+[voice path="res://musica/efectos sonido/libros cayendo.wav" volume="0.0"]
+narrador: Se escucha algo caerse desde dentro
+atsushi (worried): No debería haber nadie…
+atsushi (thinking): Tal vez se metió otro mapache, déjame veo
+narrador: Ambas entran a la sala, y encuentran a Poe
+[background arg="res://fondo/club de literatura.png" fade="0.0"]
+join poe (Poe Idle) center [mirrored="true"]
+poe (Poe Talk): ¡Ah! ¡¿Qué hacen aquí?!
+update poe (Poe Insecure)
+atsushi (side eye): Podría preguntarte lo mismo. Las clases terminaron hace horas
+poe (Poe Talk): N-No me di cuenta…
+update poe (Poe Insecure)
+narrador: Se puede notar como los ojos de Poe están rojos, probablemente de llorar
+atsushi (worried): ¿...pasó algo? Te ves triste
+poe (Poe Talk): No es nada, es algo tonto
+update poe (Poe Insecure)
+atsushi (smile): Sabes que estoy para escuchar
+dazai (Dazai Annoyed): …chicas, sigo aquí
+poe (Poe Talk): Es sólo que… Ranpo está enojada conmigo
+update poe (Poe Insecure)
+dazai (Dazai Surprised): ¿Quién…?
+atsushi (shy): Ah, verdad que no la conoces. Es la vicepresidenta del consejo estudiantil.
+dazai (Dazai Annoyed): No me suena
+atsushi (talking): Normal, eres nueva
+update atsushi (idle)
+narrador: Atsushi vuelve a dirigirse a Poe
+atsushi (worried): ¿Qué pasó entre ustedes dos? Pensé que eran amigas
+poe (Poe Insecure): Tuvimos una pequeña discusión que terminó escalando hasta llegar a.. esto. Ella ni siquiera me mira ahora.
+- Por algo será
+	set {aciertos} -= 2.0
+	dazai (Dazai Forced Smile): Por algo será, se ve que eres difícil de manejar
+	poe (Poe Insecure): ...
+	narrador: Dazai puede sentir como Atsushi le da un codazo en las costillas, diciéndole que se calle
+- Déjalo así
+	set {aciertos} -= 1.0
+	dazai (Dazai Annoyed): Seguro se le va a pasar, déjalo así
+- Háblalo con ella
+	set {aciertos} += 1.0
+	dazai (Dazai Smile): Deberías tratar de hablar con ella
+	poe (Poe Talk): Sí, pero está muy enojada…
+	poe (Poe Insecure): No creo poder hacerlo
+atsushi (worried):  En verdad deberías hablarlo con ella, no es sano que sigan evitándose así.
+poe (Poe Talk): Lo se, no tienes que repetirlo.
+update poe (Poe Insecure)
+atsushi (smile): Bueno… nosotras ya nos vamos, es tarde.
+atsushi (happy):  Tú también deberías, a menos que quieras quedarte a dormir aquí.
+poe (Poe Shiny Eyes): Tienes razón…
+atsushi (talking): Cuídate. Suerte con Ranpo
+dazai (Dazai Forced Smile): Adiós
+[background arg="res://fondo/pasillo.png" fade="0.0"]
