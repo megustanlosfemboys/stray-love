@@ -11184,7 +11184,7 @@ sources/7 = SubResource("TileSetAtlasSource_5g5eo")
 sources/8 = SubResource("TileSetAtlasSource_lwdvv")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4mrk"]
-size = Vector2(52, 56)
+size = Vector2(19, 56)
 
 [node name="Node2D" type="Node2D" unique_id=729966733]
 script = ExtResource("1_6u7oj")
@@ -11228,5 +11228,5 @@ position = Vector2(-52, -191)
 script = ExtResource("12_7h0ov")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="sala consejo" unique_id=2116121014]
-position = Vector2(12, 0)
+position = Vector2(-4.5, 0)
 shape = SubResource("RectangleShape2D_g4mrk")

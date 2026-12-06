@@ -9,14 +9,14 @@ atsushi: ¡¿Dónde está mi uniforme?! ¡¿Y mi mochila?!
 audio soundeffect "res://musica/efectos sonido/SOUND EFFECT Cloth rustle.wav"
 narrador: Después de unos minutos de caos, finalmente consigue prepararse y baja rápidamente hasta la entrada de su hogar.
 [background arg="res://fondo/entrada de la casa.png" fade="0.0"]
-join ranpo (idle) rightmost [mirrored="true"]
+join ranpo (Idle) rightmost [mirrored="true"]
 narrador: Al llegar a la puerta, se encuentra con Ranpo, su hermana mayor, quien aparentemente llevaba un rato esperándola.
-ranpo (talk): Por fin apareces.
-update ranpo (idle) [mirrored="true"]
+ranpo (Talk): Por fin apareces.
+update ranpo (Idle) [mirrored="true"]
 join atsushi (worried) leftmost
 atsushi (talking): ¡¿Cuánto tiempo llevas esperando?!
 ranpo (Talk): No mucho.
-update ranpo (idle)
+update ranpo (Idle)
 atsushi (side eye): ¿Y no pensabas despertarme?
 ranpo (Talk): Te escuché apagar el despertador.
 update ranpo (Serious) [fade="Fade Cross" fade_length="0.0"]
@@ -91,7 +91,7 @@ narrador: Pero justo antes de entrar, puede sentir como la tiran del brazo
 join tanizaki (Tanizaki Idle) rightmost
 atsushi (worried): ¿Tanizaki...? ¿Qué pasa?
 tanizaki (Tanizaki Talk): Me dijeron que tú te habías ofrecido a ayudar con el consejo estudiantil.
-update tanizaki (Unsure) [mirrored="false"]
+update tanizaki (Tanizaki Unsure) [mirrored="false"]
 atsushi (side eye): ...
 atsushi (talking): ¿Yo...?
 update atsushi (idle)

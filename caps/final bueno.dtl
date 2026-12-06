@@ -21,7 +21,7 @@ leave dazai [animation="Fade Out"]
 [wait time="0.5"]
 [background arg="res://fondo/club de literatura.png" fade="0.0"]
 join poe (Poe Idle) leftmost [animation="Fade In"]
-join ranpo (serious) rightmost [animation="Fade In" mirrored="true"]
+join ranpo (Serious) rightmost [animation="Fade In" mirrored="true"]
 ranpo (Serious): ...No debí haber dicho todas esas cosas
 poe (Poe Insecure): Ranpo..
 ranpo (Talk): Siempre termino haciendo lo mismo. Me enojo, digo lo primero que se me ocurre y después espero que todo vuelva a ser como antes.

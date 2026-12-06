@@ -2,7 +2,7 @@ narrador: Dazai encontró la puerta entreabierta. Desde el interior se escuchaba
 [background arg="res://fondo/club de literatura.png" fade="0.0"]
 audio music "res://musica/relajada.wav"
 join dazai rightmost
-dazai (suprised): ¿Hay alguien aquí?
+dazai (Dazai Surprised): ¿Hay alguien aquí?
 join poe leftmost
 poe (Poe Idle): ¿Ah? ¿Quién es?
 dazai (Dazai Smile): Buenas tardes, Poe.
@@ -37,7 +37,7 @@ poe (Poe Smile 2): Muchas gracias... No sabía dónde más buscar.
 dazai (Dazai Forced Smile): No tienes que agradecerme. Todavía me debes el segundo favor.
 poe (Poe Idle): ¿E-el segundo?
 dazai (Dazai Surprised): Dijiste que había un par de cosas pendientes, ¿no?
-update dazai (idle)
+update dazai (Dazai Idle)
 poe (Poe Smile 2): ¡Ah! Sí, tienes razón.
 poe (Poe Smile): ¿Podrías ayudarme a ordenar estos libros? Quería clasificarlos por color, pero tuve que ocuparme de otras tareas.
 dazai (Dazai Surprised): ¿Por color? Qué método tan particular.
@@ -89,7 +89,7 @@ poe (Poe Talk): Debería estar en el tablón de anuncios de la entrada principal
 dazai (Dazai Smile): Puedo ir a revisarlo por ti.
 poe (Poe Talk Happy): ¿Harías eso?
 dazai (Dazai Forced Smile): Claro. No tardaré demasiado.
-update dazai (smile)
+update dazai (Dazai Smile)
 poe (Poe Smile 2): Muchas gracias. Necesito saberlo cuanto antes.
 leave dazai
 leave poe

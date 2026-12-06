@@ -248,7 +248,7 @@ narrador: Ranpo se queda mirando el chocolate durante unos instantes antes de vo
 leave dazai [animation="Slide To Left" length="1.0" wait="true"]
 ranpo (Idle): ...
 [wait time="1.5" hide_text="false"]
-update ranpo (happy) leftmost
+update ranpo (Happy) leftmost
 [wait time="1.5"]
 leave ranpo
 [background arg="res://fondo/pasillo.png" fade="1.3" wait="true"]

@@ -59,7 +59,7 @@
 "export_overrides": {
 "image": "\"res://sprites/tanizaki/Tanizaki surprised.png\""
 },
-"mirror": false,
+"mirror": true,
 "offset": Vector2(0, 0),
 "scale": 1,
 "scene": ""
