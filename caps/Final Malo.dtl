@@ -22,7 +22,7 @@ ranpo (Talk): No necesito que organices mi vida.
 poe (Poe Talk): Ranpo..
 dazai (Dazai Forced Smile): Los dejaré solos. Creo que tienen bastante de qué hablar.
 update poe (Poe Idle)
-leave dazai [animation="Slide To Left" length="0.7"]
+leave dazai [animation="Fade Out" length="1.2"]
 [wait time="1.5"]
 ranpo (Idle): ...
 [wait time="2.0" hide_text="false"]
@@ -51,7 +51,7 @@ poe (Poe Insecure): ¿Sabes qué es lo peor? Que siempre terminas haciéndome se
 ranpo (Serious): Y tú siempre consigues hacerme sentir como una persona horrible por no cumplir con tus expectativas.
 poe (Poe Talk): Nunca te pedí que fueras perfecta.
 ranpo (Talk): ¡Pero es como si esperabas que lo fuera!
-update ranpo (idle)
+update ranpo (Idle)
 poe (Poe Idle): ...
 [wait time="2.5" hide_text="false"]
 poe (Poe Insecure): ¿Sabes? A veces pienso que nunca debimos haber salido en primer lugar.
@@ -81,3 +81,4 @@ leave poe [animation="Fade Out" length="1.5"]
 [background arg="#000000ff" fade="1.0" wait="true"]
 [wait time="1.0"]
 narrador: [b]FINAL MALO — LO QUE NO SE PUDO REPARAR[/b]
+[signal arg="volver_menu"]
