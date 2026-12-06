@@ -4,21 +4,21 @@ narrador: Durante el recreo, Dazai se acercó primero a Ranpo.
 join dazai rightmost
 join ranpo leftmost
 dazai (Dazai Idle): Ranpo, necesito hablar contigo.
-ranpo (talk): ¿Ahora qué quieres?
+ranpo (Talk): ¿Ahora qué quieres?
 dazai (Dazai Annoyed): Qué manera tan desagradable de recibir a alguien.
-ranpo (idle): No tengo tiempo para tus tonterías.
+ranpo (Idle): No tengo tiempo para tus tonterías.
 dazai (Dazai Idle): No te preocupes, seré breve. Quiero que nos encontremos después de clases.
-ranpo (idle): ¿Para qué?
+ranpo (Idle): ¿Para qué?
 dazai (Dazai Smile): Hay algo que creo que deberías resolver.
-ranpo (serious): Si tiene que ver con Poe, no me interesa.
+ranpo (Serious): Si tiene que ver con Poe, no me interesa.
 dazai (Dazai Playful): No he mencionado su nombre.
-ranpo (serious): No necesitas hacerlo. Sé perfectamente por dónde vas.
+ranpo (Serious): No necesitas hacerlo. Sé perfectamente por dónde vas.
 dazai (Dazai Forced Smile): Entonces supongo que no tendrás problemas en venir.
-ranpo (serious): No prometo nada.
+ranpo (Serious): No prometo nada.
 dazai (Dazai Smile): A las cinco de la tarde, en la azotea. No llegues tarde.
-ranpo (idle): Ya veremos.
+ranpo (Idle): Ya veremos.
 leave dazai [animation="Slide To Left"]
-ranpo (idle): ...
+ranpo (Idle): ...
 leave ranpo
 narrador: Más tarde, Dazai se dirigió al club de literatura para hablar con Poe.
 [background arg="res://fondo/club de literatura.png" fade="0.0"]

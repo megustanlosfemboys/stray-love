@@ -49,7 +49,7 @@ poe (Poe Smile 2): Gracias por ayudarme.
 dazai (Dazai Smile): No hay problema.
 leave --All--
 narrador: ¿En qué orden debería organizarlos?
-- [ROJO → MORADO → AZUL]
+- [ROJO - MORADO - AZUL]
 	set {aciertos} += 1.0
 	join dazai rightmost
 	dazai (Dazai Idle): Listo. Creo que he terminado.
@@ -58,7 +58,7 @@ narrador: ¿En qué orden debería organizarlos?
 	dazai (Dazai Smile): Parece que tengo talento para esto.
 	poe (Poe Smile 2): Muchas gracias. Me has ayudado muchísimo.
 	dazai (Dazai Forced Smile): No fue nada.
-- [MORADO → AZUL → ROJO]
+- [MORADO - AZUL - ROJO]
 	set {aciertos} -= 1.0
 	join dazai rightmost
 	dazai (Dazai Smile): Listo. ¿Así está bien?
@@ -68,7 +68,7 @@ narrador: ¿En qué orden debería organizarlos?
 	poe (Poe Smile): No te preocupes. Puedo ayudarte a corregirlos.
 	dazai (Dazai Smile): Qué amable. Entonces dejaré que te encargues de los últimos detalles.
 	poe (Poe Insecure): Está bien...
-- [AZUL → ROJO → MORADO]
+- [AZUL - ROJO - MORADO]
 	set {aciertos} -= 1.0
 	join dazai rightmost
 	dazai (Dazai Smile): Listo. ¿Así está bien?
