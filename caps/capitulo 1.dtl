@@ -116,7 +116,6 @@ leave dazai
 [end_timeline]
 label ir_a_donde_ranpo
 [background arg="res://fondo/sala del consejo estudiantil.png" fade="1.5"]
-audio music "res://musica/creditos.wav"
 join dazai center
 narrador: Dazai abre la puerta y mira hacia el interior. No hay nadie.
 dazai (Dazai Surprised): ¿Ranpo?
@@ -127,7 +126,7 @@ leave dazai
 [background arg="res://fondo/sala de videojuegos.png" fade="2.0"]
 [wait time="2.0"]
 narrador: La puerta está entreabierta. Dentro, Ranpo está sentada frente a una mesa, leyendo un manga mientras come tranquilamente.
-audio "res://musica/algo movido.wav"
+audio music "res://musica/algo movido.wav"
 join dazai rightmost
 dazai (Dazai Surprised): Ahí estás.
 join ranpo leftmost

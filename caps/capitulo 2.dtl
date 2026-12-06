@@ -1,5 +1,6 @@
 narrador: Dazai encontró la puerta entreabierta. Desde el interior se escuchaba el sonido de unas hojas moviéndose.
 [background arg="res://fondo/club de literatura.png" fade="0.0"]
+audio music "res://musica/relajada.wav"
 join dazai rightmost
 dazai (suprised): ¿Hay alguien aquí?
 join poe leftmost
@@ -95,6 +96,7 @@ leave poe
 [signal arg="ir_a_ver_fecha"]
 [end_timeline]
 label ver fecha
+audio music "res://musica/tranquila-pensativa.wav"
 join dazai rightmost
 dazai (Dazai Surprised): Aquí está...
 update dazai (Dazai Idle)

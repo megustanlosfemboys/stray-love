@@ -44,7 +44,7 @@ ranpo (talk): Y yo debí escucharte en lugar de hacer que todo girara alrededor 
 poe (Poe Insecure): ¿Crees que podamos empezar de nuevo?
 ranpo (idle): ...
 [wait time="2.0" hide_text="false"]
-ranpo (smile):  Me gustaría intentarlo.
+ranpo (smile): Me gustaría intentarlo.
 poe (Poe Shiny Eyes): ¿En serio?
 ranpo (serious): Sí. Pero esta vez quiero que podamos hablar cuando algo nos moleste. No quiero que volvamos a terminar así.
 poe (Poe Talk Happy): Yo también quiero eso.
@@ -69,3 +69,4 @@ leave dazai [animation="Fade Out Down" length="2.0"]
 audio soundeffect "res://musica/efectos sonido/caminando.wav"
 [wait time="1.5"]
 [background arg="#000000ff" fade="3.0"]
+jump epilogo final bueno/

@@ -45,6 +45,7 @@ directories/dtl_directory={
 "capitulo 3": "res://caps/capitulo 3.dtl",
 "epilogo final bueno": "res://caps/epilogo final bueno.dtl",
 "epilogo final malo": "res://epilogo final malo.dtl",
+"final bueno": "res://caps/final bueno.dtl",
 "introduccion": "res://caps/introduccion.dtl"
 }
 layout/style_directory={
