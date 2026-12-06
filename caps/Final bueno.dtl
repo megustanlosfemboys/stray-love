@@ -28,7 +28,7 @@ ranpo (talk): Siempre termino haciendo lo mismo. Me enojo, digo lo primero que s
 poe (Poe Talk): No tienes que decir eso...
 ranpo (idle): Sí tengo. Porque sé que también tuve la culpa de que termináramos así.
 poe (Poe Insecure): ...
-ranpo (smile): Tú siempre estuviste ahí cuando te necesité. Me ayudaste con el club, con el torneo y con muchas otras cosas. Y yo nunca fui capaz de agradecerte como correspondía.
+ranpo (happy): Tú siempre estuviste ahí cuando te necesité. Me ayudaste con el club, con el torneo y con muchas otras cosas. Y yo nunca fui capaz de agradecerte como correspondía.
 poe (Poe Idle): Yo tampoco fui fácil contigo.
 ranpo (serious): Pero eso no significa que merecieras que te tratara de esa manera.
 poe (Poe Talk): Me daba miedo que dejaras de necesitarme. Sentía que, si no hacía algo por ti, eventualmente encontrarías a alguien mejor.
@@ -36,7 +36,7 @@ ranpo (serious): ¿De verdad pensabas eso?
 poe (Poe Insecure): A veces...
 poe (Poe Idle): Sí.
 ranpo (smile): Qué tonto.
-poe (Poe Smile): ¡Ranpo!
+poe (Poe Shiny Eyes): ¡Ranpo!
 ranpo (serious): No lo digo por ti. Lo digo porque nunca te di motivos para pensar que tenías que competir con alguien.
 poe (Poe Insecure): ...
 poe (Poe Idle): Lo siento. Debí confiar más en ti.
@@ -52,11 +52,11 @@ ranpo (happy): Entonces... ¿Estamos bien?
 poe (Poe Smile): Sí.
 poe (Poe Smile 2): Estamos bien..
 ranpo (happy): ...
-[wait time="1.5" hide_text="false"]
+[wait time="1.8" hide_text="false"]
 poe (Poe Smile): ...
 [wait time="1.5" hide_text="false"]
-leave poe
-leave ranpo
+leave poe [animation="Fade Out"]
+leave ranpo [animation="Fade Out"]
 [background arg="#000000ff" fade="0.0"]
 [background arg="res://fondo/afuera de la sala.png" fade="0.8" wait="true"]
 join dazai (Dazai Forced Smile) center [animation="Fade In"]
