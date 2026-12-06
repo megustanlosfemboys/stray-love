@@ -88,9 +88,9 @@ atsushi (worried): Genial. Justo lo que me faltaba hoy.
 narrador: Finalmente, Atsushi llega a su sala
 [background arg="res://fondo/afuera de la sala.png" fade="0.0"]
 narrador: Pero justo antes de entrar, puede sentir como la tiran del brazo
-join tanizaki rightmost
+join tanizaki (Tanizaki Idle) rightmost
 atsushi (worried): ¿Tanizaki...? ¿Qué pasa?
-tanizaki (Talk): Me dijeron que tú te habías ofrecido a ayudar con el consejo estudiantil.
+tanizaki (Tanizaki Talk): Me dijeron que tú te habías ofrecido a ayudar con el consejo estudiantil.
 update tanizaki (Unsure) [mirrored="false"]
 atsushi (side eye): ...
 atsushi (talking): ¿Yo...?
@@ -98,44 +98,44 @@ update atsushi (idle)
 narrador: Tanizaki asiente, esperando una respuesta.
 - No lo recuerdo
 	atsushi (thinking): ¿Yo? No recuerdo haberme ofrecido a nada...
-	tanizaki (Talk): ¿En serio? Eso fue lo que me dijeron.
-	update tanizaki (Unsure) [mirrored="true"]
+	tanizaki (Tanizaki Talk): ¿En serio? Eso fue lo que me dijeron.
+	update tanizaki [mirrored="false"]
 	atsushi (side eye): Bueno... quizás hubo un pequeño malentendido.
 - Tienes razón
 	atsushi (smile): Oh, sí. Tienes razón, Tanizaki. Ya lo recordé.
-	tanizaki (Smile): ¡Ah! Entonces está todo bien.
+	tanizaki (Tanizaki Smile): ¡Ah! Entonces está todo bien.
 - Fue cosa de Ranpo
 	atsushi (side eye): Espera... Esto tiene que haber sido cosa de Ranpo.
-	tanizaki (Unsure): ¿Ranpo?
+	tanizaki (Tanizaki Unsure): ¿Ranpo?
 	atsushi (thinking): Estoy segura de que tuvo algo que ver.
-	tanizaki (Smile): Bueno, al menos ahora entiendo por qué parecías tan confundida.
-tanizaki (Smile 2): De todas formas, me alegra que puedas ayudar. Hay bastantes cosas pendientes.
+	tanizaki (Tanizaki Smile): Bueno, al menos ahora entiendo por qué parecías tan confundida.
+tanizaki (Tanizaki Smile 2): De todas formas, me alegra que puedas ayudar. Hay bastantes cosas pendientes.
 atsushi (talking): Supongo que no tengo muchas opciones.
 update atsushi (thinking)
-tanizaki (Smile): No te preocupes. Intentaré explicarte lo que tenemos que hacer.
+tanizaki (Tanizaki Smile): No te preocupes. Intentaré explicarte lo que tenemos que hacer.
 atsushi (smile): Gracias, Tanizaki.
 leave atsushi
 leave tanizaki
 [background arg="#000000ff" fade="0.0"]
 narrador: Después de unas horas…
 [background arg="res://fondo/sala del consejo estudiantil.png" fade="0.0"]
-join tanizaki (Idle) rightmost
-tanizaki (Talk): Uff, por fin
+join tanizaki (Tanizaki Idle) rightmost
+tanizaki (Tanizaki Talk): Uff, por fin
 join atsushi (side eye) leftmost
 atsushi (side eye): …Ranpo verdaderamente no hace nada, ¿porque no la han echado del consejo estudiantil a este punto?
-tanizaki (Unsure): ...
+tanizaki (Tanizaki Unsure): ...
 atsushi (0.0): …bueno, en fin.
 atsushi (idle): ¿Ya me puedo ir?
-tanizaki: ¡Oh! Espera, te tengo que pedir algo más
+tanizaki (Tanizaki Talk): ¡Oh! Espera, te tengo que pedir algo más
 atsushi (side eye): ...
-tanizaki: Es algo simple, no te preocupes
-tanizaki: Hay que presentarle los clubes a una alumna nueva, llegó hace unos dias
-tanizaki: Se llama Dazai
+tanizaki (Tanizaki Smile 2): Es algo simple, no te preocupes
+tanizaki (Tanizaki Talk): Hay que presentarle los clubes a una alumna nueva, llegó hace unos dias
+tanizaki (Tanizaki Unsure): Se llama Dazai
 atsushi (worried): Uhm… ¿Y cómo voy a saber quién es?
-tanizaki: La reconocerás, le prometimos un recorrido despues de clases y ya no debería haber nadie más aparte de nosotros aquí
+tanizaki (Tanizaki Smile): La reconocerás, le prometimos un recorrido despues de clases y ya no debería haber nadie más aparte de nosotros aquí
 atsushi (side eye): ¿Y no acordaron un punto de encuentro o algo…?
-tanizaki: No lo se...
-tanizaki: Solo me pidieron que te dijera eso
+tanizaki (Tanizaki Unsure): No lo se...
+tanizaki (Tanizaki Talk): Solo me pidieron que te dijera eso
 atsushi (thinking): [i]suspira resignada[/i]
 atsushi (happy): Bien, iré a buscarla entonces
 [background arg="#000000ff" fade="0.0"]

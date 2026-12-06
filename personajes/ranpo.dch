@@ -21,12 +21,12 @@
 "style": "style 1",
 "suffix": ""
 },
-&"default_portrait": "Smile",
+&"default_portrait": "Idle",
 &"description": "",
 &"display_name": "Ranpo",
 &"mirror": false,
 &"nicknames": [""],
-&"offset": Vector2(0, 0),
+&"offset": Vector2(0, 25),
 &"portraits": {
 "Happy": {
 "export_overrides": {
@@ -61,9 +61,8 @@
 },
 "mirror": false,
 "offset": Vector2(0, 0),
-"scale": 1,
-"scene": "",
-"sound_mood": "Mood 1"
+"scale": 1.0,
+"scene": ""
 },
 "Talk": {
 "export_overrides": {
