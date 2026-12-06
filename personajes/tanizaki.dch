@@ -21,67 +21,12 @@
 "style": "style 1",
 "suffix": ""
 },
-&"default_portrait": "Idle",
+&"default_portrait": "",
 &"description": "",
 &"display_name": "Tanizaki",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
-&"portraits": {
-"Idle": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki idle.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Smile": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki smile.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Smile 2": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki smile 2.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Surprised": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki surprised.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Talk": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki talk.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-},
-"Unsure": {
-"export_overrides": {
-"image": "\"res://sprites/tanizaki/Tanizaki unsure.png\""
-},
-"mirror": true,
-"offset": Vector2(0, 0),
-"scale": 1,
-"scene": ""
-}
-},
+&"portraits": {},
 &"scale": 1.0
 }

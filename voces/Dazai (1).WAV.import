@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cq84j6qxdv76y"
+path="res://.godot/imported/Dazai (1).WAV-2d06c0e9d9677a8216233ab99c798e63.sample"
+
+[deps]
+
+source_file="res://voces/Dazai (1).WAV"
+dest_files=["res://.godot/imported/Dazai (1).WAV-2d06c0e9d9677a8216233ab99c798e63.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
