@@ -1,0 +1,71 @@
+audio music "res://musica/esperanzadora de piano.wav"
+[background arg="res://fondo/azotea.png" fade="0.0"]
+narrador: El reloj avanzó lentamente. Eran las cinco de la tarde, pero ninguno había llegado todavía.
+join dazai center [animation="Fade In Up" length="1.0"]
+dazai (Dazai Forced Smile): Qué impuntuales...
+dazai (Dazai Idle): ...
+[wait time="2.5"]
+update dazai (Dazai Idle)
+dazai (Dazai Annoyed): ¿Acaso ninguna piensa venir?
+[wait time="1.0"]
+dazai (Dazai Idle): Supongo que ire yo misma a buscarlas..
+leave dazai [animation="Fade Out" length="0.4"]
+[background arg="#000000ff" fade="0.5"]
+[background arg="res://fondo/afuera de la sala.png" fade="1.0" transition="Simple Fade" wait="true"]
+narrador: Afuera del club de literatura.
+join dazai (Dazai Idle) left [animation="Fade In Up" length="0.7" mirrored="true"]
+[wait time="2.0" skippable="true"]
+dazai (Dazai Playful): Vaya, supongo qu-
+dazai (Dazai Surprised): ...!
+leave dazai [animation="Fade Out"]
+[wait time="0.5"]
+[background arg="res://fondo/club de literatura.png" fade="0.0"]
+join poe (Poe Idle) leftmost [animation="Fade In"]
+join ranpo (serious) rightmost [animation="Fade In" mirrored="true"]
+ranpo (serious): ...No debí haber dicho todas esas cosas
+poe (Poe Insecure): Ranpo..
+ranpo (talk): Siempre termino haciendo lo mismo. Me enojo, digo lo primero que se me ocurre y después espero que todo vuelva a ser como antes.
+poe (Poe Talk): No tienes que decir eso...
+ranpo (idle): Sí tengo. Porque sé que también tuve la culpa de que termináramos así.
+poe (Poe Insecure): ...
+ranpo (smile): Tú siempre estuviste ahí cuando te necesité. Me ayudaste con el club, con el torneo y con muchas otras cosas. Y yo nunca fui capaz de agradecerte como correspondía.
+poe (Poe Idle): Yo tampoco fui fácil contigo.
+ranpo (serious): Pero eso no significa que merecieras que te tratara de esa manera.
+poe (Poe Talk): Me daba miedo que dejaras de necesitarme. Sentía que, si no hacía algo por ti, eventualmente encontrarías a alguien mejor.
+ranpo (serious): ¿De verdad pensabas eso?
+poe (Poe Insecure): A veces...
+poe (Poe Idle): Sí.
+ranpo (smile): Qué tonto.
+poe (Poe Smile): ¡Ranpo!
+ranpo (serious): No lo digo por ti. Lo digo porque nunca te di motivos para pensar que tenías que competir con alguien.
+poe (Poe Insecure): ...
+poe (Poe Idle): Lo siento. Debí confiar más en ti.
+ranpo (talk): Y yo debí escucharte en lugar de hacer que todo girara alrededor de mí.
+poe (Poe Insecure): ¿Crees que podamos empezar de nuevo?
+ranpo (idle): ...
+[wait time="2.0" hide_text="false"]
+ranpo (smile):  Me gustaría intentarlo.
+poe (Poe Shiny Eyes): ¿En serio?
+ranpo (serious): Sí. Pero esta vez quiero que podamos hablar cuando algo nos moleste. No quiero que volvamos a terminar así.
+poe (Poe Talk Happy): Yo también quiero eso.
+ranpo (happy): Entonces... ¿Estamos bien?
+poe (Poe Smile): Sí.
+poe (Poe Smile 2): Estamos bien..
+ranpo (happy): ...
+[wait time="1.5" hide_text="false"]
+poe (Poe Smile): ...
+[wait time="1.5" hide_text="false"]
+leave poe
+leave ranpo
+[background arg="#000000ff" fade="0.0"]
+[background arg="res://fondo/afuera de la sala.png" fade="0.8" wait="true"]
+join dazai (Dazai Forced Smile) center [animation="Fade In"]
+dazai (Dazai Idle): Vaya...
+[wait time="1.0"]
+update dazai (Dazai Smile)
+[wait time="1.0"]
+dazai (Dazai Playful): Parece que ya no me necesitan.
+leave dazai [animation="Fade Out Down" length="2.0"]
+audio soundeffect "res://musica/efectos sonido/caminando.wav"
+[wait time="1.5"]
+[background arg="#000000ff" fade="3.0"]

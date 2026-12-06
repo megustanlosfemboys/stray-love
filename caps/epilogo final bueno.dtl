@@ -4,16 +4,16 @@ narrador: Ya no existía aquella tensión incómoda que antes se sentía cada ve
 narrador: De hecho, últimamente era bastante común verlas compartiendo tiempo después de clases..
 [background arg="res://fondo/afuera de la sala.png" fade="0.0"]
 narrador: Dazai había decidido acercarse a Poe para averiguar cómo iban las cosas.
-join dazai (smile) rightmost
+join dazai (Dazai Smile) rightmost
 dazai: Vaya, Poe. Hace tiempo que no hablamos. ¿Cómo te ha ido últimamente?
 join poe (Poe Shiny Eyes) leftmost
 poe (Poe Smile): ¡Dazai! Estoy bastante bien, gracias por preguntar
-dazai (smile): Me alegra escucharlo. Por cierto, ¿cómo están las cosas con Ranpo?
+dazai (Dazai Smile): Me alegra escucharlo. Por cierto, ¿cómo están las cosas con Ranpo?
 poe (Poe Talk Happy): ¿Con Ranpo? ¡Oh! Estamos muy bien. Mejor que nunca, de hecho.
-dazai: ¿Ah, sí? Parece que la reconciliación funcionó mejor de lo que esperaba.
-poe: Supongo que sí... Hemos estado pasando mucho tiempo juntas últimamente.
+dazai (Dazai Surprised): ¿Ah, sí? Parece que la reconciliación funcionó mejor de lo que esperaba.
+poe (Poe Talk Happy): Supongo que sí... Hemos estado pasando mucho tiempo juntas últimamente.
 dazai: Me imagino. ¿Y eso es todo?
-poe: Bueno... también empezamos a salir.
+poe (Poe Smile): Bueno... también empezamos a salir.
 dazai (suprised): ¿Salir? ¿Como en una cita?
 poe (Poe Smile 2): ¡S-sí! Es decir... ¡volvimos a estar juntas!
 dazai (playful): Vaya, vaya. No esperaba que las cosas avanzaran tan rápido.
@@ -29,27 +29,27 @@ narrador: Después de hablar con Poe, Dazai se encontró con Ranpo en el pasillo
 join dazai rightmost
 dazai: ¡Ranpo! Justo a quien quería encontrar.
 join ranpo leftmost
-ranpo (idle):  ¿Qué quieres ahora, Dazai?
+ranpo (idle): ¿Qué quieres ahora, Dazai?
 dazai (Dazai Smile): Nada en particular. Solo quería conversar un rato.
-ranpo (serious):  Hm. Qué sospechoso.
+ranpo (serious): Hm. Qué sospechoso.
 narrador: ¿De qué quieres hablar con Ranpo?
 - Preguntarle directamente por su noviazgo.
-	dazai (Dazai Playful):  Me enteré de que tú y Poe empezarpn a salir. ¿Es verdad?
+	dazai (Dazai Playful): Me enteré de que tú y Poe empezarpn a salir. ¿Es verdad?
 	ranpo (talk): ¿¡Q-QUÉ!? ¡¿Quién te dijo eso?!
 	dazai (Dazai Forced Smile): ¿Eso significa que es cierto?
-	ranpo (serious):  ¡No! ¡No estoy confirmando nada!	ranpo (serious):  ¡No! ¡No estoy confirmando nada!	ranpo (serious):  ¡No! ¡No estoy confirmando nada!
+	ranpo (serious):  ¡No! ¡No estoy confirmando nada!	ranpo (serious):  ¡No! ¡No estoy confirmando nada!	ranpo (serious): ¡No! ¡No estoy confirmando nada!
 	dazai (Dazai Playful): Qué curioso. No te he visto tan nerviosa últimamente.
 	ranpo (serious): ¡Cállate! ¡No tienes por qué meterte en mi vida privada!
 	dazai (Dazai Annoyed): Está bien, está bien. No tienes que ponerte así.
-	ranpo (talk):  ¡Y deja de sonreír de esa manera!
-	dazai (Dazai Forced Smile):  Solo me alegra verte feliz, Ranpo.
+	ranpo (talk): ¡Y deja de sonreír de esa manera!
+	dazai (Dazai Forced Smile): Solo me alegra verte feliz, Ranpo.
 	ranpo (idle): ...
 	ranpo (serious): Tch. Como sea. Tengo cosas que hacer.
 	narrador: [Ranpo se aleja rápidamente, con las mejillas todavía sonrojadas.]
 	leave ranpo
 - Preguntarle cómo están las cosas con Poe.
 	dazai (Dazai Smile): ¿Y cómo están las cosas entre tú y Poe?
-	ranpo (idle):  ¿Con Poe? Bastante bien, diría yo.
+	ranpo (idle): ¿Con Poe? Bastante bien, diría yo.
 	dazai (Dazai Forced Smile): Me alegra. Parece que han vuelto a llevarse muy bien.
 	ranpo (happy): Claro que sí. Después de todo, solucionamos nuestros problemas.
 	dazai (Dazai Smile): ¿Y ya no hay discusiones entre ustedes?
@@ -57,12 +57,12 @@ narrador: ¿De qué quieres hablar con Ranpo?
 	dazai (Dazai Playful): Me alegra que las cosas estén mejor.
 	ranpo (smile): Sí. Supongo que ambas necesitábamos hablar con sinceridad.
 	dazai (Dazai Smile): Parece que has aprendido algo.
-	ranpo (serious):  ¡Oye! ¡No empieces!
+	ranpo (serious): ¡Oye! ¡No empieces!
 	dazai (Dazai Forced Smile): Jajaja. No he dicho nada.
 	ranpo (idle): Hmph. De todas formas, tengo que irme. Nos vemos después, Dazai.
-	dazai (Dazai Smile):  ¡Hasta luego, Ranpo!
+	dazai (Dazai Smile): ¡Hasta luego, Ranpo!
 	leave ranpo
 narrador: Dazai observó cómo Ranpo se alejaba por el pasillo. Antes de perderla de vista, notó que Poe la esperaba cerca de la salida del edificio.
 narrador: Ranpo se acercó a ella y, después de intercambiar unas palabras, ambas comenzaron a caminar juntas. Poe tomó suavemente la mano de Ranpo, quien, aunque parecía intentar ocultarlo, no pudo evitar sonreír.
-dazai (Dazai Smile):  Parece que, después de todo, tuvieron un final feliz.
+dazai (Dazai Smile): Parece que, después de todo, tuvieron un final feliz.
 narrador: [b]FIN.[/b]
