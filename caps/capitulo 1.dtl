@@ -100,7 +100,6 @@ narrador: Dazai fue a comprar el regalo a la cafetería...
 [signal arg="ir_a_cafeteria"]
 [end_timeline]
 label ir_a_la_cafeteria
-[background arg="res://fondo/afuera de la sala.png" fade="1.5"]
 join dazai center
 dazai (Dazai Idle): Veamos...
 dazai (Dazai Smile): Si voy a meterme en un asunto ajeno, al menos debería llevar algo.

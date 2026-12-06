@@ -1,3 +1,4 @@
+[background arg="res://fondo/sala de clases.png" fade="0.0"]
 narrador: Durante el recreo, Dazai se acercó primero a Ranpo.
 join dazai rightmost
 join ranpo leftmost
@@ -19,6 +20,7 @@ leave dazai [animation="Slide To Left"]
 ranpo (idle): ...
 leave ranpo
 narrador: Más tarde, Dazai se dirigió al club de literatura para hablar con Poe.
+[background arg="res://fondo/club de literatura.png" fade="0.0"]
 join dazai rightmost
 join poe leftmost
 narrador: Poe estaba sentada en su escritorio, leyendo uno de sus libros.
@@ -36,7 +38,7 @@ poe (Poe Insecure): Está bien. Iré.
 dazai (Dazai Playful): Excelente. Entonces nos vemos a las cinco.
 poe: Sí... Hasta luego, Dazai.
 leave dazai
-join poe center
+leave poe
 [background arg="#000000ff" fade="0.0"]
 narrador: Un tiempo después...
 dazai (Dazai Surprised): Oh, ya son las 5

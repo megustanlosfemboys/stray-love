@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-const velocidad = 150.0
+const velocidad = 170.0
 @onready var animacion = $AnimatedSprite2D
 
 func _ready():

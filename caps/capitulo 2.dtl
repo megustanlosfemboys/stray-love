@@ -214,4 +214,6 @@ dazai (Dazai Smile): Nos vemos, Poe.
 poe (Poe Smile 2): H-hasta luego, Dazai. Y gracias por todo lo de hoy.
 leave poe
 leave dazai
+[background arg="#000000ff" fade="0.0"]
+narrador: Fin capítulo 2
 jump capitulo 3/

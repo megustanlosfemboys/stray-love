@@ -138,6 +138,9 @@ tanizaki: No lo se...
 tanizaki: Solo me pidieron que te dijera eso
 atsushi (thinking): [i]suspira resignada[/i]
 atsushi (happy): Bien, iré a buscarla entonces
+[background arg="#000000ff" fade="0.0"]
+leave atsushi
+leave tanizaki
 # ahora se supone q el personaje va a buscar a Dazai.
 # afuera de la cafeteria
 [end_timeline]
