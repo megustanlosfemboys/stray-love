@@ -21,12 +21,67 @@
 "style": "style 1",
 "suffix": ""
 },
-&"default_portrait": "",
+&"default_portrait": "Tanizaki Idle",
 &"description": "",
 &"display_name": "Tanizaki",
 &"mirror": false,
 &"nicknames": [""],
 &"offset": Vector2(0, 0),
-&"portraits": {},
+&"portraits": {
+"Tanizaki Idle": {
+"export_overrides": {
+"image": "\"res://sprites/tanizaki/Tanizaki idle.png\""
+},
+"mirror": true,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Tanizaki Smile": {
+"export_overrides": {
+"image": "\"res://sprites/tanizaki/Tanizaki smile.png\""
+},
+"mirror": true,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Tanizaki Smile 2": {
+"export_overrides": {
+"image": "\"res://sprites/tanizaki/Tanizaki smile 2.png\""
+},
+"mirror": true,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Tanizaki Surprised": {
+"export_overrides": {
+"image": "\"res://sprites/tanizaki/Tanizaki surprised.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Tanizaki Talk": {
+"export_overrides": {
+"image": "\"res://sprites/tanizaki/Tanizaki talk.png\""
+},
+"mirror": true,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"Tanizaki Unsure": {
+"export_overrides": {
+"image": "\"res://sprites/tanizaki/Tanizaki unsure.png\""
+},
+"mirror": true,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+}
+},
 &"scale": 1.0
 }
