@@ -10,15 +10,15 @@
 "Mood 1": {
 "mode": 0,
 "name": "Mood 1",
-"pitch_base": 1.0,
+"pitch_base": 1.05,
 "pitch_variance": 0.0,
-"skip_characters": 0.0,
-"sound_path": "",
-"volume_base": 0.0,
-"volume_variance": 0.0
+"skip_characters": 1.0,
+"sound_path": "res://voces/VoicePoe.WAV",
+"volume_base": -0.1,
+"volume_variance": -0.1
 }
 },
-"style": "",
+"style": "style 1",
 "suffix": ""
 },
 &"default_portrait": "Poe Idle",
@@ -35,7 +35,8 @@
 "mirror": false,
 "offset": Vector2(0, 0),
 "scale": 1,
-"scene": ""
+"scene": "",
+"sound_mood": "Mood 1"
 },
 "Poe Insecure": {
 "export_overrides": {
