@@ -15,14 +15,14 @@ ranpo (talk): Por fin apareces.
 update ranpo (idle) [mirrored="true"]
 join atsushi (worried) leftmost
 atsushi (talking): ¡¿Cuánto tiempo llevas esperando?!
-ranpo (talk): No mucho.
+ranpo (Talk): No mucho.
 update ranpo (idle)
 atsushi (side eye): ¿Y no pensabas despertarme?
-ranpo (talk): Te escuché apagar el despertador.
-update ranpo (serious) [fade="Fade Cross" fade_length="0.0"]
+ranpo (Talk): Te escuché apagar el despertador.
+update ranpo (Serious) [fade="Fade Cross" fade_length="0.0"]
 atsushi: ¡Lo apagué dormida!
 narrador: Ranpo simplemente se encoge de hombros, sin darle demasiada importancia al asunto.
-ranpo (talk): Bueno, ya estás despierta. ¿Nos vamos?
+ranpo (Talk): Bueno, ya estás despierta. ¿Nos vamos?
 leave ranpo
 leave atsushi
 [background arg="#000000ff" fade="0.0"]
@@ -30,53 +30,53 @@ narrador: Ambas salen de la casa y comienzan a caminar hacia la escuela.
 audio soundeffect "res://musica/efectos sonido/caminando.wav"
 [background arg="res://fondo/calle.png" fade="0.0"]
 audio music "res://musica/relajada.wav" [volume="-20.0"]
-join ranpo (idle) rightmost [mirrored="true"]
+join ranpo (Idle) rightmost [mirrored="true"]
 join atsushi (idle) leftmost
 # atsushi siempre va a left o leftmost, nunca right o rightmost
 narrador: Después de unos minutos, terminan resignándose a que llegarán tarde de todas formas.
-ranpo (talk): Ugh... En serio, tener que lidiar con el consejo estudiantil tan temprano es un fastidio total.
-update ranpo (idle)
-ranpo (talk): Todo el día papeleo, quejas, reuniones... ¡Es agotador!
-update ranpo (serious)
+ranpo (Talk): Ugh... En serio, tener que lidiar con el consejo estudiantil tan temprano es un fastidio total.
+update ranpo (Idle)
+ranpo (Talk): Todo el día papeleo, quejas, reuniones... ¡Es agotador!
+update ranpo (Serious)
 narrador: Atsushi la mira de reojo.
 update atsushi (side eye)
 narrador: Por la forma en que Ranpo habla, parecería que carga con el peso del mundo sobre sus hombros.
 narrador: Aunque, considerando su personalidad, resulta difícil tomarse completamente en serio sus quejas.
 atsushi (thinking): ¿De verdad estás tan cansada?
-ranpo (talk): ¡Por supuesto! No tienes idea de lo complicado que es mantener todo en orden.
-update ranpo (serious)
+ranpo (Talk): ¡Por supuesto! No tienes idea de lo complicado que es mantener todo en orden.
+update ranpo (Serious)
 narrador: Atsushi guarda silencio unos segundos. No está precisamente convencida de lo que acaba de escuchar.
 - Como si te importara...
 	atsushi (side eye): Lo dices como si te importara mucho... si casi siempre andas en las nubes con lo académico.
-	ranpo (talk): ¡Oye! Una cosa no tiene nada que ver con la otra.
-	update ranpo (idle)
+	ranpo (Talk): ¡Oye! Una cosa no tiene nada que ver con la otra.
+	update ranpo (Idle)
 	atsushi (talking): ¿Ah, no?
 	update atsushi (idle)
-	ranpo (talk): ¡Claro que no! Mis responsabilidades son mucho más importantes.
+	ranpo (Talk): ¡Claro que no! Mis responsabilidades son mucho más importantes.
 - Pobrecita...
 	atsushi (talking): Sí, pobrecita. Qué terrible tener que fingir que trabajas todo el día.
-	ranpo (talk): ¡¿Fingir?! ¡¿Acabas de decir que finjo?!
-	update ranpo (serious)
+	ranpo (Talk): ¡¿Fingir?! ¡¿Acabas de decir que finjo?!
+	update ranpo (Serious)
 	atsushi (idle): No dije nada.
 	ranpo: ¡Lo acabas de decir!
 - Ni tú te lo crees
 	atsushi (side eye): Ranpo, ni tú te crees ese drama. Ni siquiera te ves estresada.
-	ranpo (idle): ...
-	ranpo (talk): Qué hermana tan desconsiderada tengo.
-update ranpo (serious)
+	ranpo (Idle): ...
+	ranpo (Talk): Qué hermana tan desconsiderada tengo.
+update ranpo (Serious)
 narrador: Ranpo se detiene repentinamente y la mira con una expresión bastante particular.
-ranpo (talk): Ya veo...
+ranpo (Talk): Ya veo...
 ranpo: Parece que tienes muchas opiniones sobre mi trabajo.
-ranpo (happy): Bueno, ya que eres tan lista y crítica...
+ranpo (Happy): Bueno, ya que eres tan lista y crítica...
 narrador: Saca varios documentos de su bolso y se los entrega a Atsushi.
 atsushi (worried): ¿Qué es esto?
-ranpo (happy): Tareas del consejo estudiantil.
+ranpo (Happy): Tareas del consejo estudiantil.
 atsushi (side eye): ¿Por qué me las estás dando?
-ranpo (talk): Para que te pongas en mis zapatos.
-ranpo (smile): Así puedes dejar de hablar sin saber lo que significa tener tantas responsabilidades.
+ranpo (Talk): Para que te pongas en mis zapatos.
+ranpo (Smile): Así puedes dejar de hablar sin saber lo que significa tener tantas responsabilidades.
 atsushi (talking): ¡Pero yo nunca dije que quisiera hacer tu trabajo!
 update atsushi (side eye)
-ranpo (smile): No importa. Estoy segura de que podrás hacerlo.
+ranpo (Smile): No importa. Estoy segura de que podrás hacerlo.
 leave ranpo [animation="Slide To Left"]
 narrador: Antes de que pueda reclamar nuevamente, Ranpo acelera el paso y se mezcla entre la multitud de estudiantes que se dirigen hacia la entrada de la escuela.
 atsushi (talking): ¡Oye, Ranpo...!

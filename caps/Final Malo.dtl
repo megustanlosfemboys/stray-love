@@ -6,7 +6,7 @@ audio soundeffect "res://musica/efectos sonido/caminando.wav"
 [wait time="4.0"]
 dazai (Dazai Smile): Llegaste.
 join ranpo leftmost
-ranpo (serious): ¿Qué quieres ahora?
+ranpo (Serious): ¿Qué quieres ahora?
 dazai (Dazai Idle): Me alegra saber que viniste.
 ranpo (talk): No estoy aquí por gusto. Dijiste que era importante.
 dazai (Dazai Playful): Ya lo verás.
@@ -28,7 +28,7 @@ ranpo (idle): ...
 [wait time="2.0" hide_text="false"]
 poe (Poe Idle): ...
 [wait time="2.0" hide_text="false"]
-ranpo (smile): Supongo que ya que estamos aquí, deberíamos terminar con esto.
+ranpo (Smile): Supongo que ya que estamos aquí, deberíamos terminar con esto.
 poe (Poe Insecure): ¿Terminar con qué?
 ranpo (serious): Con esta situación. Estoy cansada de fingir que no pasó nada
 poe (Poe Talk): Yo tampoco quiero seguir fingiendo.
@@ -61,7 +61,7 @@ ranpo (talk): ¿Eso es lo que piensas?
 poe (Poe Talk): ...Porque parecía que estar conmigo era un suplicio para ti.
 ranpo (serious): Si tanto te molestaba estar conmigo, podrías haberlo dicho antes.
 poe (Poe Idle): Lo intenté. Muchas veces, pero nunca me escuchaste.
-ranpo (smile): Entonces supongo que no tenemos nada más que hablar.
+ranpo (Smile): Entonces supongo que no tenemos nada más que hablar.
 poe (Poe Insecure): Tal vez no.
 ranpo (serious): Bien.
 poe (Poe Idle): Bien.

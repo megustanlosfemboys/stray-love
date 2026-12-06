@@ -22,36 +22,36 @@ leave dazai [animation="Fade Out"]
 [background arg="res://fondo/club de literatura.png" fade="0.0"]
 join poe (Poe Idle) leftmost [animation="Fade In"]
 join ranpo (serious) rightmost [animation="Fade In" mirrored="true"]
-ranpo (serious): ...No debí haber dicho todas esas cosas
+ranpo (Serious): ...No debí haber dicho todas esas cosas
 poe (Poe Insecure): Ranpo..
-ranpo (talk): Siempre termino haciendo lo mismo. Me enojo, digo lo primero que se me ocurre y después espero que todo vuelva a ser como antes.
+ranpo (Talk): Siempre termino haciendo lo mismo. Me enojo, digo lo primero que se me ocurre y después espero que todo vuelva a ser como antes.
 poe (Poe Talk): No tienes que decir eso...
-ranpo (idle): Sí tengo. Porque sé que también tuve la culpa de que termináramos así.
+ranpo (Idle): Sí tengo. Porque sé que también tuve la culpa de que termináramos así.
 poe (Poe Insecure): ...
-ranpo (happy): Tú siempre estuviste ahí cuando te necesité. Me ayudaste con el club, con el torneo y con muchas otras cosas. Y yo nunca fui capaz de agradecerte como correspondía.
+ranpo (Happy): Tú siempre estuviste ahí cuando te necesité. Me ayudaste con el club, con el torneo y con muchas otras cosas. Y yo nunca fui capaz de agradecerte como correspondía.
 poe (Poe Idle): Yo tampoco fui fácil contigo.
-ranpo (serious): Pero eso no significa que merecieras que te tratara de esa manera.
+ranpo (Serious): Pero eso no significa que merecieras que te tratara de esa manera.
 poe (Poe Talk): Me daba miedo que dejaras de necesitarme. Sentía que, si no hacía algo por ti, eventualmente encontrarías a alguien mejor.
-ranpo (serious): ¿De verdad pensabas eso?
+ranpo (Serious): ¿De verdad pensabas eso?
 poe (Poe Insecure): A veces...
 poe (Poe Idle): Sí.
-ranpo (smile): Qué tonto.
+ranpo (Smile): Qué tonto.
 poe (Poe Shiny Eyes): ¡Ranpo!
-ranpo (serious): No lo digo por ti. Lo digo porque nunca te di motivos para pensar que tenías que competir con alguien.
+ranpo (Serious): No lo digo por ti. Lo digo porque nunca te di motivos para pensar que tenías que competir con alguien.
 poe (Poe Insecure): ...
 poe (Poe Idle): Lo siento. Debí confiar más en ti.
-ranpo (talk): Y yo debí escucharte en lugar de hacer que todo girara alrededor de mí.
+ranpo (Talk): Y yo debí escucharte en lugar de hacer que todo girara alrededor de mí.
 poe (Poe Insecure): ¿Crees que podamos empezar de nuevo?
-ranpo (idle): ...
+ranpo (Idle): ...
 [wait time="2.0" hide_text="false"]
-ranpo (smile): Me gustaría intentarlo.
+ranpo (Smile): Me gustaría intentarlo.
 poe (Poe Shiny Eyes): ¿En serio?
-ranpo (serious): Sí. Pero esta vez quiero que podamos hablar cuando algo nos moleste. No quiero que volvamos a terminar así.
+ranpo (Serious): Sí. Pero esta vez quiero que podamos hablar cuando algo nos moleste. No quiero que volvamos a terminar así.
 poe (Poe Talk Happy): Yo también quiero eso.
-ranpo (happy): Entonces... ¿Estamos bien?
+ranpo (Happy): Entonces... ¿Estamos bien?
 poe (Poe Smile): Sí.
 poe (Poe Smile 2): Estamos bien..
-ranpo (happy): ...
+ranpo (Happy): ...
 [wait time="1.8" hide_text="false"]
 poe (Poe Smile): ...
 [wait time="1.5" hide_text="false"]

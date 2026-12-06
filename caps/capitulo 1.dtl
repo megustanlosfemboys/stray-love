@@ -130,123 +130,123 @@ audio music "res://musica/algo movido.wav"
 join dazai rightmost
 dazai (Dazai Surprised): Ahí estás.
 join ranpo leftmost
-ranpo (serious): ¿Hm?
+ranpo (Serious): ¿Hm?
 dazai (Dazai Smile): Te estaba buscando.
-ranpo (idle): ¿A mí? ¿Para qué?
+ranpo (Idle): ¿A mí? ¿Para qué?
 dazai (Dazai Idle): Fui a buscarte al consejo estudiantil.
-ranpo (talk): ...¿Y?
+ranpo (Talk): ...¿Y?
 dazai (Dazai Annoyed): No estabas.
-ranpo (smile): Qué observadora.
+ranpo (Smile): Qué observadora.
 dazai (Dazai Forced Smile): Veo que estás muy ocupada.
-ranpo (smile): Lo estoy.
+ranpo (Smile): Lo estoy.
 dazai (Dazai Playful): ¿Leyendo manga y comiendo?
-ranpo (happy): Exactamente. No todos tenemos que estar sufriendo en los pasillos.
+ranpo (Happy): Exactamente. No todos tenemos que estar sufriendo en los pasillos.
 dazai (Dazai Annoyed): Qué envidia.
-ranpo (idle): ¿No tenías algo que hacer?
+ranpo (Idle): ¿No tenías algo que hacer?
 dazai (Dazai Surprised): Ah, cierto
 update dazai (Dazai Forced Smile)
 narrador: Dazai saca un chocolate de su bolsillo.
 dazai (Dazai Smile): Poe te manda esto.
-ranpo (serious): ...
+ranpo (Serious): ...
 ranpo: ¿Poe?
 dazai (Dazai Playful): Sí. Me pidió que te lo entregara.
-ranpo (talk): ¿Y por qué no vino ella?
+ranpo (Talk): ¿Y por qué no vino ella?
 dazai (Dazai Idle): No lo sé. Supongo que quería evitar una conversación incómoda.
-ranpo (serious): Tch.
+ranpo (Serious): Tch.
 dazai (Dazai Forced Smile): ¿Lo quieres o no?
-ranpo (serious): Dámelo.
+ranpo (Serious): Dámelo.
 narrador: Dazai le entrega el chocolate. Ranpo observa el envoltorio.
 if {chocolate} == -2.0:
-	ranpo (serious): ...
+	ranpo (Serious): ...
 	dazai (Dazai Annoyed): ¿Pasa algo?
-	ranpo (serious): ¿De avellanas?
+	ranpo (Serious): ¿De avellanas?
 	dazai (Dazai Idle): Eso parece.
-	ranpo (talk): ¿Poe me mandó esto?
+	ranpo (Talk): ¿Poe me mandó esto?
 	dazai: Ajá.
-	ranpo (serious): Soy alérgica a las nueces.
+	ranpo (Serious): Soy alérgica a las nueces.
 	dazai (Dazai Surprised): ...
 	dazai (Dazai Idle): Ah.
-	ranpo (serious): ¿Se le olvidó?
+	ranpo (Serious): ¿Se le olvidó?
 	dazai (Dazai Annoyed): No tengo idea. Yo sólo lo estoy entregando.
-	ranpo: Qué considerada.
+	ranpo (Serious): Qué considerada.
 	dazai (Dazai Idle): ¿Quieres que se lo devuelva?
-	ranpo (idle): No hace falta.
+	ranpo (Idle): No hace falta.
 	narrador: Ranpo deja el chocolate sobre la mesa, sin abrirlo.
 	[wait time="1.0"]
-	ranpo (talk): Dile que gracias.
+	ranpo (Talk): Dile que gracias.
 	dazai: No parece que estés muy agradecida.
-	ranpo (serious): ¿Y qué quieres que haga? ¿Aplaudir?
+	ranpo (Serious): ¿Y qué quieres que haga? ¿Aplaudir?
 	dazai (Dazai Annoyed): Podría ser entretenido.
-	ranpo (idle): Lárgate.
+	ranpo (Idle): Lárgate.
 	dazai (Dazai Idle): ...
 	narrador: Parece que el detalle no fue recibido de la mejor manera.
 if {chocolate} == -1.0:
-	ranpo (idle): ¿Menta?
+	ranpo (Idle): ¿Menta?
 	dazai (Dazai Idle): Sí.
 	ranpo: ...
 	dazai: ¿No te gusta?
-	ranpo (serious): No.
+	ranpo (Serious): No.
 	dazai (Dazai Annoyed): Vaya.
-	ranpo (idle): ...¿Poe eligió esto?
+	ranpo (Idle): ...¿Poe eligió esto?
 	dazai: Supongo.
 	dazai (Dazai Idle): Quizá se confundió.
-	ranpo (serious): Bien.
-	ranpo (idle): No importa.
+	ranpo (Serious): Bien.
+	ranpo (Idle): No importa.
 	audio soundeffect "res://musica/efectos sonido/SOUND EFFECT Cloth rustle.wav"
 	narrador: Ranpo deja el chocolate junto a su manga.
 	[wait time="1.5" hide_text="false"]
-	ranpo (idle): Dile que gracias, supongo.
+	ranpo (Idle): Dile que gracias, supongo.
 	dazai (Dazai Smile): Se lo diré.
-	ranpo (talk): Aunque no tenías que venir hasta aquí por esto.
+	ranpo (Talk): Aunque no tenías que venir hasta aquí por esto.
 	dazai: No fue demasiado esfuerzo.
-	ranpo (idle): Como quieras.
+	ranpo (Idle): Como quieras.
 	narrador: Ranpo vuelve a leer, aunque parece haber perdido un poco el interés.
 if {chocolate} == 1.0:
-	ranpo (talk): ¡Oh!
-	ranpo (smile): ¡Es de dulce de leche!
+	ranpo (Talk): ¡Oh!
+	ranpo (Smile): ¡Es de dulce de leche!
 	dazai (Dazai Surprised): Parece que sí.
-	ranpo (happy): ¡Me encanta este!
+	ranpo (Happy): ¡Me encanta este!
 	dazai (Dazai Playful): Qué bien.
-	ranpo (talk): ¿Poe lo eligió?
+	ranpo (Talk): ¿Poe lo eligió?
 	dazai (Dazai Idle): Eso parece.
-	ranpo (serious): Vaya...
+	ranpo (Serious): Vaya...
 	[wait time="1.2"]
 	narrador: Ranpo observa el envoltorio durante unos segundos.
-	ranpo (happy): ...
+	ranpo (Happy): ...
 	[wait time="1.2"]
-	ranpo (idle): Todavía se acuerda.
+	ranpo (Idle): Todavía se acuerda.
 	dazai (Dazai Smile): ¿De qué?
 	ranpo (happy): Nada.
 	dazai (Dazai Idle): Está bien.
-	ranpo (talk): Bueno, dile que gracias.
+	ranpo (Talk): Bueno, dile que gracias.
 	dazai: Se lo diré.
-	ranpo (smile): Y... dile que estaba rico. Aunque todavía no me lo he comido.
+	ranpo (Smile): Y... dile que estaba rico. Aunque todavía no me lo he comido.
 	dazai (Dazai Annoyed): Qué exigente con los informes.
-	ranpo (serious): ¡Es importante!
-	ranpo (idle): ...
+	ranpo (Serious): ¡Es importante!
+	ranpo (Idle): ...
 	audio soundeffect "res://musica/efectos sonido/SOUND EFFECT Cloth rustle.wav" [volume="-0.30000000000000004"]
 	narrador: Ranpo guarda cuidadosamente el chocolate junto a sus cosas.
-	update ranpo (happy) leftmost
+	update ranpo (Happy) leftmost
 	[wait time="1.7" hide_text="false"]
-ranpo (idle): Oye, Dazai.
+ranpo (Idle): Oye, Dazai.
 dazai (Dazai Surprised): ¿Sí?
-ranpo (talk): ¿Cómo está Poe?
+ranpo (Talk): ¿Cómo está Poe?
 dazai (Dazai Annoyed): ¿Por qué no le preguntas tú?
-ranpo (serious): Te hice una pregunta.
+ranpo (Serious): Te hice una pregunta.
 dazai (Dazai Idle): Está bien, supongo.
-ranpo (talk): Ya veo.
-ranpo (serious): ...
+ranpo (Talk): Ya veo.
+ranpo (Serious): ...
 narrador: Ranpo vuelve a concentrarse en su manga.
 dazai (Dazai Forced Smile): Supongo que ya me voy.
 [wait time="1.5" hide_text="false"]
-ranpo (idle): Dazai.
+ranpo (Idle): Dazai.
 dazai (Dazai Annoyed): ¿Otra vez?
-ranpo (talk): Gracias por traerlo.
+ranpo (Talk): Gracias por traerlo.
 dazai (Dazai Surprised): No tienes que agradecerme. El mérito es de Poe.
-ranpo (serious): Ya lo sé.
+ranpo (Serious): Ya lo sé.
 narrador: Ranpo se queda mirando el chocolate durante unos instantes antes de volver a su manga.
 leave dazai [animation="Slide To Left" length="1.0" wait="true"]
-ranpo (idle): ...
+ranpo (Idle): ...
 [wait time="1.5" hide_text="false"]
 update ranpo (happy) leftmost
 [wait time="1.5"]
