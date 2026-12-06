@@ -1,8 +1,5 @@
-dazai: Ahora, tengo que encontrar a Poe...
-[signal arg="ir_a_club"]
-[end_timeline]
-label club literatura
 narrador: Dazai encontró la puerta entreabierta. Desde el interior se escuchaba el sonido de unas hojas moviéndose.
+[background arg="res://fondo/club de literatura.png" fade="0.0"]
 join dazai rightmost
 dazai (suprised): ¿Hay alguien aquí?
 join poe leftmost
@@ -52,6 +49,7 @@ dazai (Dazai Smile): No hay problema.
 leave --All--
 narrador: ¿En qué orden debería organizarlos?
 - [ROJO → MORADO → AZUL]
+	set {aciertos} += 1.0
 	join dazai rightmost
 	dazai (Dazai Idle): Listo. Creo que he terminado.
 	join poe leftmost
@@ -60,6 +58,7 @@ narrador: ¿En qué orden debería organizarlos?
 	poe (Poe Smile 2): Muchas gracias. Me has ayudado muchísimo.
 	dazai (Dazai Forced Smile): No fue nada.
 - [MORADO → AZUL → ROJO]
+	set {aciertos} -= 1.0
 	join dazai rightmost
 	dazai (Dazai Smile): Listo. ¿Así está bien?
 	join poe (Poe Idle) leftmost
@@ -69,6 +68,7 @@ narrador: ¿En qué orden debería organizarlos?
 	dazai (Dazai Smile): Qué amable. Entonces dejaré que te encargues de los últimos detalles.
 	poe (Poe Insecure): Está bien...
 - [AZUL → ROJO → MORADO]
+	set {aciertos} -= 1.0
 	join dazai rightmost
 	dazai (Dazai Smile): Listo. ¿Así está bien?
 	join poe leftmost
@@ -84,7 +84,7 @@ join dazai rightmost
 dazai (Dazai Surprised): ¿Sucede algo?
 poe (Poe Insecure): Hay algo más que me preocupa... Las postulaciones para los clubes. Necesito confirmar cuándo termina el plazo para inscribir nuevos integrantes.
 dazai (Dazai Idle): ¿No aparece esa información en alguna parte?
-poe (Poe Talk): Poe\: Debería estar en el tablón de anuncios de la entrada principal. Pero no he tenido tiempo de ir a comprobarlo.
+poe (Poe Talk): Debería estar en el tablón de anuncios de la entrada principal. Pero no he tenido tiempo de ir a comprobarlo.
 dazai (Dazai Smile): Puedo ir a revisarlo por ti.
 poe (Poe Talk Happy): ¿Harías eso?
 dazai (Dazai Forced Smile): Claro. No tardaré demasiado.
@@ -92,12 +92,16 @@ update dazai (smile)
 poe (Poe Smile 2): Muchas gracias. Necesito saberlo cuanto antes.
 leave dazai
 leave poe
+[signal arg="ir_a_ver_fecha"]
+[end_timeline]
+label ver fecha
 join dazai rightmost
 dazai (Dazai Surprised): Aquí está...
 update dazai (Dazai Idle)
 narrador: Se acercó para leerlo con más atención. La fecha era [b]5 de Mayo[/b]
 narrador: Dazai observó el anuncio durante unos segundos antes de regresar al club.
 leave dazai
+[background arg="res://fondo/club de literatura.png" fade="0.0"]
 [wait time="1.0"]
 join dazai rightmost
 join poe leftmost
@@ -105,12 +109,14 @@ set {Respuesta_67} = 0
 poe (Poe Smile): Oh, ya volviste.
 label No mas 67
 - 5 de mayo
+	set {aciertos} += 1.0
 	dazai (Dazai Smile): Poe, ya encontré la información. Las postulaciones terminan el 5 de mayo.
 	poe (Poe Talk Happy): ¿El 5 de mayo? ¡Ah! Muchas gracias por comprobarlo.
 	dazai (Dazai Forced Smile): No tienes que agradecerme. Después de todo, era bastante sencillo.
 	poe (Poe Smile 2): De todas formas, me has ayudado mucho hoy.
 	dazai (Dazai Smile): Me alegra saberlo.
 - 7 de mayo
+	set {aciertos} -= 1.0
 	dazai (Dazai Smile): Poe, encontré la información. Las postulaciones terminan el 7 de mayo.
 	poe (Poe Idle): ¿El 7 de mayo? Ya veo...
 	dazai (Dazai Idle): ¿Hay algún problema?
@@ -118,6 +124,7 @@ label No mas 67
 	dazai (Dazai Annoyed): Entonces tendrás que organizarte con esa fecha en mente.
 	poe (Poe Smile 2): Sí... supongo que tienes razón. Gracias por comprobarlo.
 - 15 de mayo
+	set {aciertos} -= 1.0
 	dazai (Dazai Smile): Poe, encontré la información. Las postulaciones terminan el 15 de mayo.
 	poe (Poe Idle): ¿El 15 de mayo? ¿Estás segura?
 	dazai (Dazai Idle): Eso es lo que indica el anuncio.
@@ -169,6 +176,7 @@ dazai (Dazai Idle): Entonces supongo que tienes motivos para preocuparte.
 poe (Poe Insecure): Sí...
 dazai: ...
 - Ser empática
+	set {aciertos} += 1.0
 	dazai (Dazai Smile): No tienes que preocuparte tanto, Poe. Estoy segura de que puedes mantener el club funcionando.
 	poe (Poe Smile): ¿D-de verdad lo crees?
 	dazai (Dazai Forced Smile): Claro. Se nota que te importa mucho este lugar.
@@ -179,6 +187,7 @@ dazai: ...
 	update poe (Poe Smile)
 	narrador: Poe pareció relajarse un poco. Por primera vez desde que Dazai había llegado, su expresión dejó de reflejar tanta preocupación.
 - Ser cruel
+	set {aciertos} -= 2.0
 	dazai (Dazai Annoyed): Si necesitas que alguien se una para que el club no desaparezca, quizás deberías esforzarte un poco más en conseguir integrantes.
 	poe (Poe Idle): ...
 	dazai (Dazai Idle): No puedes esperar que todos quieran entrar solamente porque tú lo deseas.
@@ -187,6 +196,7 @@ dazai: ...
 	poe: Entiendo. Gracias por tu opinión.
 	dazai (Dazai Forced Smile): De nada.
 - Ser indiferente
+	set {aciertos} -= 1.0
 	dazai (Dazai Annoyed): No lo sé, Poe. Supongo que cada persona tiene sus propios motivos para unirse a un club.
 	poe (Poe Idle): Sí... tienes razón.
 	dazai (Dazai Idle): No deberías preocuparte tanto por lo que decidan los demás.
@@ -202,4 +212,6 @@ dazai (Dazai Idle): Creo que debería irme. Todavía tengo algunas cosas pendien
 poe (Poe Smile): ¡Ah! Claro. No quiero retenerte más.
 dazai (Dazai Smile): Nos vemos, Poe.
 poe (Poe Smile 2): H-hasta luego, Dazai. Y gracias por todo lo de hoy.
-leave --All--
+leave poe
+leave dazai
+jump capitulo 3/

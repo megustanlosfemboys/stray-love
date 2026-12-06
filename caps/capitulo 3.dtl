@@ -35,6 +35,12 @@ poe (Poe Idle): ...
 poe (Poe Insecure): Está bien. Iré.
 dazai (Dazai Playful): Excelente. Entonces nos vemos a las cinco.
 poe: Sí... Hasta luego, Dazai.
+leave dazai
+join poe center
+[background arg="#000000ff" fade="0.0"]
+narrador: Un tiempo después...
+dazai (Dazai Surprised): Oh, ya son las 5
+dazai (Dazai Annoyed): Tengo que subir a la azotea...
 if {aciertos} > 0.0:
 	jump epilogo final bueno/
 elif {aciertos} > -2.0:

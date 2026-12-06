@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://dw1n3qtf7srcl"]
 
-[ext_resource type="Script" uid="uid://d0w06hh5fjgbv" path="res://cafeteria.gd" id="1_fjbxh"]
+[ext_resource type="Script" uid="uid://b0qh8jrlr7glf" path="res://cafeteria escena.gd" id="1_fjbxh"]
 [ext_resource type="Texture2D" uid="uid://chbwqii4ifl2a" path="res://mapa/cafe.png" id="1_nlnu4"]
 [ext_resource type="PackedScene" uid="uid://cp6dbcuubrnuc" path="res://movimiento.tscn" id="2_g4mrk"]
 [ext_resource type="Script" uid="uid://dvichbr6dlp5v" path="res://salida_cafe.gd" id="4_7fl06"]

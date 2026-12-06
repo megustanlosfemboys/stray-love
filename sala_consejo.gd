@@ -1,7 +1,7 @@
 extends Area2D
 
 @export var timeline := "capitulo 1"
-@export var etiqueta := "ir_a_donde_ranpo"
+@export var etiqueta := "ver fecha"
 var usado := false
 var destino := ""
 
@@ -17,7 +17,7 @@ func _on_body_entered(body):
 
 func _on_dialogic_signal(argumento):
 	if argumento == "ir_a_club":
-		destino = "res://ir a club de literatura.tscn"
+		destino = "res://ir a club literatura.tscn"
 
 func _on_timeline_terminado():
 	Dialogic.signal_event.disconnect(_on_dialogic_signal)

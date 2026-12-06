@@ -258,4 +258,8 @@ dazai (Dazai Annoyed): [i]Aunque ninguna de las dos parece tener intención de d
 leave dazai
 [background arg="#000000ff" fade="0.0"]
 narrador: Fin capítulo 1
+dazai: Ahora tengo que encontrar a Poe...
+[signal arg="ir_a_club"]
+[end_timeline]
+label club literatura
 jump capitulo 2/
