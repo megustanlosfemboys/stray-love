@@ -99,7 +99,7 @@ narrador: Tanizaki asiente, esperando una respuesta.
 - No lo recuerdo
 	atsushi (thinking): ¿Yo? No recuerdo haberme ofrecido a nada...
 	tanizaki (Tanizaki Talk): ¿En serio? Eso fue lo que me dijeron.
-	update tanizaki [mirrored="true"]
+	update tanizaki [mirrored="false"]
 	atsushi (side eye): Bueno... quizás hubo un pequeño malentendido.
 - Tienes razón
 	atsushi (smile): Oh, sí. Tienes razón, Tanizaki. Ya lo recordé.
