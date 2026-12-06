@@ -1,22 +1,19 @@
-extends Node
+extends Area2D
 
-const MENU = "res://menu.tscn"
-var volver := false
+var usado := false
 
 func _ready():
-	Dialogic.timeline_started.connect(_on_timeline_started)
-	Dialogic.signal_event.connect(_on_signal)
-	Dialogic.timeline_ended.connect(_on_timeline_ended)
+	body_entered.connect(_on_body_entered)
 
-func _on_signal(arg):
-	if arg == "volver_menu":
-		volver = true
+func _on_body_entered(body):
+	if body.is_in_group("jugador") and not usado and Dialogic.current_timeline == null:
+		usado = true
 
-func _on_timeline_ended():
-	if volver:
-		volver = false
-		Dialogic.clear(Dialogic.ClearFlags.FULL_CLEAR)
-		for nodo in get_tree().root.get_children():
-			if nodo.name.begins_with("DialogicLayout"):
-				nodo.queue_free()
-		get_tree().change_scene_to_file.call_deferred(MENU)
+		var escena = get_tree().current_scene
+		if escena.has_node("musicamapa"):
+			var musica = escena.get_node("musicamapa")
+			var tween = create_tween()
+			tween.tween_property(musica, "volume_db", -40.0, 1.0)
+			tween.tween_callback(musica.stop)
+
+		Dialogic.start("introduccion", "encontrar_a_dazai")

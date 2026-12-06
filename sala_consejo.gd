@@ -1,7 +1,5 @@
 extends Area2D
 
-@export var timeline := "capitulo 1"
-@export var etiqueta := "ir_a_donde_ranpo"
 var usado := false
 var destino := ""
 
@@ -11,11 +9,20 @@ func _ready():
 func _on_body_entered(body):
 	if body.is_in_group("jugador") and not usado and Dialogic.current_timeline == null:
 		usado = true
+
+		var escena = get_tree().current_scene
+		if escena.has_node("musicamapa"):
+			var musica = escena.get_node("musicamapa")
+			var tween = create_tween()
+			tween.tween_property(musica, "volume_db", -40.0, 1.0)
+			tween.tween_callback(musica.stop)
+
 		Dialogic.signal_event.connect(_on_dialogic_signal)
 		Dialogic.timeline_ended.connect(_on_timeline_terminado, CONNECT_ONE_SHOT)
-		Dialogic.start(timeline, etiqueta)
+		Dialogic.start("capitulo 1", "ir_a_donde_ranpo")
 
 func _on_dialogic_signal(argumento):
+	print("señal: ", argumento)
 	if argumento == "ir_a_club":
 		destino = "res://ir a club literatura.tscn"
 

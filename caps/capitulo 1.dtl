@@ -30,6 +30,7 @@ dazai (Dazai Playful): Me parece haber visto a Atsushi en el jardín...
 label buscar_a_atsu
 [background arg="res://fondo/jardin.png" fade="1.5"]
 narrador: Atsushi está sentada bajo un cerezo. Se demora unos segundos en notar a Dazai.
+audio music "res://musica/love theme tomodachi.wav"
 join atsushi (happy) leftmost
 [wait time="1.3" hide_text="false" skippable="true"]
 join dazai rightmost
@@ -115,6 +116,7 @@ leave dazai
 [end_timeline]
 label ir_a_donde_ranpo
 [background arg="res://fondo/sala del consejo estudiantil.png" fade="1.5"]
+audio music "res://musica/creditos.wav"
 join dazai center
 narrador: Dazai abre la puerta y mira hacia el interior. No hay nadie.
 dazai (Dazai Surprised): ¿Ranpo?
@@ -125,6 +127,7 @@ leave dazai
 [background arg="res://fondo/sala de videojuegos.png" fade="2.0"]
 [wait time="2.0"]
 narrador: La puerta está entreabierta. Dentro, Ranpo está sentada frente a una mesa, leyendo un manga mientras come tranquilamente.
+audio "res://musica/algo movido.wav"
 join dazai rightmost
 dazai (Dazai Surprised): Ahí estás.
 join ranpo leftmost
